@@ -696,7 +696,11 @@
       img: 'assets/img/dashboard/dashboard_03_melding_van_de_bril-1600.webp',
       alt: 'Detail van Bril 06 in het Docent Dashboard met een melding van de bril en de knoppen Pauze, Stop, Opnieuw, Vorige stap en Volgende stap',
       caption: '<strong>3 — Melding van de bril:</strong> een melding van de bril verschijnt bij die bril. Bedien de oefening met pauze, stop, opnieuw en vorige of volgende stap.'
-
+    },
+    '4': {
+      img: 'assets/img/dashboard/dashboard_04_koppelen_via_usb_c-1600.webp',
+      alt: 'Koppelen via USB-C in het Docent Dashboard: de bril hangt met een USB-C-kabel aan de tablet en de app wacht op bevestiging in de docentinstelling op de bril',
+      caption: '<strong>4 — Koppelen via USB-C:</strong> de bril hangt eenmalig met een USB-C-kabel aan de tablet. Bevestig de koppeling in de docentinstelling op de bril. Daarna praat de bril draadloos mee. De PIN is alleen een noodoptie.'
     }
   };
 

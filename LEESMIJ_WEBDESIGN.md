@@ -40,7 +40,7 @@ Deze map bevat de volledige, zelfstandige website in **HTML5, CSS en JavaScript*
 
 ### v2.8.1
 
-- **Docent Dashboard:** drie schermafbeeldingen van de huidige Docent-app (donker thema, 16:10): overzicht brillen, training kiezen en starten, en melding van de bril. Elk scherm in 800 en 1600 px breed (`.webp`, kwaliteit 90) met `srcset`/`sizes`. Het vierde scherm (koppelen met PIN) is weggelaten: koppelen gaat via een USB-C-kabel, de PIN is alleen een noodoptie. De knoppen en bijschriften op `docentapp-tablet.html` zijn daarop aangepast.
+- **Docent Dashboard:** vier schermafbeeldingen van de huidige Docent-app (donker thema, 16:10): overzicht brillen, training kiezen en starten, melding van de bril, en koppelen via USB-C. Elk scherm in 800 en 1600 px breed (`.webp`, kwaliteit 90) met `srcset`/`sizes`. Het oude PIN-koppelplaatje is vervangen: koppelen gaat via een USB-C-kabel, de PIN is alleen een noodoptie. De knoppen en bijschriften op `docentapp-tablet.html` zijn daarop aangepast.
 - **Elektrotechniek VR:** de vier beelden (veiligheidscheck, chaos-kast, meterkast, klemmen) zijn vervangen door scherpere schermafbeeldingen uit de huidige app (16:9, 960 en 1920 px breed, `.webp`, kwaliteit 82, met `srcset`). Nieuw: close-up van de kWh-meter als tweede beeld bij oefening 2.
 - **Draaibank VR:** alt-teksten van de afbeeldingen zijn neutraal gemaakt, zonder versienummer.
 - Foto's in de hero, de VR-kar en de docenttablet-productfoto's, en de Open Graph-afbeelding zijn niet gewijzigd.
