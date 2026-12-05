@@ -146,9 +146,9 @@
       linkHref: 'modules.html'
     },
     elektro: {
-      img: 'assets/img/elektro/hero_elektro_werkplaats.webp',
-      alt: 'Elektrotechnieklokaal waar een student met een VR-bril oefent bij een meterkast en schakelkast',
-      caption: 'Elektrotechniek VR (NEN 3140 & EN 50110): veilig afschakelen, vergrendelen en tweepolig 0 V nameten bij meterkast en schakelkast',
+      img: 'assets/img/elektro/elektro_oef1_veiligheidscheck.webp',
+      alt: 'Oefening Veiligheidscheck met uitleg: groepenkast in VR met hoofdschakelaar, aardlekschakelaars, automaten en bedrading in bruin, blauw en geel-groen',
+      caption: 'Elektrotechniek VR: drie doe-oefeningen aan een groepenkast (veiligheidscheck, meterkast aansluiten, chaos-kast herstellen), plus toets, optionele theorie en resultaten',
       linkText: 'Bekijk Elektrotechniek VR →',
       linkHref: 'training-elektrotechniek.html'
     },
@@ -169,7 +169,7 @@
     kar: {
       img: 'assets/img/hardware/hardware_02_mobiele_vr_kar_10_en_tablet.webp',
       alt: 'Verrijdbare mobiele VR-Kar 10 met exact 10 opgeladen VR-brillen, één 230V-stekker, ingebouwde 5G-verbinding en de 13,1-inch docenttablet bovenop',
-      caption: 'Slechts één gewoon stopcontact nodig · ingebouwde wifi- en 5G-verbinding · los van de school-wifi',
+      caption: 'Docent-tablet met 5G is de hotspot tot ongeveer 10 brillen · daarboven een eigen router · gedeeld schoolnetwerk alleen via een VLAN',
       linkText: 'Bekijk de VR-Karren →',
       linkHref: 'prijzen-contact.html?optie=2#pakket-keuze'
     }
@@ -337,112 +337,69 @@
     }
   };
 
-  const ELEKTRO_MODULE_ORDER = ['E1', 'E2', 'E3', 'E4', 'E5', 'E6'];
+  const ELEKTRO_MODULE_ORDER = ['E1', 'E2', 'E3'];
   const ELEKTRO_MODULES_DATA = {
     E1: {
-      code: 'ONDERDEEL 1 · VOORBEREIDING & GEREEDSCHAP',
-      standplaats: 'Voorbereiding · Meterkast nog dicht',
-      title: 'Buddy Check & geïsoleerd gereedschap (1000V)',
-      summary: 'Voordat een meterkast, groepenkast of schakelkast opengaat, controleert de student een klasgenoot op sieraden en open kleding en kijkt hij zijn eigen beschermingsmiddelen, geïsoleerde gereedschap en hangslot na.',
-      image: 'assets/img/elektro/elektro_00b_buddy_check_na.webp',
-      altImage: 'assets/img/elektro/elektro_00a_buddy_check_voor.webp',
-      caption: 'Na de controle: horloge af, mouwen dicht, veiligheidsbril op en geïsoleerde 1000V-set gecontroleerd.',
-      altCaption: 'Vóór de controle: metalen horloge om, opgerolde mouwen, bril nog op tafel en geen persoonlijk hangslot.',
-      hasBuddyToggle: true,
-      gateSafeMsg: 'punten in orde — Leerling mag door naar de meterkast en schakelkast',
-      gateWarnMsg: 'punten gecontroleerd — Vink alle 4 de punten aan voor toegang tot de kast',
-      telRpm: 'Werkbank · Kast dicht',
-      telTol: 'NEN 3140 & EN 50110',
-      telPos: 'Vaste plek · 2 knoppen',
+      code: 'OEFENING 1 · VEILIGHEIDSCHECK MET UITLEG',
+      standplaats: 'Groepenkast · met uitleg',
+      title: 'Veiligheidscheck met uitleg',
+      summary: 'De student loopt een echte groepenkast in VR na, met uitleg bij elke stap. Op de werkbank liggen de spanningzoeker, de multimeter, de voltstick en de proefbron. In de kast zitten de hoofdschakelaar, de aardlekschakelaars en de automaten, met aders in bruin, blauw en geel-groen.',
+      image: 'assets/img/elektro/elektro_oef1_veiligheidscheck.webp',
+      caption: 'Veiligheidscheck met uitleg: nette groepenkast, schema op de deur en meetgereedschap op de werkbank.',
+      hasBuddyToggle: false,
+      telRpm: 'Schema V1 · groepen',
+      telTol: 'Bruin, blauw, geel-groen',
+      telPos: 'Met uitleg',
+      subViews: [
+        {
+          img: 'assets/img/elektro/elektro_oef1_veiligheidscheck.webp',
+          label: 'De groepenkast',
+          caption: 'Veiligheidscheck met uitleg: hoofdschakelaar, aardlekschakelaars, automaten en het schema op de kastdeur.'
+        },
+        {
+          img: 'assets/img/elektro/elektro_klemmen_detail.webp',
+          label: 'De klemmen',
+          caption: 'Close-up van de schroefklemmen: bruine en blauwe aders onder de klem, en open schroefgaten waar een ader in hoort.'
+        }
+      ],
       checks: [
-        'Klasgenoot controleren op metalen horloge, ringen, kettingen en openstaande mouwen',
-        'Eigen veiligheidsbril of gelaatsscherm opzetten en kijken of de isolatie van het gereedschap (1000V) onbeschadigd is',
-        'Persoonlijk hangslot met naamkaart en gekeurde tweepolige spanningzoeker klaarleggen'
+        'De kast, het schema op de deur en het gereedschap op de werkbank bekijken terwijl de uitleg meeloopt',
+        'Zien welke ader waar hoort: bruin, blauw en geel-groen',
+        'De check afronden voordat de student zelfstandig verdergaat met aansluiten of herstellen'
       ]
     },
     E2: {
-      code: 'ONDERDEEL 2 · SCHEMA & WERKPLEK',
-      standplaats: 'Bij de meterkast & groepenkast',
-      title: 'Installatieschema lezen en werkplek controleren',
-      summary: 'Voor de meterkast of schakelkast vergelijkt de student het installatieschema en de groepenverklaring met de groepen in de kast en controleert hij of de vloer droog en vrij van obstakels is.',
-      image: 'assets/img/elektro/elektro_03_afschermen_schema.webp',
-      caption: 'Het installatieschema in de kastdeur vergelijken met de hoofdschakelaar en de juiste groep.',
+      code: 'OEFENING 2 · METERKAST AANSLUITEN ZONDER HULP',
+      standplaats: 'Meterkast · zelfstandig',
+      title: 'Meterkast aansluiten zonder hulp',
+      summary: 'Zonder meelopende uitleg sluit de student de meterkast aan. Boven de groepenkast zitten de meetvensters, de hoofdschakelaar staat op uit, en de aders gaan in de juiste kleur naar de klemmen.',
+      image: 'assets/img/elektro/elektro_meterkast.webp',
+      caption: 'Meterkast aansluiten zonder hulp: meetvensters boven de groepenkast en de hoofdschakelaar op uit.',
       hasBuddyToggle: false,
-      telRpm: 'Kast nog in bedrijf',
-      telTol: 'Arbobesluit Hfdst. 3',
-      telPos: 'Droge, vrije vloer',
+      telRpm: 'Hoofdschakelaar uit',
+      telTol: 'Zonder meelopende hulp',
+      telPos: 'Zelf aansluiten',
       checks: [
-        'Het installatieschema en de groepenverklaring lezen om de juiste groep en eventuele terugvoeding te herkennen',
-        'Controleren of de vloer droog is en er voldoende veilige werkruimte rond de meterkast of schakelkast is',
-        'Afstemmen met de vakdocent of werkverantwoordelijke voordat de voeding wordt uitgeschakeld'
+        'De meterkast zelfstandig aansluiten, zonder de uitleg van oefening 1',
+        'Aders in de juiste kleur op de klemmen zetten: bruin, blauw en geel-groen',
+        'Het schema op de deur aanhouden en de kast netjes achterlaten'
       ]
     },
     E3: {
-      code: 'ONDERDEEL 3 · SCHEIDEN & VERGRENDELEN',
-      standplaats: 'Hoofdschakelaar & eigen hangslot',
-      title: 'Volledig scheiden en vergrendelen tegen herinschakelen',
-      summary: 'Volgens de vaste stappen uit NEN 3140 en EN 50110 schakelt de student eerst de belasting af, zet de hoofdschakelaar op nul en plaatst direct een vergrendelbeugel met eigen hangslot en waarschuwingskaart.',
-      image: 'assets/img/elektro/elektro_01_loto_vergrendelen.webp',
-      caption: 'Veilig vergrendelen in VR: hoofdschakelaar op 0 en geborgd met beugel, persoonlijk hangslot en naamkaart.',
+      code: 'OEFENING 3 · CHAOS-KAST HERSTELLEN',
+      standplaats: 'Fouten zoeken en herstellen',
+      title: 'Chaos-kast herstellen',
+      summary: 'De kast is een wirwar van losse en gekruiste draden. De student zoekt de fouten en herstelt ze met draad van de haspels, de striptang, nieuwe klemmen en de schroevendraaier.',
+      image: 'assets/img/elektro/elektro_oef3_chaoskast.webp',
+      caption: 'Chaos-kast herstellen: losse draden in bruin, blauw, geel-groen en zwart, met haspels, striptang en nieuwe klemmen op de werkbank.',
       hasBuddyToggle: false,
-      telRpm: 'Schakelaar op 0 (UIT)',
-      telTol: 'NEN 3140 · Stap 1 & 2',
-      telPos: 'Sleutel bij student',
+      telRpm: 'Fouten in de kast',
+      telTol: 'Zoeken en herstellen',
+      telPos: 'Nieuwe klemmen',
       checks: [
-        'Eerst de afgaande groepen of belasting uitschakelen en daarna rustig de hoofdschakelaar op 0 zetten',
-        'Vergrendelbeugel, persoonlijk hangslot en naamkaart plaatsen zodat niemand de groepenkast per ongeluk inschakelt',
-        'Wie zonder vergrendeling in de kast wil werken, krijgt direct een rustige melding met uitleg waarom dat onveilig is'
-      ]
-    },
-    E4: {
-      code: 'ONDERDEEL 4 · TWEEPOLIG NAMETEN',
-      standplaats: 'Klemmenstrook & groepen',
-      title: 'Spanningsloosheid aantonen met een tweepolige spanningzoeker',
-      summary: 'Nooit vertrouwen op een enkelpolig fittingschroevendraaiertje of een lampje op de kast: de student voert de volledige controle uit met een tweepolige spanningzoeker volgens EN 61243-3.',
-      image: 'assets/img/elektro/elektro_02_tweepolig_meten.webp',
-      caption: 'Tweepolige meting met de spanningzoeker tussen fase, nul en aarde toont duidelijk 0 V aan.',
-      hasBuddyToggle: false,
-      telRpm: '0 V (alle geleiders)',
-      telTol: 'EN 61243-3 · Voor/na-test',
-      telPos: 'Tweepolige meter',
-      checks: [
-        'Eerst de tweepolige spanningzoeker testen op een bekende spanningsbron om zeker te weten dat het instrument werkt',
-        'Tweepolig meten tussen alle fasen onderling, tussen elke fase en nul én tussen elke fase en aarde',
-        'Direct daarna opnieuw testen op de bekende spanningsbron zodat zeker is dat de meter tijdens het meten intact bleef'
-      ]
-    },
-    E5: {
-      code: 'ONDERDEEL 5 · TERUGVOEDING & AFSCHERMEN',
-      standplaats: 'Naastgelegen actieve delen',
-      title: 'Rekening houden met terugvoeding en delen afschermen',
-      summary: 'Zitten er in de meterkast of schakelkast nog naastgelegen rails, zonnepaneelgroepen of voedingen waar spanning op kan staan? Dan schermt de student die aanrakingsveilig af met isolatieplaten.',
-      image: 'assets/img/elektro/elektro_03_afschermen_schema.webp',
-      caption: 'Plaatsen van een isolerende afschermplaat over naastgelegen delen met isolerende handschoenen (1000V).',
-      hasBuddyToggle: false,
-      telRpm: '0 V · Veilig afgeschermd',
-      telTol: 'EN 50110 · Stap 4 & 5',
-      telPos: 'Isolatieplaat geplaatst',
-      checks: [
-        'Controleren op mogelijke terugvoeding vanuit bijvoorbeeld zonnepanelen, accu-opslag of noodstroom',
-        'Isolerende afschermplaten plaatsen voor naastgelegen delen die onder spanning blijven',
-        'De werkplek overzichtelijk en aanrakingsveilig klaarzetten voor de werkzaamheden'
-      ]
-    },
-    E6: {
-      code: 'ONDERDEEL 6 · AFRONDEN & PRAKTIJKVRIJGAVE',
-      standplaats: 'Eindcontrole & overdracht',
-      title: 'Gereedschap natellen, slot verwijderen en samen vrijgeven',
-      summary: 'Na afloop kijkt de student of er geen gereedschap in de kast is achtergebleven, brengt alle afdekkingen terug aan, verwijdert zijn eigen hangslot en bespreekt het praktijkrapport met de vakdocent.',
-      image: 'assets/img/elektro/elektro_01_loto_vergrendelen.webp',
-      caption: 'Veilige afronding: meterkast of schakelkast gecontroleerd, eigen slot verwijderd en klaar voor controle door de docent.',
-      hasBuddyToggle: false,
-      telRpm: 'Klaar voor vrijgave',
-      telTol: 'Kast compleet & dicht',
-      telPos: 'A4-rapport op tablet',
-      checks: [
-        'Rustig stoppen en direct melden als tijdens het werk een beschadigde ader of onverwachte spanning opvalt',
-        'Controleren dat al het gereedschap uit de kast is en alle aanrakingsbescherming weer vastzit',
-        'Alleen het eigen hangslot weghalen en bij de echte meterkast of schakelkast de vijf praktijkpunten nalopen met de docent'
+        'Fouten in de bedrading opzoeken: losse aders, verkeerde kleuren en draden die niet op hun plek zitten',
+        'Herstellen met draad in bruin, blauw en geel-groen, een striptang en nieuwe klemmen',
+        'De kast weer leesbaar maken volgens het schema op de deur'
       ]
     }
   };
@@ -579,7 +536,8 @@
         jb.classList.toggle('is-active', jb.getAttribute('data-jump-module') === key);
       });
 
-      if (elStepCounter) elStepCounter.textContent = 'Onderdeel ' + stepNum + ' van ' + MODULE_ORDER.length;
+      const stepWord = (studioSec && studioSec.getAttribute('data-step-word')) || 'Onderdeel';
+      if (elStepCounter) elStepCounter.textContent = stepWord + ' ' + stepNum + ' van ' + MODULE_ORDER.length;
       if (elStandplaatsHint) elStandplaatsHint.textContent = m.standplaats;
       if (elProgressFill) {
         elProgressFill.style.width = ((stepNum / MODULE_ORDER.length) * 100).toFixed(2) + '%';
@@ -761,32 +719,35 @@
       EL_1: {
         key: 'EL_1',
         domain: 'elektro',
-        short: 'Elektro · 1. Buddy Check',
-        title: 'Elektrotechniek VR · 1. Buddy Check & 1000V-set',
-        vrImg: 'assets/img/elektro/elektro_00b_buddy_check_na.webp',
-        voltageV: 230,
-        circuitCode: 'Q4 · KRACHTGROEP 400/230 V',
-        note: 'Sieraden en horloge afdoen, veiligheidsbril opzetten en het 1000V-geïsoleerde gereedschap plus de tweepolige spanningzoeker vooraf controleren (NEN 3140).'
+        short: 'Elektro · 1. Veiligheidscheck',
+        title: 'Elektrotechniek VR · 1. Veiligheidscheck met uitleg',
+        vrImg: 'assets/img/elektro/elektro_oef1_veiligheidscheck.webp',
+        voltageV: 0,
+        statusLabel: 'Veiligheidscheck',
+        circuitCode: 'SCHEMA V1 · GROEPENKAST',
+        note: 'De groepenkast nalopen met uitleg: schema, gereedschap en aders in bruin, blauw en geel-groen. Geen namen van leerlingen op de bril.'
       },
       EL_3: {
         key: 'EL_3',
         domain: 'elektro',
-        short: 'Elektro · 3. Vergrendelen (LOTO)',
-        title: 'Elektrotechniek VR · 3. Scheiden & vergrendelen (LOTO)',
-        vrImg: 'assets/img/elektro/elektro_01_loto_vergrendelen.webp',
+        short: 'Elektro · 2. Meterkast',
+        title: 'Elektrotechniek VR · 2. Meterkast aansluiten zonder hulp',
+        vrImg: 'assets/img/elektro/elektro_meterkast.webp',
         voltageV: 0,
-        circuitCode: 'Q0 + Q4 · HOOFDSCHAKELAAR 0 + HANGSLOT',
-        note: 'Belasting rustig afschakelen, de juiste groep en hoofdschakelaar op 0 zetten en direct vergrendelen met persoonlijk hangslot en naamkaart (EN 50110).'
+        statusLabel: 'Meterkast',
+        circuitCode: 'METERKAST · HOOFDSCHAKELAAR UIT',
+        note: 'De meterkast zelfstandig aansluiten, zonder meelopende uitleg, met de aders in de juiste kleur op de klemmen.'
       },
       EL_4: {
         key: 'EL_4',
         domain: 'elektro',
-        short: 'Elektro · 4. Tweepolig 0 V',
-        title: 'Elektrotechniek VR · 4. Tweepolig nameten (0 V)',
-        vrImg: 'assets/img/elektro/elektro_02_tweepolig_meten.webp',
+        short: 'Elektro · 3. Chaos-kast',
+        title: 'Elektrotechniek VR · 3. Chaos-kast herstellen',
+        vrImg: 'assets/img/elektro/elektro_oef3_chaoskast.webp',
         voltageV: 0,
-        circuitCode: 'Q4 · L1-L2-L3-N-PE = 0,0 V',
-        note: 'Tweepolige spanningzoeker vooraf en achteraf op een bekende spanningsbron testen en tussen alle geleiders onderling én tegen aarde 0 V aantonen.'
+        statusLabel: 'Chaos-kast',
+        circuitCode: 'CHAOS-KAST · FOUTEN HERSTELLEN',
+        note: 'Fouten in de losse bedrading zoeken en herstellen met draad, striptang en nieuwe klemmen.'
       },
       M1: {
         key: 'M1',
@@ -840,33 +801,33 @@
 
     const DD_DOMAIN_PHYS = {
       elektro: {
-        cardTitle: '✅ 5-Punts Praktijkvrijgave (Echte Meterkast of Schakelkast)',
-        cardIntro: 'Loop deze vijf vaste veiligheidspunten samen met de student na bij de echte oefenkast of verdeler in het praktijklokaal:',
-        boxTitle: 'PRAKTIJKVRIJGAVE ECHTE SCHAKELKAST:',
-        appSub: 'Elektrotechniek VR · Algemene voorbereiding (NL & EU-richtlijnen) · Docent Dashboard v2.4.0',
-        prepName: 'Elektrotechniek VR (NEN 3140 & EN 50110)',
-        printTitle: 'TechBuilds VR — Praktijkoverzicht & Vrijgave (Elektrotechniek VR)',
+        cardTitle: '✅ Nabespreking bij de echte groepenkast (geen certificaat)',
+        cardIntro: 'De VR-oefening geeft geen bevoegdheid, geen VOP-, VP- of IV-aanwijzing en geen certificaat. Loop bij de echte kast na wat de student in VR heeft gedaan:',
+        boxTitle: 'NABESPREKING ECHTE GROEPENKAST:',
+        appSub: 'Elektrotechniek VR · Drie doe-oefeningen aan de groepenkast · Docent Dashboard v2.4.0',
+        prepName: 'Elektrotechniek VR (groepenkast, drie doe-oefeningen)',
+        printTitle: 'TechBuilds VR — Resultatenoverzicht (Elektrotechniek VR)',
         items: [
-          { val: 'Punt 1: Veiligheidsbril op, sieraden af en 1000V-gereedschap gecontroleerd', html: '<strong>Punt 1:</strong> Veiligheidsbril op, sieraden af en 1000V-gereedschap gecontroleerd' },
-          { val: 'Punt 2: Juiste groep en installatieschema op jullie schakelkast aangewezen', html: '<strong>Punt 2:</strong> Juiste groep en installatieschema op jullie schakelkast aangewezen' },
-          { val: 'Punt 3: Hoofdschakelaar op 0 en eigen hangslot met naamkaart geplaatst', html: '<strong>Punt 3:</strong> Hoofdschakelaar op 0 en eigen hangslot met naamkaart geplaatst' },
-          { val: 'Punt 4: Tweepolige spanningzoeker vooraf en achteraf getest (0 V aangetoond)', html: '<strong>Punt 4:</strong> Tweepolige spanningzoeker vooraf en achteraf getest (0 V aangetoond)' },
-          { val: 'Punt 5: Naastgelegen delen afgeschermd en vrijgegeven door vakdocent', html: '<strong>Punt 5:</strong> Naastgelegen delen afgeschermd en vrijgegeven door vakdocent' }
+          { val: 'Punt 1: Veiligheidscheck met uitleg doorlopen', html: '<strong>Punt 1:</strong> Veiligheidscheck met uitleg doorlopen' },
+          { val: 'Punt 2: Meterkast aangesloten zonder hulp, aders in de juiste kleur', html: '<strong>Punt 2:</strong> Meterkast aangesloten zonder hulp, aders in de juiste kleur' },
+          { val: 'Punt 3: Chaos-kast: fouten gevonden en hersteld', html: '<strong>Punt 3:</strong> Chaos-kast: fouten gevonden en hersteld' },
+          { val: 'Punt 4: Toets gemaakt en resultaten bekeken', html: '<strong>Punt 4:</strong> Toets gemaakt en resultaten bekeken' },
+          { val: 'Punt 5: Bij de echte kast blijft de docent verantwoordelijk', html: '<strong>Punt 5:</strong> Bij de echte kast blijft de docent verantwoordelijk' }
         ],
         rowsHtml:
           '<tr>' +
-            '<td style="padding:6px 8px;border:1px solid #DCE6F1;font-weight:700;">1–2 · Buddy &amp; Schema</td>' +
-            '<td style="padding:6px 8px;border:1px solid #DCE6F1;">Sieraden af, 1000V-gereedschap gecontroleerd &amp; installatieschema gelezen</td>' +
+            '<td style="padding:6px 8px;border:1px solid #DCE6F1;font-weight:700;">1 · Veiligheidscheck</td>' +
+            '<td style="padding:6px 8px;border:1px solid #DCE6F1;">Groepenkast nagelopen met uitleg, aders bruin, blauw en geel-groen</td>' +
             '<td style="padding:6px 8px;border:1px solid #DCE6F1;color:#15803D;font-weight:700;">✓ Doorlopen</td>' +
           '</tr>' +
           '<tr>' +
-            '<td style="padding:6px 8px;border:1px solid #DCE6F1;font-weight:700;">3 · Vergrendelen (LOTO)</td>' +
-            '<td style="padding:6px 8px;border:1px solid #DCE6F1;">Belasting afgeschakeld, hoofdschakelaar op 0 &amp; persoonlijk hangslot geplaatst</td>' +
+            '<td style="padding:6px 8px;border:1px solid #DCE6F1;font-weight:700;">2 · Meterkast</td>' +
+            '<td style="padding:6px 8px;border:1px solid #DCE6F1;">Meterkast aangesloten zonder meelopende hulp</td>' +
             '<td style="padding:6px 8px;border:1px solid #DCE6F1;color:#15803D;font-weight:700;">✓ Doorlopen</td>' +
           '</tr>' +
           '<tr>' +
-            '<td style="padding:6px 8px;border:1px solid #DCE6F1;font-weight:700;">4–6 · Nameten &amp; Afronden</td>' +
-            '<td style="padding:6px 8px;border:1px solid #DCE6F1;">Tweepolig 0 V aangetoond (voor/na-test), naastgelegen delen afgeschermd</td>' +
+            '<td style="padding:6px 8px;border:1px solid #DCE6F1;font-weight:700;">3 · Chaos-kast</td>' +
+            '<td style="padding:6px 8px;border:1px solid #DCE6F1;">Fouten gezocht en hersteld, plus toets en resultatenoverzicht</td>' +
             '<td style="padding:6px 8px;border:1px solid #DCE6F1;color:#0B5ED7;font-weight:700;">✓ Geoefend</td>' +
           '</tr>'
       },
@@ -1149,7 +1110,7 @@
       ctx.fillStyle = '#E2E8F0';
       ctx.font = '600 11px Inter, sans-serif';
       const rightStat = ex.domain === 'elektro'
-        ? (h.paused ? 'Gepauzeerd' : (ex.voltageV + ' V · NEN 3140'))
+        ? (h.paused ? 'Gepauzeerd' : (ex.statusLabel || 'Groepenkast'))
         : (h.paused ? '0 RPM' : (ex.rpm + ' RPM · v2.5.7'));
       ctx.fillText('1e-persoon VR · ' + h.name + ' · ' + rightStat, 18, 28);
 
@@ -1168,7 +1129,7 @@
       ctx.font = '600 11px "JetBrains Mono", monospace';
       if (ex.domain === 'elektro') {
         const elTele = h.freeze
-          ? '⚠ Veiligheidsmelding: eerst hoofdschakelaar vergrendelen (LOTO)'
+          ? '⚠ Veiligheidsmelding: oefening stilgezet, lees de uitleg'
           : (ex.circuitCode + ' · Voor/na-test ' + (h.testerChecked ? 'OK ✓' : 'open'));
         ctx.fillText(elTele, 12, ht - 11);
       } else {
@@ -1218,7 +1179,7 @@
         ctx.fillText('2D INSTALLATIESCHEMA · ' + ex.short.toUpperCase(), 20, 29);
         ctx.fillStyle = '#0B5ED7';
         ctx.font = '600 10.5px "JetBrains Mono", monospace';
-        ctx.fillText('NEN 3140 & EN 50110', w - 142, 29);
+        ctx.fillText('BRUIN · BLAUW · GEEL-GROEN', w - 196, 29);
 
         const rails = ['L1', 'L2', 'L3', 'N', 'PE'];
         const railColors = ['#0B192C', '#0B192C', '#0B192C', '#0B5ED7', '#15803D'];
@@ -1233,8 +1194,10 @@
         ctx.strokeRect(52, 66, w - 104, 34);
         ctx.fillStyle = '#0B192C';
         ctx.font = '700 10.5px "JetBrains Mono", monospace';
-        const lotoState = ex.voltageV === 0 ? 'Q0 = 0 (VERGRENDELD · LOTO HANGSLOT ✓)' : 'Q0 = 1 (VOORBEREIDING & 1000V-CHECK)';
-        ctx.fillText(lotoState, 64, 87);
+        const kastState = ex.key === 'EL_4'
+          ? 'CHAOS-KAST · FOUTEN ZOEKEN EN HERSTELLEN'
+          : (ex.key === 'EL_3' ? 'METERKAST · AANSLUITEN ZONDER HULP' : 'VEILIGHEIDSCHECK · MET UITLEG');
+        ctx.fillText(kastState, 64, 87);
 
         /* Geleiders L1, L2, L3, N, PE + klemmenstrook X4 */
         rails.forEach(function (lbl, idx) {
@@ -1279,14 +1242,14 @@
 
         ctx.fillStyle = '#D97706';
         ctx.font = '700 10.5px "JetBrains Mono", monospace';
-        ctx.fillText('2-polige meting (' + rails[activeIdx] + '–N): ' + ex.voltageV + ',0 V', 64, 128);
+        ctx.fillText('Klem ' + rails[activeIdx] + ' · ader in de juiste kleur', 64, 128);
 
         /* Titelblok onderaan */
         ctx.fillStyle = '#0B192C';
         ctx.fillRect(10, ht - 34, w - 20, 24);
         ctx.fillStyle = '#FFFFFF';
         ctx.font = '600 10.5px "JetBrains Mono", monospace';
-        ctx.fillText('TechBuilds VR · Tweepolig testen voor/na meting · 0 V aantonen', 18, ht - 18);
+        ctx.fillText('TechBuilds VR · Groepenkast · bruin, blauw en geel-groen', 18, ht - 18);
         return;
       }
 
@@ -1430,7 +1393,7 @@
           badgeStyle = 'background:var(--dd-err-bg);color:var(--dd-err);border:1px solid var(--dd-err-border);';
           badgeText = '⚠ Veiligheidsstop';
           subHint = ex.domain === 'elektro'
-            ? 'Eerst vergrendelen (LOTO) · leest uitleg in VR'
+            ? 'Oefening stilgezet · leest de uitleg in VR'
             : 'Sleutel nog in klauwplaat · leest uitleg in VR';
         }
 
@@ -2169,9 +2132,9 @@
       domeinOption: 'Installatie- & Klimaattechniek'
     },
     elektro: {
-      img: 'assets/img/elektro/elektro_01_loto_vergrendelen.webp',
-      alt: 'Algemene technische VR-applicatie voor meterkast, groepenkast en schakelkast volgens NEN 3140 en EN 50110',
-      caption: 'Elektrotechniek & Energie: spanningsloos werken bij meterkast en schakelkast (NEN 3140 & EN 50110) · ook uitbreidbaar op maat',
+      img: 'assets/img/elektro/elektro_meterkast.webp',
+      alt: 'Meterkast in VR met meetvensters, hoofdschakelaar op uit en bedrading in bruin, blauw en geel-groen',
+      caption: 'Elektrotechniek VR: drie doe-oefeningen aan de groepenkast · op maat uit te breiden naar andere kasten en installaties',
       domeinOption: 'Elektrotechniek & Energie (Meterkast & Schakelkast)'
     },
     mechatronica: {
@@ -2312,9 +2275,9 @@
   const MODULE_CHOICES = {
     elektro: {
       fee: 0,
-      sub: '1 VR-applicatie inbegrepen: Elektrotechniek VR — Meterkast & schakelkast (NEN 3140 & EN 50110)',
+      sub: '1 VR-applicatie inbegrepen: Elektrotechniek VR — drie doe-oefeningen aan de groepenkast',
       feeText: '€ 0,- (inbegrepen)',
-      formValue: 'Elektrotechniek VR — Meterkast, groepenkast & schakelkast (inbegrepen)'
+      formValue: 'Elektrotechniek VR — Groepenkast: veiligheidscheck, meterkast en chaos-kast (inbegrepen)'
     },
     draaibank: {
       fee: 0,
@@ -2357,12 +2320,12 @@
       annual: 2500,
       firstYearIncluded: false,
       heroImg: 'assets/img/hardware/hardware_02_mobiele_vr_kar_10_en_tablet.webp',
-      heroCaption: 'Optie 2 (€ 15.000,-): Mobiele VR-Kar 10 met exact 10 VR-brillen (Bril 01 t/m 10), ingebouwde 5G-verbinding en 13,1-inch docenttablet op één stopcontact',
+      heroCaption: 'Optie 2 (€ 15.000,-): Mobiele VR-Kar 10 met 10 VR-brillen. De docent-tablet met 5G is zelf de hotspot. Eén stopcontact.',
       unitSingle: '1 VR-Kar 10 (10 VR-brillen)',
       unitPlural: 'VR-Karren 10',
-      hwSub: 'Verrijdbare oplaadkar (1 stekker) + 10 VR-brillen + ingebouwde wifi- en 5G-router + 13,1-inch docenttablet (v2.4.0)',
-      srvSub: 'Centraal beheer van alle brillen, onbeperkt 5G én elk jaar onderhoud op school',
-      ruleHint: 'Inclusief onbeperkt 5G in de kar en onze jaarlijkse onderhoudsbeurt op school (€ 2.500,-/jr excl. BTW).',
+      hwSub: 'Verrijdbare oplaadkar (1 stekker) + 10 VR-brillen + docent-tablet met 5G als hotspot (v2.4.0)',
+      srvSub: 'Centraal beheer van alle brillen, 5G op de docent-tablet én elk jaar onderhoud op school',
+      ruleHint: 'De tablet met 5G is de hotspot voor deze 10 brillen. Jaarlijks onderhoud op school (€ 2.500,-/jr excl. BTW).',
       formValue: 'Optie 2: Complete VR-Kar 10 (€ 15.000,- excl. BTW + € 2.500,-/jr service & 5G)'
     },
     'optie-3-vr-kar-20': {
@@ -2374,12 +2337,12 @@
       annual: 3500,
       firstYearIncluded: false,
       heroImg: 'assets/img/hardware/hardware_03_mobiele_vr_kar_20_en_tablet.webp',
-      heroCaption: 'Optie 3 (€ 25.000,-): Brede mobiele VR-Kar 20 met exact 20 VR-brillen (Bril 01 t/m 20), ingebouwde 5G-verbinding en 13,1-inch docenttablet voor hele klassen',
+      heroCaption: 'Optie 3 (€ 25.000,-): Mobiele VR-Kar 20 met 20 VR-brillen, docent-tablet met 5G en een eigen router. Eén stopcontact.',
       unitSingle: '1 VR-Kar 20 (20 VR-brillen)',
       unitPlural: 'VR-Karren 20',
-      hwSub: 'Verrijdbare 20-vaks oplaadkar (1 stekker) + 20 VR-brillen + ingebouwde wifi- en 5G-router + 13,1-inch docenttablet (v2.4.0)',
-      srvSub: 'Centraal beheer van alle 20 brillen, onbeperkt 5G én elk jaar onderhoud op school',
-      ruleHint: 'Voor hele klassen tegelijk, inclusief onbeperkt 5G en jaarlijks onderhoud op school (€ 3.500,-/jr excl. BTW).',
+      hwSub: 'Verrijdbare 20-vaks oplaadkar (1 stekker) + 20 VR-brillen + eigen router naast de docent-tablet met 5G (v2.4.0)',
+      srvSub: 'Centraal beheer van alle 20 brillen, 5G op de docent-tablet én elk jaar onderhoud op school',
+      ruleHint: 'Meer dan ongeveer 10 brillen: eigen router naast de tablet met 5G. Jaarlijks onderhoud op school (€ 3.500,-/jr excl. BTW).',
       formValue: 'Optie 3: Complete VR-Kar 20 (€ 25.000,- excl. BTW + € 3.500,-/jr service & 5G)'
     }
   };

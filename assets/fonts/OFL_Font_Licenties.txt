@@ -6,7 +6,7 @@ TECHBUILDS VR — LETTERTYPE LICENTIEOVERZICHT (SIL OPEN FONT LICENSE 1.1)
 
 2. Inter (400 Regular, 500 Medium, 600 SemiBold, 700 Bold)
    Ontwerper: Rasmus Andersson — Licentie: SIL Open Font License 1.1 (OFL)
-   Gebruik: Broodtekst, website-UI, in-VR instructiepanelen (Meta Quest) en docentdashboard.
+   Gebruik: Broodtekst, website-UI, in-VR instructiepanelen op de VR-bril en docentdashboard.
 
 3. JetBrains Mono (400 Regular, 600 SemiBold)
    Ontwerper: JetBrains / Philipp Nurullin — Licentie: SIL Open Font License 1.1 (OFL)
