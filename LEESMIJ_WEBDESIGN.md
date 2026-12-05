@@ -1,4 +1,4 @@
-# TechBuilds VR — Publieke Website (`webdesign` v2.8.0)
+# TechBuilds VR — Publieke Website (`webdesign` v2.8.1)
 
 **Merknaam:** TechBuilds VR  
 **Tagline:** *Veilig trainen. Vakbekwaam bouwen.*  
@@ -37,6 +37,14 @@ Deze map bevat de volledige, zelfstandige website in **HTML5, CSS en JavaScript*
 ---
 
 ## Changelog
+
+### v2.8.1
+
+- **Docent Dashboard:** de vier schermafbeeldingen zijn vervangen door echte schermen van de huidige Docent-app (donker thema, 16:10): overzicht brillen, training kiezen en starten, melding van de bril en koppelen met PIN. Elk scherm in 800 en 1600 px breed (`.webp`, kwaliteit 90) met `srcset`/`sizes`. De knoppen en bijschriften op `docentapp-tablet.html` zijn daarop aangepast.
+- **Elektrotechniek VR:** de vier beelden (veiligheidscheck, chaos-kast, meterkast, klemmen) zijn vervangen door scherpere schermafbeeldingen uit de huidige app (16:9, 960 en 1920 px breed, `.webp`, kwaliteit 82, met `srcset`). Nieuw: close-up van de kWh-meter als tweede beeld bij oefening 2.
+- **Draaibank VR:** alt-teksten van de afbeeldingen zijn neutraal gemaakt, zonder versienummer.
+- Foto's in de hero, de VR-kar en de docenttablet-productfoto's, en de Open Graph-afbeelding zijn niet gewijzigd.
+- Een kleine hulpfunctie in `assets/js/main.js` zet bij het wisselen van beeld ook de bijbehorende `srcset`.
 
 ### v2.8.0
 

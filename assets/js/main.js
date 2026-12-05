@@ -18,6 +18,19 @@
     } catch (_) { /* ignore */ }
   }
   const cleanupFns = [];
+
+  /* Zet een afbeelding en bijbehorende srcset (waar varianten bestaan: -1920/-960 en -1600/-800). */
+  function setImgSrc(el, src) {
+    if (!el) return;
+    const m = /^(.*)-(1920|1600)\.webp$/.exec(src);
+    if (m) {
+      const small = m[2] === '1920' ? '960' : '800';
+      el.srcset = m[1] + '-' + small + '.webp ' + small + 'w, ' + src + ' ' + m[2] + 'w';
+    } else {
+      el.removeAttribute('srcset');
+    }
+    el.src = src;
+  }
   window.__tbCleanup = function () {
     while (cleanupFns.length > 0) {
       const fn = cleanupFns.pop();
@@ -146,22 +159,22 @@
       linkHref: 'modules.html'
     },
     elektro: {
-      img: 'assets/img/elektro/elektro_oef1_veiligheidscheck.webp',
+      img: 'assets/img/elektro/elektro_oef1_veiligheidscheck-1920.webp',
       alt: 'Oefening Veiligheidscheck met uitleg: groepenkast in VR met hoofdschakelaar, aardlekschakelaars, automaten en bedrading in bruin, blauw en geel-groen',
       caption: 'Elektrotechniek VR: drie doe-oefeningen aan een groepenkast (veiligheidscheck, meterkast aansluiten, chaos-kast herstellen), plus toets, optionele theorie en resultaten',
       linkText: 'Bekijk Elektrotechniek VR →',
       linkHref: 'training-elektrotechniek.html'
     },
     tablet: {
-      img: 'assets/img/dashboard/dashboard_01_klasoverzicht_v2_4.webp',
-      alt: 'Tabblad 1 Klasoverzicht van het lichte Docent Dashboard v2.4.0 op de 13,1-inch docenttablet met 10 genummerde brillen en keuze tussen VR-applicaties',
-      caption: 'Docent Dashboard v2.4.0: meerdere VR-applicaties klaarzetten, pas meekijken zodra een student rechtsboven in VR op ‘Hulp nodig’ tikt (AVG) en gezamenlijk afsluiten',
+      img: 'assets/img/dashboard/dashboard_01_overzicht_brillen-1600.webp',
+      alt: 'Overzicht brillen in het Docent Dashboard op de 13,1-inch docenttablet: 15 genummerde tegels met per bril de app, het batterijniveau en de status',
+      caption: 'Docent Dashboard: per bril de app, de batterij en de status zien, een training kiezen en starten, en eenmalig een bril koppelen. Alleen brilnummers, geen leerlingnamen',
       linkText: 'Bekijk het Docent Dashboard →',
       linkHref: 'docentapp-tablet.html#live-simulator'
     },
     modules: {
       img: 'assets/img/draaibank/draaibank_06_vr_keuzemenu_3_onderdelen.webp',
-      alt: 'Vernieuwd XL-startmenu in Draaibank VR v2.5.7 met vector-iconen voor 1. De Buddy Check, 2. Voorbereiden en Veiligheid, 3. Gebruik: 5 Objecten en de knop Hulp nodig rechtsboven',
+      alt: 'Startmenu van Draaibank VR met 3 onderdelen: 1. De Buddy Check, 2. Voorbereiden en Veiligheid, 3. Praktijk met 5 objecten, en de knop Hulp nodig rechtsboven',
       caption: 'Draaibank VR (v2.5.7): 1. De Buddy Check (1-klik sieraden) · 2. Voorbereiden & noodstop · 3. Praktijkgebruik (5 werkstukken in 2 fasen)',
       linkText: 'Bekijk Draaibank VR →',
       linkHref: 'training-draaibank.html'
@@ -204,7 +217,7 @@
         elHeroImg.classList.add('is-switching');
         if (switchTimer) clearTimeout(switchTimer);
         switchTimer = setTimeout(function () {
-          elHeroImg.src = sc.img;
+          setImgSrc(elHeroImg, sc.img);
           elHeroImg.alt = sc.alt;
           elHeroImg.classList.remove('is-switching');
         }, 105);
@@ -344,7 +357,7 @@
       standplaats: 'Groepenkast · met uitleg',
       title: 'Veiligheidscheck met uitleg',
       summary: 'De student loopt een echte groepenkast in VR na, met uitleg bij elke stap. Op de werkbank liggen de spanningzoeker, de multimeter, de voltstick en de proefbron. In de kast zitten de hoofdschakelaar, de aardlekschakelaars en de automaten, met aders in bruin, blauw en geel-groen.',
-      image: 'assets/img/elektro/elektro_oef1_veiligheidscheck.webp',
+      image: 'assets/img/elektro/elektro_oef1_veiligheidscheck-1920.webp',
       caption: 'Veiligheidscheck met uitleg: nette groepenkast, schema op de deur en meetgereedschap op de werkbank.',
       hasBuddyToggle: false,
       telRpm: 'Schema V1 · groepen',
@@ -352,12 +365,12 @@
       telPos: 'Met uitleg',
       subViews: [
         {
-          img: 'assets/img/elektro/elektro_oef1_veiligheidscheck.webp',
+          img: 'assets/img/elektro/elektro_oef1_veiligheidscheck-1920.webp',
           label: 'De groepenkast',
           caption: 'Veiligheidscheck met uitleg: hoofdschakelaar, aardlekschakelaars, automaten en het schema op de kastdeur.'
         },
         {
-          img: 'assets/img/elektro/elektro_klemmen_detail.webp',
+          img: 'assets/img/elektro/elektro_klemmen_detail-1920.webp',
           label: 'De klemmen',
           caption: 'Close-up van de schroefklemmen: bruine en blauwe aders onder de klem, en open schroefgaten waar een ader in hoort.'
         }
@@ -373,9 +386,21 @@
       standplaats: 'Meterkast · zelfstandig',
       title: 'Meterkast aansluiten zonder hulp',
       summary: 'Zonder meelopende uitleg sluit de student de meterkast aan. Boven de groepenkast zitten de meetvensters, de hoofdschakelaar staat op uit, en de aders gaan in de juiste kleur naar de klemmen.',
-      image: 'assets/img/elektro/elektro_meterkast.webp',
+      image: 'assets/img/elektro/elektro_meterkast-1920.webp',
       caption: 'Meterkast aansluiten zonder hulp: meetvensters boven de groepenkast en de hoofdschakelaar op uit.',
       hasBuddyToggle: false,
+      subViews: [
+        {
+          img: 'assets/img/elektro/elektro_meterkast-1920.webp',
+          label: 'De meterkast',
+          caption: 'Meterkast aansluiten zonder hulp: meetvensters boven de groepenkast en de hoofdschakelaar op uit.'
+        },
+        {
+          img: 'assets/img/elektro/elektro_kwh_meter-1920.webp',
+          label: 'De kWh-meter',
+          caption: 'Close-up van de kWh-meter in de meterkast, met het display met de meterstand.'
+        }
+      ],
       telRpm: 'Hoofdschakelaar uit',
       telTol: 'Zonder meelopende hulp',
       telPos: 'Zelf aansluiten',
@@ -390,7 +415,7 @@
       standplaats: 'Fouten zoeken en herstellen',
       title: 'Chaos-kast herstellen',
       summary: 'De kast is een wirwar van losse en gekruiste draden. De student zoekt de fouten en herstelt ze met draad van de haspels, de striptang, nieuwe klemmen en de schroevendraaier.',
-      image: 'assets/img/elektro/elektro_oef3_chaoskast.webp',
+      image: 'assets/img/elektro/elektro_oef3_chaoskast-1920.webp',
       caption: 'Chaos-kast herstellen: losse draden in bruin, blauw, geel-groen en zwart, met haspels, striptang en nieuwe klemmen op de werkbank.',
       hasBuddyToggle: false,
       telRpm: 'Fouten in de kast',
@@ -473,7 +498,7 @@
             });
             syncM1View();
           } else {
-            if (elImg) elImg.src = sv.img;
+            if (elImg) setImgSrc(elImg, sv.img);
             if (elCaption) elCaption.textContent = sv.caption;
             renderSubViews(m);
           }
@@ -494,7 +519,7 @@
       }
 
       if (elImg && activeModKey === FIRST_MOD_KEY) {
-        elImg.src = isBefore ? m.altImage : m.image;
+        setImgSrc(elImg, isBefore ? m.altImage : m.image);
       }
       if (elCaption && activeModKey === FIRST_MOD_KEY) {
         elCaption.textContent = isBefore ? m.altCaption : m.caption;
@@ -547,7 +572,7 @@
       if (elTitle) elTitle.textContent = m.title;
       if (elSummary) elSummary.textContent = m.summary;
       if (elImg) {
-        elImg.src = (key === FIRST_MOD_KEY && m1State === 'before') ? m.altImage : m.image;
+        setImgSrc(elImg, (key === FIRST_MOD_KEY && m1State === 'before') ? m.altImage : m.image);
         elImg.alt = m.title;
       }
       if (elCaption) {
@@ -658,24 +683,24 @@
    * ------------------------------------------------------------------ */
   const DD_HERO_SHOTS = {
     '1': {
-      img: 'assets/img/dashboard/dashboard_01_klasoverzicht_v2_4.webp',
-      alt: 'Tabblad 1 Klasoverzicht van het lichte Docent Dashboard v2.4.0 met 10 genummerde VR-brillen (Bril 01 t/m Bril 10), keuze uit Elektrotechniek VR en Draaibank VR en oranje melding bij Hulp nodig',
-      caption: '<strong>Tab 1 — Klasoverzicht (Bril 01 t/m 10):</strong> VR-applicaties openen, een oefening klaarzetten voor de groep en direct zien wie rechtsboven in VR op ‘Hulp nodig’ tikt.'
+      img: 'assets/img/dashboard/dashboard_01_overzicht_brillen-1600.webp',
+      alt: 'Overzicht brillen in het Docent Dashboard op de 13,1-inch docenttablet: 15 genummerde tegels met per bril de app, het batterijniveau en de status',
+      caption: '<strong>1 — Overzicht brillen:</strong> per bril zie je de app, de batterij en de status. Tik op een bril om hem te bedienen. Alleen brilnummer, geen namen.'
     },
     '2': {
-      img: 'assets/img/dashboard/dashboard_02_avg_zelfstudie_klaarzetten_v2_4.webp',
-      alt: 'Tabblad 2 Leerling en Klaarzetten met 10 genummerde brillen in AVG-zelfstudiemodus zonder live videobeeld zolang de student niet op Hulp nodig heeft getikt',
-      caption: '<strong>Tab 2a — Zelfstandig (AVG):</strong> geen ongevraagde videostream; de docent ziet per brilnummer (01–10) alleen het actieve onderdeel en zet VR-applicaties klaar.'
+      img: 'assets/img/dashboard/dashboard_02_training_kiezen_starten-1600.webp',
+      alt: 'Training kiezen en starten in het Docent Dashboard: Bril 01 geselecteerd met de modus Vrij of Begeleid, keuze van het onderdeel, de startknop, de taal op de bril en een kort bericht',
+      caption: '<strong>2 — Training kiezen en starten:</strong> kies per bril de modus (vrij of begeleid), het onderdeel en de taal, en start. Een kort bericht naar de bril wordt niet bewaard.'
     },
     '3': {
-      img: 'assets/img/dashboard/dashboard_03_live_meekijken_hulp_nodig_v2_4.webp',
-      alt: 'Tabblad 2 Live meekijken geopend nadat de student rechtsboven in VR op Hulp nodig tikte, met 1e-persoons VR-beeld naast het 2D-schema of de werktekening',
-      caption: '<strong>Tab 2b — Na ‘Hulp nodig’ in VR:</strong> live 1e-persoons VR-beeld (max. 1 bril tegelijk) naast het 2D-schema of de werktekening en groene knop ‘Hulp afgerond’.'
+      img: 'assets/img/dashboard/dashboard_03_melding_van_de_bril-1600.webp',
+      alt: 'Detail van Bril 06 in het Docent Dashboard met een melding van de bril en de knoppen Pauze, Stop, Opnieuw, Vorige stap en Volgende stap',
+      caption: '<strong>3 — Melding van de bril:</strong> een melding van de bril verschijnt bij die bril. Bedien de oefening met pauze, stop, opnieuw en vorige of volgende stap.'
     },
     '4': {
-      img: 'assets/img/dashboard/dashboard_04_vrijgave_a4_rapport_v2_4.webp',
-      alt: 'Tabblad 3 Vrijgave en A4 Rapport met geoefende onderdelen, 5-punts controlelijst voor de echte installatie of machine, handtekeningveld voor de tekenpen en A4-voorbeeld',
-      caption: '<strong>Tab 3 — Vrijgave &amp; A4 Rapport:</strong> geoefende onderdelen en 5 vaste veiligheidspunten bij de echte kast of machine nalopen, ondertekenen met de tekenpen en lokaal printen.'
+      img: 'assets/img/dashboard/dashboard_04_koppelen_met_pin-1600.webp',
+      alt: 'Koppelen met PIN in het Docent Dashboard: de docent voert de viercijferige PIN uit de docentinstelling op de bril in om Bril 13 eenmalig te koppelen',
+      caption: '<strong>4 — Koppelen met PIN:</strong> eenmalig koppelen met de PIN uit de docentinstelling op de bril. Daarna onthoudt de tablet de bril.'
     }
   };
 
@@ -701,7 +726,7 @@
           elDdHeroImg.classList.add('is-switching');
           if (ddHeroTimer) clearTimeout(ddHeroTimer);
           ddHeroTimer = setTimeout(function () {
-            elDdHeroImg.src = shot.img;
+            setImgSrc(elDdHeroImg, shot.img);
             elDdHeroImg.alt = shot.alt;
             elDdHeroImg.classList.remove('is-switching');
           }, 95);
@@ -721,7 +746,7 @@
         domain: 'elektro',
         short: 'Elektro · 1. Veiligheidscheck',
         title: 'Elektrotechniek VR · 1. Veiligheidscheck met uitleg',
-        vrImg: 'assets/img/elektro/elektro_oef1_veiligheidscheck.webp',
+        vrImg: 'assets/img/elektro/elektro_oef1_veiligheidscheck-1920.webp',
         voltageV: 0,
         statusLabel: 'Veiligheidscheck',
         circuitCode: 'SCHEMA V1 · GROEPENKAST',
@@ -732,7 +757,7 @@
         domain: 'elektro',
         short: 'Elektro · 2. Meterkast',
         title: 'Elektrotechniek VR · 2. Meterkast aansluiten zonder hulp',
-        vrImg: 'assets/img/elektro/elektro_meterkast.webp',
+        vrImg: 'assets/img/elektro/elektro_meterkast-1920.webp',
         voltageV: 0,
         statusLabel: 'Meterkast',
         circuitCode: 'METERKAST · HOOFDSCHAKELAAR UIT',
@@ -743,7 +768,7 @@
         domain: 'elektro',
         short: 'Elektro · 3. Chaos-kast',
         title: 'Elektrotechniek VR · 3. Chaos-kast herstellen',
-        vrImg: 'assets/img/elektro/elektro_oef3_chaoskast.webp',
+        vrImg: 'assets/img/elektro/elektro_oef3_chaoskast-1920.webp',
         voltageV: 0,
         statusLabel: 'Chaos-kast',
         circuitCode: 'CHAOS-KAST · FOUTEN HERSTELLEN',
@@ -2132,7 +2157,7 @@
       domeinOption: 'Installatie- & Klimaattechniek'
     },
     elektro: {
-      img: 'assets/img/elektro/elektro_meterkast.webp',
+      img: 'assets/img/elektro/elektro_meterkast-1920.webp',
       alt: 'Meterkast in VR met meetvensters, hoofdschakelaar op uit en bedrading in bruin, blauw en geel-groen',
       caption: 'Elektrotechniek VR: drie doe-oefeningen aan de groepenkast · op maat uit te breiden naar andere kasten en installaties',
       domeinOption: 'Elektrotechniek & Energie (Meterkast & Schakelkast)'
@@ -2174,7 +2199,7 @@
           elMwImg.classList.add('is-switching');
           if (mwTimer) clearTimeout(mwTimer);
           mwTimer = setTimeout(function () {
-            elMwImg.src = sc.img;
+            setImgSrc(elMwImg, sc.img);
             elMwImg.alt = sc.alt;
             elMwImg.classList.remove('is-switching');
           }, 100);
