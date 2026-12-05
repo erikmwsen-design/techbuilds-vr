@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Docent Dashboard — Eén Regietablet voor Technische VR-Applicaties | TechBuilds VR</title>
-  <meta name="description" content="School kiest voor een mobiele VR-kar (10 of 20 brillen) of losse docenttablet. Het Docent Dashboard v2.4.0 begeleidt al onze technische VR-applicaties (zoals Elektrotechniek VR, maatwerk en Draaibank VR v2.5.7): apps klaarzetten, pas meekijken na ‘Hulp nodig’ (AVG) en gezamenlijk afsluiten." />
+  <meta name="description" content="De docent ziet en bestuurt alle VR-brillen vanaf de tablet. Koppelen gaat eenmalig via USB-C en daarna draadloos, met een docent-PIN op de bril. Geen namen van leerlingen; lesgegevens blijven op het lokale netwerk. De tablet met 5G is de hotspot tot ongeveer 10 brillen." />
   <meta property="og:title" content="Docent Dashboard v2.4.0 — Eén regie voor technische VR-applicaties | TechBuilds VR" />
   <meta property="og:description" content="Lichte Blueprint-weergave in 3 overzichtelijke tabbladen: 1. Klasoverzicht (Bril 01..10/20), 2. Leerling &amp; Klaarzetten (met ‘Hulp nodig’-knop rechtsboven in VR) en 3. Vrijgave &amp; A4 Rapport." />
   <meta property="og:image" content="assets/img/logo/OpenGraph_Social_Preview_1200x630.png" />
@@ -71,7 +71,7 @@
             <span class="section-kicker" style="margin-bottom:0.5rem;display:block;">Docent Dashboard v2.4.0 · Eén regie voor al jullie VR-applicaties</span>
             <h1 class="h1-page">School kiest voor VR-kar of tablet. Eén dashboard voor elke VR-applicatie.</h1>
             <p class="lead">
-              Of jullie nu werken met een <strong>complete mobiele VR-kar</strong> (10 of 20 genummerde brillen) of een <strong>losse 13,1-inch docenttablet</strong> bij eigen brillen: het <strong>Docent Dashboard v2.4.0</strong> stuurt al onze technische VR-applicaties aan — van <strong>Elektrotechniek VR</strong> en <strong>maatwerkapplicaties</strong> tot <strong>Draaibank VR (v2.5.7)</strong>. Zet oefeningen klaar voor de groep, kijk <strong>pas live mee zodra een student rechtsboven in VR op ‘Hulp nodig’ tikt (AVG)</strong> en sluit alle apps na afloop in één keer netjes af.
+              De docent ziet en bestuurt alle brillen vanaf de tablet. Koppelen gaat <strong>eenmalig via een USB-C-kabel</strong> en daarna draadloos. Op de bril staat een <strong>docent-PIN</strong>. Er gaan <strong>geen namen van leerlingen</strong> mee, en lesgegevens blijven op het lokale netwerk. Het dashboard stuurt <strong>Elektrotechniek VR</strong>, maatwerk en <strong>Draaibank VR (v2.5.7)</strong> aan: oefeningen klaarzetten, pas meekijken als een student rechtsboven op ‘Hulp nodig’ tikt, en alles na afloop in één keer sluiten.
             </p>
             <div class="btn-group">
               <a href="#live-simulator" class="btn btn-primary" id="tabletHeroSimBtn">Probeer het nieuwe dashboard ↓</a>
@@ -93,9 +93,9 @@
             </button>
 
             <button type="button" class="bento-metric-tile" data-hero-profile="unlimited" id="tabletTileUnl">
-              <span class="metric-num">Losse tablet</span>
-              <span class="metric-label">Eigen brillen</span>
-              <span class="metric-sub">Onbeperkt koppelen</span>
+              <span class="metric-num">USB-C</span>
+              <span class="metric-label">Eenmalig koppelen</span>
+              <span class="metric-sub">Daarna draadloos</span>
             </button>
           </div>
         </div>
@@ -246,10 +246,10 @@
                         <div style="display:flex;align-items:center;gap:6px;background:var(--dd-subtle);padding:4px 8px;border-radius:9px;border:1px solid var(--dd-border);flex-wrap:wrap;">
                           <label for="ddGroupExSelect" style="font-size:12px;font-weight:700;color:var(--dd-muted);">Klaarzetten:</label>
                           <select id="ddGroupExSelect" class="dd-select">
-                            <optgroup label="Elektrotechniek VR (NEN 3140 &amp; EN 50110)">
-                              <option value="EL_1">Elektro · 1. Buddy Check &amp; 1000V-set</option>
-                              <option value="EL_3">Elektro · 3. Scheiden &amp; vergrendelen (LOTO)</option>
-                              <option value="EL_4" selected>Elektro · 4. Tweepolig nameten (0 V)</option>
+                            <optgroup label="Elektrotechniek VR (groepenkast)">
+                              <option value="EL_1">Elektro · 1. Veiligheidscheck met uitleg</option>
+                              <option value="EL_3">Elektro · 2. Meterkast aansluiten zonder hulp</option>
+                              <option value="EL_4" selected>Elektro · 3. Chaos-kast herstellen</option>
                             </optgroup>
                             <optgroup label="Draaibank VR v2.5.7 (Machinerichtlijn &amp; EN ISO 23125)">
                               <option value="M1">Draaibank · 1. De Buddy Check (1-klik sieraden)</option>
@@ -328,32 +328,32 @@
                     <div style="display:flex;flex-direction:column;gap:12px;">
                       <div class="dd-card" style="padding:15px;">
                         <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:6px;">
-                          <div id="ddPhysCardTitle" style="font-family:var(--tb-font-display);font-weight:700;font-size:14.5px;">✅ 5-Punts Praktijkvrijgave (Echte Kast of Machine)</div>
+                          <div id="ddPhysCardTitle" style="font-family:var(--tb-font-display);font-weight:700;font-size:14.5px;">✅ Nabespreking bij de echte groepenkast (geen certificaat)</div>
                           <span class="dd-badge mono" style="background:var(--dd-cobalt-soft);color:var(--dd-cobalt);" id="physCheckedCounter">5/5 afgevinkt ✓</span>
                         </div>
                         <p id="ddPhysCardIntro" style="font-size:12px;color:var(--dd-muted);margin:0 0 10px 0;">
-                          Loop deze vijf vaste veiligheidspunten samen met de student na bij de echte opstelling in het praktijklokaal:
+                          De VR-oefening geeft geen bevoegdheid en geen certificaat. Loop bij de echte kast na wat de student in VR heeft gedaan:
                         </p>
                         <div id="ddPhysChecklist" style="display:flex;flex-direction:column;gap:7px;">
                           <label class="phys-check-label" style="background:var(--dd-bg);border:1px solid var(--dd-border);padding:7px 9px;border-radius:8px;">
-                            <input type="checkbox" name="physCheck" value="Punt 1: Veiligheidsbril op, sieraden af en 1000V-gereedschap gecontroleerd" checked id="chkPhys01" />
-                            <span id="lblPhys01"><strong>Punt 1:</strong> Veiligheidsbril op, sieraden af en 1000V-gereedschap gecontroleerd</span>
+                            <input type="checkbox" name="physCheck" value="Punt 1: Veiligheidscheck met uitleg doorlopen" checked id="chkPhys01" />
+                            <span id="lblPhys01"><strong>Punt 1:</strong> Veiligheidscheck met uitleg doorlopen</span>
                           </label>
                           <label class="phys-check-label" style="background:var(--dd-bg);border:1px solid var(--dd-border);padding:7px 9px;border-radius:8px;">
-                            <input type="checkbox" name="physCheck" value="Punt 2: Juiste groep en schema op jullie schakelkast aangewezen" checked id="chkPhys02" />
-                            <span id="lblPhys02"><strong>Punt 2:</strong> Juiste groep en installatieschema op jullie schakelkast aangewezen</span>
+                            <input type="checkbox" name="physCheck" value="Punt 2: Meterkast aangesloten zonder hulp, aders in de juiste kleur" checked id="chkPhys02" />
+                            <span id="lblPhys02"><strong>Punt 2:</strong> Meterkast aangesloten zonder hulp, aders in de juiste kleur</span>
                           </label>
                           <label class="phys-check-label" style="background:var(--dd-bg);border:1px solid var(--dd-border);padding:7px 9px;border-radius:8px;">
-                            <input type="checkbox" name="physCheck" value="Punt 3: Hoofdschakelaar op 0 en eigen hangslot met naamkaart geplaatst" checked id="chkPhys03" />
-                            <span id="lblPhys03"><strong>Punt 3:</strong> Hoofdschakelaar op 0 en eigen hangslot met naamkaart geplaatst</span>
+                            <input type="checkbox" name="physCheck" value="Punt 3: Chaos-kast: fouten gevonden en hersteld" checked id="chkPhys03" />
+                            <span id="lblPhys03"><strong>Punt 3:</strong> Chaos-kast: fouten gevonden en hersteld</span>
                           </label>
                           <label class="phys-check-label" style="background:var(--dd-bg);border:1px solid var(--dd-border);padding:7px 9px;border-radius:8px;">
-                            <input type="checkbox" name="physCheck" value="Punt 4: Tweepolige spanningzoeker vooraf en achteraf getest (0 V)" checked id="chkPhys04" />
-                            <span id="lblPhys04"><strong>Punt 4:</strong> Tweepolige spanningzoeker vooraf en achteraf getest (0 V aangetoond)</span>
+                            <input type="checkbox" name="physCheck" value="Punt 4: Toets gemaakt en resultaten bekeken" checked id="chkPhys04" />
+                            <span id="lblPhys04"><strong>Punt 4:</strong> Toets gemaakt en resultaten bekeken</span>
                           </label>
                           <label class="phys-check-label" style="background:var(--dd-bg);border:1px solid var(--dd-border);padding:7px 9px;border-radius:8px;">
-                            <input type="checkbox" name="physCheck" value="Punt 5: Naastgelegen delen afgeschermd en vrijgegeven door vakdocent" checked id="chkPhys05" />
-                            <span id="lblPhys05"><strong>Punt 5:</strong> Naastgelegen delen afgeschermd en vrijgegeven door vakdocent</span>
+                            <input type="checkbox" name="physCheck" value="Punt 5: Bij de echte kast blijft de docent verantwoordelijk" checked id="chkPhys05" />
+                            <span id="lblPhys05"><strong>Punt 5:</strong> Bij de echte kast blijft de docent verantwoordelijk</span>
                           </label>
                         </div>
                       </div>
@@ -384,7 +384,7 @@
                           <img src="assets/img/logo/TechBuildsVR_Icon_Symbol_DarkBG.svg" alt="" width="30" height="30" />
                           <div>
                             <div style="font-family:var(--tb-font-display);font-weight:700;font-size:13.5px;">TECHBUILDS VR · PRAKTIJKOVERZICHT &amp; VRIJGAVE (A4)</div>
-                            <div id="ddA4AppSub" style="font-size:11px;color:#93C5FD;">Elektrotechniek VR · Algemene voorbereiding (NL &amp; EU-richtlijnen) · Docent Dashboard v2.4.0</div>
+                            <div id="ddA4AppSub" style="font-size:11px;color:#93C5FD;">Elektrotechniek VR · Drie doe-oefeningen aan de groepenkast · Docent Dashboard v2.4.0</div>
                           </div>
                         </div>
                         <div class="mono" style="text-align:right;font-size:11px;color:#E2E8F0;">
@@ -395,8 +395,8 @@
 
                       <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px;padding:10px 12px;background:#F2F6FA;border:1px solid #DCE6F1;border-radius:8px;font-size:12px;">
                         <div><strong>Sessie:</strong> <span id="ddA4StudentLine">Bril 01 (naam pas op papier invullen · AVG)</span></div>
-                        <div><strong>VR-applicatie:</strong> <span id="ddA4PrepName">Elektrotechniek VR (NEN 3140 &amp; EN 50110)</span></div>
-                        <div><strong>Actief onderdeel:</strong> <span id="ddA4ActiveEx">Elektro · 4. Tweepolig nameten (0 V)</span></div>
+                        <div><strong>VR-applicatie:</strong> <span id="ddA4PrepName">Elektrotechniek VR (groepenkast, drie doe-oefeningen)</span></div>
+                        <div><strong>Actief onderdeel:</strong> <span id="ddA4ActiveEx">Elektro · 3. Chaos-kast herstellen</span></div>
                         <div><strong>Contact:</strong> <span class="mono">info@techbuildsvr.nl</span></div>
                       </div>
 
@@ -413,18 +413,18 @@
                             </thead>
                             <tbody id="ddA4TableBody">
                               <tr>
-                                <td style="padding:6px 8px;border:1px solid #DCE6F1;font-weight:700;">1–2 · Buddy &amp; Schema</td>
-                                <td style="padding:6px 8px;border:1px solid #DCE6F1;">Sieraden af, 1000V-gereedschap gecontroleerd &amp; installatieschema gelezen</td>
+                                <td style="padding:6px 8px;border:1px solid #DCE6F1;font-weight:700;">1 · Veiligheidscheck</td>
+                                <td style="padding:6px 8px;border:1px solid #DCE6F1;">Groepenkast nagelopen met uitleg, aders bruin, blauw en geel-groen</td>
                                 <td style="padding:6px 8px;border:1px solid #DCE6F1;color:#15803D;font-weight:700;">✓ Doorlopen</td>
                               </tr>
                               <tr>
-                                <td style="padding:6px 8px;border:1px solid #DCE6F1;font-weight:700;">3 · Vergrendelen</td>
-                                <td style="padding:6px 8px;border:1px solid #DCE6F1;">Belasting afgeschakeld, hoofdschakelaar op 0 &amp; persoonlijk hangslot geplaatst</td>
+                                <td style="padding:6px 8px;border:1px solid #DCE6F1;font-weight:700;">2 · Meterkast</td>
+                                <td style="padding:6px 8px;border:1px solid #DCE6F1;">Meterkast aangesloten zonder meelopende hulp</td>
                                 <td style="padding:6px 8px;border:1px solid #DCE6F1;color:#15803D;font-weight:700;">✓ Doorlopen</td>
                               </tr>
                               <tr>
-                                <td style="padding:6px 8px;border:1px solid #DCE6F1;font-weight:700;">4–6 · Nameten &amp; Afronden</td>
-                                <td style="padding:6px 8px;border:1px solid #DCE6F1;">Tweepolig 0 V aangetoond (voor/na-test), naastgelegen delen afgeschermd</td>
+                                <td style="padding:6px 8px;border:1px solid #DCE6F1;font-weight:700;">3 · Chaos-kast</td>
+                                <td style="padding:6px 8px;border:1px solid #DCE6F1;">Fouten gezocht en hersteld, plus toets en resultatenoverzicht</td>
                                 <td style="padding:6px 8px;border:1px solid #DCE6F1;color:#0B5ED7;font-weight:700;">✓ Geoefend</td>
                               </tr>
                             </tbody>
@@ -465,10 +465,10 @@
     <section class="section section-surface" style="padding-top:1rem;">
       <div class="container">
         <div class="section-intro reveal-item">
-          <span class="section-kicker">Zonder technisch gedoe of privacyzorgen</span>
-          <h2 class="h2-section">Geen leerlingaccounts, geen school-wifi nodig bij de VR-kar.</h2>
+          <span class="section-kicker">Koppelen, besturen en netwerk</span>
+          <h2 class="h2-section">Alle brillen vanaf de tablet, zonder namen van leerlingen.</h2>
           <p class="lead">
-            Of jullie nu kiezen voor een mobiele VR-kar of een losse docenttablet bij eigen brillen: het Docent Dashboard draait lokaal in het praktijklokaal, zodat zowel de ICT-afdeling als de privacyfunctionaris (FG) direct gerustgesteld zijn.
+            De docent ziet en bestuurt elke bril vanaf de tablet. Lesgegevens blijven op het lokale netwerk. Een gedeeld schoolnetwerk mag alleen als de ICT van de school een eigen afgeschermd netwerkdeel (VLAN) inricht.
           </p>
         </div>
 
@@ -480,7 +480,7 @@
             <span class="card-step">IN HET PRAKTIJKLOKAAL · 1 STEKKER VOLSTAAT</span>
             <h3 class="h3-card">Rol de kar naar binnen, pak de docenttablet en start direct.</h3>
             <p class="muted" style="margin:0 0 0.85rem 0;">
-              Elke VR-bril ligt op een eigen genummerde plek aan een korte vaste laadkabel (<em>Bril 01 t/m Bril 10</em> of <em>Bril 20</em>). De vakdocent ziet op de 13,1-inch tablet direct de batterijstatus en de actieve VR-applicatie per brilnummer — zonder inlogschermen of wachtwoorden voor studenten.
+              Elke VR-bril ligt op een eigen genummerde plek (<em>Bril 01 t/m Bril 10</em> of <em>Bril 20</em>). Koppelen gaat eenmalig met een USB-C-kabel en daarna draadloos. Op de bril staat een docent-PIN. Studenten loggen nergens in met hun naam.
             </p>
             <a href="prijzen-contact.html#pakket-keuze" class="btn btn-white btn-sm">Vergelijk tablet &amp; VR-karren →</a>
           </div>
@@ -488,28 +488,32 @@
 
         <div class="grid-3">
           <article class="bento-tile reveal-item">
-            <span class="card-step">KNOP ‘HULP NODIG’ IN VR (AVG)</span>
-            <h3 class="h3-card">Werkt puur op brilnummer</h3>
+            <span class="card-step">KOPPELEN · DOCENT-PIN</span>
+            <h3 class="h3-card">Eenmalig met USB-C, daarna draadloos</h3>
             <p class="muted" style="margin:0;">
-              Studenten loggen nergens in met naam of schoolmail. Elke bril meldt zich op nummer (bijv. <em>Bril 01</em>), en live meekijken opent pas wanneer de student rechtsboven in VR op <strong>‘Hulp nodig’</strong> tikt.
+              De docent koppelt elke bril één keer met een USB-C-kabel. Daarna praat de bril draadloos met de tablet. Op de bril staat een docent-PIN. Studenten hebben geen account en geen wachtwoord.
             </p>
           </article>
 
           <article class="bento-tile reveal-item">
-            <span class="card-step">EIGEN 5G IN DE VR-KAR</span>
-            <h3 class="h3-card">Los van het schoolnetwerk</h3>
+            <span class="card-step">GEEN NAMEN · LOKAAL NETWERK</span>
+            <h3 class="h3-card">Lesgegevens blijven in het lokaal</h3>
             <p class="muted" style="margin:0;">
-              De mobiele VR-Kar 10 en VR-Kar 20 hebben één gewoon stopcontact nodig en beschikken over een ingebouwde router met onbeperkt 5G. Geen aanpassingen in de school-wifi nodig.
+              Er gaan geen namen van leerlingen mee. Elke bril is een nummer, bijvoorbeeld <em>Bril 01</em>. Live meekijken opent pas als de student rechtsboven op <strong>‘Hulp nodig’</strong> tikt. De lesgegevens blijven op het lokale netwerk.
             </p>
           </article>
 
           <article class="bento-tile reveal-item">
-            <span class="card-step">MEERDERE VAKRICHTINGEN OP 1 SET</span>
-            <h3 class="h3-card">In één keer wisselen en afsluiten</h3>
+            <span class="card-step">HOTSPOT, ROUTER OF VLAN</span>
+            <h3 class="h3-card">Tot ongeveer 10 brillen via de tablet</h3>
             <p class="muted" style="margin:0;">
-              Dezelfde VR-kar of docenttablet ondersteunt meerdere technische VR-applicaties naast elkaar. Aan het begin zet je de juiste oefening klaar; aan het eind sluit je alles in één keer af.
+              De tablet met 5G is zelf de hotspot, tot ongeveer 10 brillen. Voor meer brillen, bijvoorbeeld 15, komt er een eigen router. Een gedeeld schoolnetwerk mag alleen met een eigen afgeschermd netwerkdeel (VLAN) dat de ICT van de school inricht.
             </p>
           </article>
+        </div>
+
+        <div class="ac24-notice" style="margin-top:1.5rem;">
+          <strong>De verbinding is niet versleuteld.</strong> Gebruik de brillen daarom alleen op het eigen netwerk van de tablet, op de eigen router, of op het afgeschermde netwerkdeel (VLAN) dat de ICT van de school inricht. Een gewoon gedeeld schoolnetwerk is daar niet geschikt voor.
         </div>
 
         <div class="ac24-notice" style="margin-top:2.5rem;">
@@ -547,6 +551,12 @@
             Ontwikkelaar van technische VR-applicaties volgens Nederlandse en Europese veiligheidsrichtlijnen voor techniekonderwijs en bedrijfsscholen. Veilig trainen. Vakbekwaam bouwen.
           </p>
           <a href="mailto:info@techbuildsvr.nl" class="mono" style="font-size:0.84rem;font-weight:600;color:var(--tb-cobalt);">info@techbuildsvr.nl</a>
+          <!-- TODO bedrijfsgegevens -->
+          <ul class="footer-company" aria-label="Bedrijfsgegevens">
+            <li><span class="footer-company-label">KvK-nummer</span> <span class="footer-placeholder">volgt</span></li>
+            <li><span class="footer-company-label">Vestigingsadres</span> <span class="footer-placeholder">volgt</span></li>
+            <li><span class="footer-company-label">Btw-nummer</span> <span class="footer-placeholder">volgt</span></li>
+          </ul>
         </div>
         <div>
           <h3 class="footer-heading">Menu</h3>
@@ -572,6 +582,7 @@
           <ul class="footer-links">
             <li><a href="mailto:info@techbuildsvr.nl">info@techbuildsvr.nl</a></li>
             <li><a href="prijzen-contact.html?onderwerp=demo#aanvraag">Plan demo op school</a></li>
+            <li><a href="privacy.html">Privacy</a></li>
           </ul>
         </div>
       </div>

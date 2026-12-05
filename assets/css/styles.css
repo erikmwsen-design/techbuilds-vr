@@ -2395,6 +2395,39 @@ h1, h2, h3, h4 {
   color: var(--tb-deep-navy);
 }
 
+.footer-company {
+  list-style: none;
+  margin: 1rem 0 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  font-size: 0.84rem;
+}
+
+.footer-company li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.35rem 0.65rem;
+}
+
+.footer-company-label {
+  color: var(--tb-deep-navy);
+  font-weight: 600;
+  min-width: 8.4rem;
+}
+
+.footer-placeholder {
+  display: inline-block;
+  font-weight: 700;
+  color: var(--tb-deep-navy);
+  background: #FFFFFF;
+  border: 1.5px dashed var(--tb-cobalt);
+  border-radius: 8px;
+  padding: 0.12rem 0.55rem;
+}
+
 .footer-bottom {
   display: flex;
   align-items: center;
@@ -2404,6 +2437,63 @@ h1, h2, h3, h4 {
   font-size: 0.81rem;
   color: var(--tb-muted-slate);
   flex-wrap: wrap;
+}
+
+.elektro-gallery {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.15rem;
+  margin-top: 1.35rem;
+}
+
+.elektro-gallery figure {
+  margin: 0;
+  background: #FFFFFF;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: var(--tb-shadow-sm);
+}
+
+.elektro-gallery img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.elektro-gallery figcaption {
+  padding: 0.75rem 0.95rem 0.95rem;
+  font-size: 0.86rem;
+  color: var(--tb-text-secondary);
+  line-height: 1.5;
+}
+
+@media (max-width: 720px) {
+  .elektro-gallery {
+    grid-template-columns: 1fr;
+  }
+}
+
+.privacy-prose {
+  max-width: 68ch;
+}
+
+.privacy-prose h2 {
+  font-family: var(--tb-font-display);
+  font-size: 1.35rem;
+  letter-spacing: -0.02em;
+  color: var(--tb-deep-navy);
+  margin: 2rem 0 0.55rem;
+}
+
+.privacy-prose p,
+.privacy-prose li {
+  color: var(--tb-text-secondary);
+  line-height: 1.6;
+}
+
+.privacy-prose ul {
+  margin: 0.4rem 0 0.8rem;
+  padding-left: 1.15rem;
 }
 
 /* Mobiele Duimvriendelijke Sticky Quick-CTA Bar (< 900px) & Terug-naar-Boven */

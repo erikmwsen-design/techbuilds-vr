@@ -1,4 +1,4 @@
-# TechBuilds VR — Publieke Website (`webdesign` v2.7.0)
+# TechBuilds VR — Publieke Website (`webdesign` v2.8.0)
 
 **Merknaam:** TechBuilds VR  
 **Tagline:** *Veilig trainen. Vakbekwaam bouwen.*  
@@ -16,11 +16,12 @@ Deze map bevat de volledige, zelfstandige website in **HTML5, CSS en JavaScript*
 | :--- | :--- |
 | `index.html` | **Over ons (`1e menu-item`, KISS-indeling):** Rustige landingspagina zonder draaibank op de voorgrond, gericht op het ontwikkelen van **technische VR-applicaties voor het praktijklokaal** (**01. Elektrotechniek VR**, **02. VR-applicaties op maat** voor installatie, klimaat & mechatronica, en **03. Draaibank VR `v2.5.7`**), gevolgd door de **keuze voor school tussen mobiele VR-kar of losse docenttablet** met **Docent Dashboard `v2.4.0`** (apps en scenario klaarzetten, pas meekijken zodra de student rechtsboven in VR op *Hulp nodig* tikt, en gezamenlijk afsluiten). |
 | `modules.html` | **VR-applicaties (`2e menu-item`):** Centrale overzichtspagina met **Elektrotechniek VR** op 1, **Draaibank VR (`v2.5.7`)** op 2, de losse extra standaard VR-applicatie (`+ € 5.000,-` eenmalig excl. BTW) en het podium voor **technische VR-applicaties op maat** over vier vakdomeinen (*Elektrotechniek & Energie*, *Installatie & Klimaat*, *Mechatronica & Industrie* en *Metaal & Verspaning*). |
-| `training-elektrotechniek.html` | **Elektrotechniek VR — Meterkast, groepenkast & schakelkast:** Algemene technische VR-applicatie voor veilig spanningsloos werken volgens Nederlandse en Europese richtlijnen (*Arbobesluit Hoofdstuk 3*, *NEN 3140*, *EN 50110* en *EN 61243-3*), van geïsoleerd gereedschap en persoonlijk hangslot tot tweepolig nameten (0 V) en veilig afschermen. |
+| `training-elektrotechniek.html` | **Elektrotechniek VR — Groepenkast:** Drie doe-oefeningen (*Veiligheidscheck met uitleg*, *Meterkast aansluiten zonder hulp*, *Chaos-kast herstellen*), plus toets, korte optionele theorie en resultatenoverzicht. Realistische aders in bruin, blauw en geel-groen. Geen bevoegdheid, geen VOP/VP/IV-aanwijzing en geen certificaat. |
 | `maatwerk.html` | **Technische VR-applicaties op maat:** Ontwikkeltraject (gemiddeld 6 tot 10 weken) voor nieuwe technische VR-applicaties op maat — zoals warmtepomp- en klimaatopstellingen, schakel- en verdelerkasten, afgeschermde oefenlijnen of verspanende machines — volledig volgens NL- en EU-richtlijnen en direct te begeleiden via hetzelfde Docent Dashboard `v2.4.0`. |
 | `training-draaibank.html` | **Draaibank VR (`v2.5.7`) — De 3 onderdelen (NL & EU-richtlijnen):** Voorzien van alle 10 nieuwste `1600×960` VR-renders uit build `v2.5.7`: het onbelemmerde XL-keuzemenu, de rondleiding *Wegwijs op de draaibank*, **Onderdeel 1 — De Buddy Check** (breedbeeld `1440×900` 6-tegels scherm rechts, werkhandschoenen uit bij stap 5 en 3D-oorbellen, horloge en ringen met **1 klik** in het bakje *Sieraden*), **Onderdeel 2 — Voorbereiden & veiligheid** (compacte machine vrij van het scherm, gespiegelde 3D-controllers & noodstopoefening) en **Onderdeel 3 — Praktijkgebruik (5 werkstukken)** met verplichte **Fase 1/2 voorbereidende check** + **Fase 2/2 draaien, meten bij 0 RPM & `2,5×` Nonius-loep** (*Arbobesluit Hoofdstuk 7*, *Machinerichtlijn 2006/42/EG*, *Machineverordening (EU) 2023/1230*, *EN ISO 23125* en *EN ISO 13850*). |
-| `docentapp-tablet.html` | **Docent Dashboard (`3e menu-item`, `v2.4.0`):** Volledige presentatie én live klikbare multi-applicatie simulator in 3 tabbladen (**1. Klasoverzicht** met `Bril 01 t/m Bril 10`, **2. Leerling & Klaarzetten** met echte 1e-persoons VR-beelden en 2D-schema/werktekening na *‘Hulp nodig’* en **3. Vrijgave & A4 Rapport** met wisselende 5-punts controlelijst voor Elektrotechniek VR én Draaibank VR `v2.5.7`). |
-| `prijzen-contact.html` | **Pakketten en prijzen (`4e menu-item`):** Heldere keuze tussen **Optie 1 Losse docenttablet** (`€ 10.000,-` incl. 1e jaar service, daarna `€ 1.500,-/jr`), **Optie 2 VR-Kar 10** (`€ 15.000,-` + `€ 2.500,-/jr`) en **Optie 3 VR-Kar 20** (`€ 25.000,-` + `€ 3.500,-/jr`), met keuze uit **Elektrotechniek VR** óf **Draaibank VR (`v2.5.7`)** inbegrepen (`+ € 5.000,-` eenmalig excl. BTW voor de tweede standaard VR-applicatie). |
+| `docentapp-tablet.html` | **Docent Dashboard (`3e menu-item`, `v2.4.0`):** De docent ziet en bestuurt alle brillen vanaf de tablet. Koppelen gaat eenmalig via USB-C en daarna draadloos, met een docent-PIN op de bril. Geen namen van leerlingen; lesgegevens blijven lokaal. De tablet met 5G is de hotspot tot ongeveer 10 brillen; daarboven een eigen router. Een gedeeld schoolnetwerk alleen via een VLAN van de school-ICT. De verbinding is niet versleuteld. |
+| `prijzen-contact.html` | **Pakketten en prijzen (`4e menu-item`):** Heldere keuze tussen **Optie 1 Losse docenttablet** (`€ 10.000,-` incl. 1e jaar service, daarna `€ 1.500,-/jr`), **Optie 2 VR-Kar 10** (`€ 15.000,-` + `€ 2.500,-/jr`) en **Optie 3 VR-Kar 20** (`€ 25.000,-` + `€ 3.500,-/jr`), met keuze uit **Elektrotechniek VR** óf **Draaibank VR (`v2.5.7`)** inbegrepen (`+ € 5.000,-` eenmalig excl. BTW voor de tweede standaard VR-applicatie). | 
+| `privacy.html` | **Privacy (AVG):** Geen cookies, geen analytics, niets van buiten. Het contactformulier opent alleen het eigen mailprogramma. Bewaartermijn, rechten en een korte alinea over de VR-apps (geen leerlingnamen, lesgegevens lokaal, de school is verantwoordelijk). |
 
 ---
 
@@ -30,6 +31,17 @@ Deze map bevat de volledige, zelfstandige website in **HTML5, CSS en JavaScript*
    ```bash
    python3 -m http.server 8123 --directory .
    ```
-2. **Zelfstandig 1-bestand overzicht:** `TechBuilds_VR_Website_Open_Direct_In_Browser.html` bundelt alle 7 pagina's, lettertypen, SVG-logo's en afbeeldingen in één direct te openen HTML-bestand.
-3. **GitHub Pages (`www.techbuildsvr.nl`):** `CNAME` en `.nojekyll` staan klaar in de hoofdmap voor directe publicatie op `erikmwsen-design/techbuilds-vr` (`main`).
-4. **Onderwijs- & veiligheidsmelding (`AC24`):** Op elke pagina, in het PDF-productblad en op het A4-praktijkoverzicht staat duidelijk vermeld dat een VR-applicatie dient als algemene praktijkvoorbereiding en nooit de persoonlijke instructie, begeleiding en vrijgave door een bevoegd vakdocent bij de echte installatie, kast of machine vervangt.
+2. **GitHub Pages (`www.techbuildsvr.nl`):** `CNAME` en `.nojekyll` staan klaar in de hoofdmap. Publicatie loopt vanaf de branch `main`. Niet mergen zonder goedkeuring van de eigenaar: de site gaat dan meteen live.
+3. **Onderwijs- & veiligheidsmelding (`AC24`):** Op elke pagina, in het PDF-productblad en op het A4-praktijkoverzicht staat duidelijk vermeld dat een VR-applicatie dient als algemene praktijkvoorbereiding en nooit de persoonlijke instructie, begeleiding en vrijgave door een bevoegd vakdocent bij de echte installatie, kast of machine vervangt. Draaibank VR is daarbij uitdrukkelijk een aanvulling en vervangt geen praktijkinstructie, toezicht van de docent of machinekeuring.
+
+---
+
+## Changelog
+
+### v2.8.0
+
+- **Elektrotechniek VR** beschrijft de huidige app: drie doe-oefeningen aan de groepenkast, een toets, korte optionele theorie en een resultatenoverzicht. Nieuwe `.webp`-beelden (veiligheidscheck, chaos-kast, meterkast, klemmen). Geen bevoegdheid, geen VOP/VP/IV-aanwijzing, geen certificaat.
+- **Docent Dashboard:** de docent ziet en bestuurt alle brillen. Koppelen eenmalig via USB-C, daarna draadloos, met docent-PIN. Geen leerlingnamen; lesgegevens lokaal. Hotspot van de tablet met 5G tot ongeveer 10 brillen, daarboven een eigen router. Schoolnetwerk alleen via VLAN. Verbinding niet versleuteld.
+- **Draaibank VR, voorpagina en overzicht** sluiten daarop aan. Draaibank VR vervangt geen praktijkinstructie, toezicht of machinekeuring.
+- Nieuwe pagina **`privacy.html`**, gelinkt in elke footer. Footer toont KvK-nummer, vestigingsadres en btw-nummer met de placeholder `volgt` (`<!-- TODO bedrijfsgegevens -->`).
+- Prijzen ongewijzigd: € 10.000, € 15.000, € 25.000 en + € 5.000 per extra standaard-VR-app, allemaal excl. btw.

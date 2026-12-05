@@ -7,7 +7,7 @@
   "positioning": {
     "sector": "Technische sector (VMBO-PIE, MBO Techniek, ROC's, bedrijfsscholen en maakindustrie)",
     "colorIdentity": "Engineering Blue — Geïnspireerd op technische blauwdrukken, industriële gereedschapskasten (Lista-blauw), ISO-veiligheidsblauw en moderne ruimtelijke VR-technologie.",
-    "flagshipScenario": "WEILER Praktikant 140 – VR Veiligheid- en Opstarttraining (Meta Quest 2/3, Twee-Triggers bediening, Multi-Bril Docent Regiedashboard)"
+    "flagshipScenario": "Algemene VR-voorbereiding voor een conventionele draaibank (VR-bril, tweeknopsbediening, docentdashboard voor meerdere brillen)"
   },
   "color": {
     "DeepSteelNavy": "#0B192C",
@@ -91,7 +91,7 @@
     "mono": {
       "family": "JetBrains Mono",
       "weights": [400, 600],
-      "usage": "Maattoleranties (Ø 29,4 ±0,2 mm), toerentallen (1000 min⁻¹), modulecodes (M1–M6), Arbo-artikelen en Quest-slot IDs"
+      "usage": "Maattoleranties (Ø 29,4 ±0,2 mm), toerentallen (1000 min⁻¹), modulecodes (M1–M6), Arbo-artikelen en brilnummers"
     }
   },
   "radius": {
