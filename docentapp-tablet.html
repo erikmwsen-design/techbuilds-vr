@@ -3,15 +3,28 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Docent Dashboard — Eén Regietablet voor Technische VR-Applicaties | TechBuilds VR</title>
-  <meta name="description" content="De docent ziet en bestuurt alle VR-brillen vanaf de tablet. Koppelen gaat eenmalig via een USB-C-kabel en daarna draadloos. De docent-PIN is alleen een noodoptie. Geen namen van leerlingen; lesgegevens blijven op het lokale netwerk. De tablet met 5G is de hotspot tot ongeveer 10 brillen." />
-  <meta property="og:title" content="Docent Dashboard v2.4.0 — Eén regie voor technische VR-applicaties | TechBuilds VR" />
-  <meta property="og:description" content="Lichte Blueprint-weergave in 3 overzichtelijke tabbladen: 1. Klasoverzicht (Bril 01..10/20), 2. Leerling &amp; Klaarzetten (met ‘Hulp nodig’-knop rechtsboven in VR) en 3. Vrijgave &amp; A4 Rapport." />
-  <meta property="og:image" content="assets/img/logo/OpenGraph_Social_Preview_1200x630.png" />
+  <title>Docent Dashboard: alle VR-brillen vanaf één tablet | TechBuilds VR</title>
+  <meta name="description" content="Met het Docent Dashboard ziet en bedient de docent alle VR-brillen vanaf één tablet. Koppelen gaat eenmalig via een USB-C-kabel en daarna draadloos. De docent-PIN is alleen een noodoptie. Geen namen van leerlingen; lesgegevens blijven op het lokale netwerk. De tablet met 5G is de hotspot tot ongeveer 10 brillen." />
+  <meta property="og:title" content="Docent Dashboard: alle VR-brillen vanaf één tablet | TechBuilds VR" />
+  <meta property="og:description" content="Drie tabbladen voor de docent: 1. Klasoverzicht (Bril 01 t/m 10 of 20), 2. Leerling en klaarzetten (met de knop ‘Hulp nodig’ rechtsboven in VR) en 3. Vrijgave en A4-rapport." />
+  <link rel="canonical" href="https://www.techbuildsvr.nl/docentapp-tablet.html" />
+  <meta name="theme-color" content="#0B5ED7" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://www.techbuildsvr.nl/docentapp-tablet.html" />
+  <meta property="og:site_name" content="TechBuilds VR" />
+  <meta property="og:locale" content="nl_NL" />
+  <meta property="og:image" content="https://www.techbuildsvr.nl/assets/img/logo/OpenGraph_Social_Preview_1200x630.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="TechBuilds VR: schermen van het Docent Dashboard en van de VR-oefeningen" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://www.techbuildsvr.nl/#website","url":"https://www.techbuildsvr.nl/","name":"TechBuilds VR","inLanguage":"nl-NL"},{"@type":"WebPage","@id":"https://www.techbuildsvr.nl/docentapp-tablet.html#pagina","url":"https://www.techbuildsvr.nl/docentapp-tablet.html","name":"Docent Dashboard: alle VR-brillen vanaf één tablet | TechBuilds VR","description":"Met het Docent Dashboard ziet en bedient de docent alle VR-brillen vanaf één tablet. Koppelen gaat eenmalig via een USB-C-kabel en daarna draadloos. De docent-PIN is alleen een noodoptie. Geen namen van leerlingen; lesgegevens blijven op het lokale netwerk. De tablet met 5G is de hotspot tot ongeveer 10 brillen.","inLanguage":"nl-NL","isPartOf":{"@id":"https://www.techbuildsvr.nl/#website"}}]}</script>
   <link rel="icon" type="image/svg+xml" href="assets/img/logo/favicon.svg" />
   <link rel="icon" type="image/png" sizes="32x32" href="assets/img/logo/favicon-32x32.png" />
   <link rel="apple-touch-icon" href="assets/img/logo/apple-touch-icon.png" />
-  <link rel="stylesheet" href="assets/css/styles.css" />
+  <link rel="preload" href="assets/fonts/Inter-Regular.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/fonts/SpaceGrotesk-Bold.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="assets/css/site.min.css" />
 </head>
 <body class="has-mobile-bar">
   <a href="#hoofdinhoud" class="skip-link" id="skipToMainTablet">Direct naar hoofdinhoud</a>
@@ -63,18 +76,18 @@
   </header>
 
   <main id="hoofdinhoud" class="no-print">
-    <!-- Hero Docent Dashboard v2.4.0 -->
+    <!-- Hero Docent Dashboard -->
     <section class="hero-bento" aria-label="Docent Dashboard Overzicht">
       <div class="container hero-bento-grid">
         <div class="hero-bento-left">
           <div class="bento-statement-tile">
-            <span class="section-kicker" style="margin-bottom:0.5rem;display:block;">Docent Dashboard v2.4.0 · Eén regie voor al jullie VR-applicaties</span>
-            <h1 class="h1-page">School kiest voor VR-kar of tablet. Eén dashboard voor elke VR-applicatie.</h1>
+            <span class="section-kicker" style="margin-bottom:0.5rem;display:block;">Docent Dashboard · alle VR-applicaties op één tablet</span>
+            <h1 class="h1-page">Eén dashboard voor elke VR-applicatie, op een VR-kar of een losse tablet.</h1>
             <p class="lead">
-              De docent ziet en bestuurt alle brillen vanaf de tablet. Koppelen gaat <strong>eenmalig via een USB-C-kabel</strong> en daarna draadloos. De <strong>docent-PIN</strong> is alleen een noodoptie. Er gaan <strong>geen namen van leerlingen</strong> mee, en lesgegevens blijven op het lokale netwerk. Het dashboard stuurt <strong>Elektrotechniek VR</strong>, maatwerk en <strong>Draaibank VR (v2.5.7)</strong> aan: oefeningen klaarzetten, pas meekijken als een student rechtsboven op ‘Hulp nodig’ tikt, en alles na afloop in één keer sluiten.
+              De docent ziet en bestuurt alle brillen vanaf de tablet. Koppelen gaat <strong>eenmalig via een USB-C-kabel</strong> en daarna draadloos. De <strong>docent-PIN</strong> is alleen een noodoptie. Er gaan <strong>geen namen van leerlingen</strong> mee, en lesgegevens blijven op het lokale netwerk. Met het dashboard bedien je <strong>Elektrotechniek VR</strong>, maatwerk en <strong>Draaibank VR</strong>: oefeningen klaarzetten, pas meekijken als een student rechtsboven op ‘Hulp nodig’ tikt, en alles na afloop in één keer sluiten.
             </p>
             <div class="btn-group">
-              <a href="#live-simulator" class="btn btn-primary" id="tabletHeroSimBtn">Probeer het nieuwe dashboard ↓</a>
+              <a href="#live-simulator" class="btn btn-primary" id="tabletHeroSimBtn">Probeer het dashboard zelf ↓</a>
               <button type="button" class="btn btn-white" id="tabletHeroReportBtn">Bekijk Vrijgave &amp; A4 Rapport</button>
             </div>
           </div>
@@ -101,7 +114,7 @@
         </div>
 
         <div class="hero-photo-tile hero-photo-tile--dashboard">
-          <img id="ddHeroShotImg" src="assets/img/dashboard/dashboard_01_overzicht_brillen-1600.webp" srcset="assets/img/dashboard/dashboard_01_overzicht_brillen-800.webp 800w, assets/img/dashboard/dashboard_01_overzicht_brillen-1600.webp 1600w" sizes="(max-width: 980px) 100vw, 620px" class="hero-photo-img" alt="Overzicht brillen in het Docent Dashboard op de 13,1-inch docenttablet: 15 genummerde tegels met per bril de app, het batterijniveau en de status" width="1600" height="1000" decoding="async" />
+          <img id="ddHeroShotImg" fetchpriority="high" src="assets/img/dashboard/dashboard_01_overzicht_brillen-1600.webp" srcset="assets/img/dashboard/dashboard_01_overzicht_brillen-800.webp 800w, assets/img/dashboard/dashboard_01_overzicht_brillen-1600.webp 1600w" sizes="(max-width: 980px) 100vw, 620px" class="hero-photo-img" alt="Overzicht brillen in het Docent Dashboard op de 13,1-inch docenttablet: 15 genummerde tegels met per bril de app, het batterijniveau en de status" width="1600" height="1000" decoding="async" />
           <div class="hero-frosted-dock" aria-label="Bekijk 4 schermen van het Docent Dashboard">
             <div class="hero-dock-pills" role="tablist">
               <button type="button" class="hero-dock-pill is-active" role="tab" aria-selected="true" data-dd-shot="1" id="ddShotBtn1">1. Overzicht brillen</button>
@@ -110,7 +123,7 @@
               <button type="button" class="hero-dock-pill" role="tab" aria-selected="false" data-dd-shot="4" id="ddShotBtn4">4. Koppelen via USB-C</button>
             </div>
             <div class="hero-dock-caption-row">
-              <span id="ddHeroShotCaption"><strong>1 — Overzicht brillen:</strong> per bril zie je de app, de batterij en de status. Tik op een bril om hem te bedienen. Alleen brilnummer, geen namen.</span>
+              <span id="ddHeroShotCaption"><strong>1. Overzicht brillen:</strong> per bril zie je de app, de batterij en de status. Tik op een bril om hem te bedienen. Alleen brilnummer, geen namen.</span>
               <span class="status-badge status-safe">AVG-BEWUST</span>
             </div>
           </div>
@@ -118,14 +131,14 @@
       </div>
     </section>
 
-    <!-- De 3 overzichtelijke tabbladen van Docent Dashboard v2.4.0 -->
+    <!-- De 3 overzichtelijke tabbladen van Docent Dashboard -->
     <section class="section section-tight section-paper" id="begeleiding-avg" aria-label="De drie tabbladen van het Docent Dashboard">
       <div class="container">
         <div class="section-intro">
-          <span class="section-kicker">Overzichtelijk voor elke vakdocent · AVG Privacy-by-Design</span>
-          <h2 class="h2-section">Drie tabbladen die precies aansluiten op de praktijkles.</h2>
+          <span class="section-kicker">Voor elke vakdocent · AVG</span>
+          <h2 class="h2-section">Drie tabbladen, zoals je ze in de les nodig hebt.</h2>
           <p class="lead">
-            Het Docent Dashboard werkt zonder leerlingaccounts of cloudopslag en begeleidt al onze technische VR-applicaties op dezelfde rustige manier. Witte tegels betekenen dat studenten zelfstandig oefenen; pas bij een hulpvraag of veiligheidsmelding vraagt een tegel aandacht.
+            Het Docent Dashboard werkt zonder leerlingaccounts en zonder cloudopslag, en werkt voor al onze VR-applicaties hetzelfde. Een witte tegel betekent dat de student zelfstandig oefent. Pas bij een hulpvraag of veiligheidsmelding vraagt een tegel aandacht.
           </p>
         </div>
 
@@ -137,7 +150,7 @@
             </div>
             <h3 class="h3-card">Klasoverzicht: openen, klaarzetten &amp; sluiten</h3>
             <p>
-              Open vanaf de tablet in één keer de gewenste VR-applicatie op alle brillen (zoals <em>Elektrotechniek VR</em>, een maatwerkapplicatie of <em>Draaibank VR v2.5.7</em>), zet het juiste onderdeel klaar en sluit na afloop alle apps gezamenlijk af.
+              Start vanaf de tablet de gekozen VR-applicatie op alle brillen (bijvoorbeeld <em>Elektrotechniek VR</em>, <em>Draaibank VR</em> of een maatwerkapplicatie), zet het juiste onderdeel klaar en sluit na afloop alle apps in één keer af.
             </p>
           </article>
 
@@ -148,7 +161,7 @@
             </div>
             <h3 class="h3-card">Meekijken pas als de student dat wenst (AVG)</h3>
             <p>
-              Zonder hulpvraag ziet de docent alleen welk onderdeel actief is en kan een oefening klaarzetten. Pas wanneer de student rechtsboven in VR op <strong>‘Hulp nodig’</strong> tikt, opent het live 1e-persoons VR-beeld (max. 1 bril tegelijk) naast het 2D-schema of de werktekening.
+              Zonder hulpvraag ziet de docent alleen welk onderdeel actief is en kan hij een oefening klaarzetten. Pas als de student rechtsboven in VR op <strong>‘Hulp nodig’</strong> tikt, opent het live beeld door de ogen van de student (maximaal 1 bril tegelijk), naast het 2D-schema of de werktekening.
             </p>
           </article>
 
@@ -159,22 +172,22 @@
             </div>
             <h3 class="h3-card">Praktijkvrijgave &amp; lokaal A4-rapport</h3>
             <p>
-              Na het oefenen in VR loopt de vakdocent vijf vaste veiligheidspunten samen met de student na bij de echte installatie, schakelkast of machine op school, ondertekent met de tekenpen op het scherm en print indien gewenst direct een A4-overzicht.
+              Na het oefenen in VR loopt de vakdocent samen met de student vijf vaste veiligheidspunten na bij de echte installatie, schakelkast of machine. De docent tekent af met de tekenpen op het scherm en print als hij dat wil meteen een A4-overzicht.
             </p>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- Live Interactief Docent Dashboard v2.4.0 (Lichte Blueprint-UI) -->
-    <section class="section section-surface" id="live-simulator" aria-label="Interactief voorbeeld van Docent Dashboard v2.4.0">
+    <!-- Live Interactief Docent Dashboard (Lichte Blueprint-UI) -->
+    <section class="section section-surface" id="live-simulator" aria-label="Interactief voorbeeld van Docent Dashboard">
       <div class="container-wide">
         <div class="dd-podium-light">
           <div class="section-intro-center" style="margin-bottom:1.85rem;">
-            <span class="section-kicker">Zelf uitproberen · Docent Dashboard v2.4.0</span>
-            <h2 class="h2-section">Klik door de 3 tabbladen en wissel tussen onze VR-applicaties.</h2>
+            <span class="section-kicker">Zelf uitproberen · Docent Dashboard</span>
+            <h2 class="h2-section">Klik door de 3 tabbladen en wissel tussen de VR-applicaties.</h2>
             <p class="lead">
-              Zet een oefening van <strong>Elektrotechniek VR</strong> of <strong>Draaibank VR (v2.5.7)</strong> klaar in <strong>1. Klasoverzicht</strong>, test de AVG-meekijkgate met echte VR-beelden in <strong>2. Leerling &amp; Klaarzetten</strong> of onderteken het overzicht in <strong>3. Vrijgave &amp; A4 Rapport</strong>.
+              Zet een oefening van <strong>Elektrotechniek VR</strong> of <strong>Draaibank VR</strong> klaar in <strong>1. Klasoverzicht</strong>, probeer in <strong>2. Leerling &amp; Klaarzetten</strong> hoe meekijken pas na ‘Hulp nodig’ werkt, of onderteken het overzicht in <strong>3. Vrijgave &amp; A4 Rapport</strong>.
             </p>
           </div>
 
@@ -182,14 +195,14 @@
             <div class="tablet-camera-dot" aria-hidden="true"></div>
 
             <div class="dd-screen" id="docentCockpitSim" data-slots="10">
-              <!-- Topbar van Docent Dashboard v2.4.0 -->
+              <!-- Topbar van Docent Dashboard -->
               <div class="dd-topbar">
                 <div class="dd-brand">
                   <img src="assets/img/logo/TechBuildsVR_Icon_Symbol.svg" alt="TechBuilds VR" width="36" height="36" />
                   <div>
                     <div style="display:flex;align-items:center;gap:7px;">
                       <strong style="font-family:var(--tb-font-display);font-size:15.5px;letter-spacing:-0.01em;">Docent Dashboard</strong>
-                      <span class="dd-badge mono" style="background:var(--dd-cobalt-soft);color:var(--dd-cobalt);">v2.4.0</span>
+                      
                     </div>
                     <div id="ddSubtitleLine" style="font-size:11.5px;color:var(--dd-muted);">TechBuilds VR · 13,1-inch docenttablet · VR-Kar 10 (geen leerlingaccounts)</div>
                   </div>
@@ -200,7 +213,7 @@
                   <button type="button" class="dd-pill is-active" role="tab" aria-selected="true" data-dd-tab="KLAS" id="ddNavKlas">1. Klasoverzicht</button>
                   <button type="button" class="dd-pill" role="tab" aria-selected="false" data-dd-tab="LEERLING" id="ddNavLeerling">
                     <span>2. Leerling &amp; Klaarzetten</span>
-                    <span id="ddHelpNavBadge" class="mono" style="background:#D97706;color:#FFFFFF;border-radius:999px;padding:1px 7px;font-size:11px;font-weight:700;">🙋 1</span>
+                    <span id="ddHelpNavBadge" class="mono" style="background:#B45309;color:#FFFFFF;border-radius:999px;padding:1px 7px;font-size:11px;font-weight:700;">🙋 1</span>
                   </button>
                   <button type="button" class="dd-pill" role="tab" aria-selected="false" data-dd-tab="RAPPORT" id="ddNavRapport">3. Vrijgave &amp; A4 Rapport</button>
                 </div>
@@ -214,7 +227,7 @@
 
               <!-- Live Statusbalk -->
               <div class="dd-statusbar" id="ddStatusBar" role="status" aria-live="polite">
-                <span id="ddStatusText" style="font-weight:600;">✓ Docent Dashboard v2.4.0 actief — live meekijken opent pas zodra een student rechtsboven in VR op ‘🙋 Hulp nodig’ tikt (AVG).</span>
+                <span id="ddStatusText" style="font-weight:600;">✓ Docent Dashboard actief. Live meekijken opent pas zodra een student rechtsboven in VR op ‘🙋 Hulp nodig’ tikt (AVG).</span>
                 <span class="mono" style="color:var(--dd-muted);font-size:11px;">Max. 1 videostream · Geen leerlingaccounts · info@techbuildsvr.nl</span>
               </div>
 
@@ -251,7 +264,7 @@
                               <option value="EL_3">Elektro · 2. Meterkast aansluiten zonder hulp</option>
                               <option value="EL_4" selected>Elektro · 3. Chaos-kast herstellen</option>
                             </optgroup>
-                            <optgroup label="Draaibank VR v2.5.7 (Machinerichtlijn &amp; EN ISO 23125)">
+                            <optgroup label="Draaibank VR (Machinerichtlijn &amp; EN ISO 23125)">
                               <option value="M1">Draaibank · 1. De Buddy Check (1-klik sieraden)</option>
                               <option value="P2">Draaibank · 2. Voorbereiden &amp; noodstop</option>
                               <option value="OBJ_1">Draaibank · 3.1 Gladde Paspen (Fase 1/2 + 2/2)</option>
@@ -291,7 +304,7 @@
                         <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:9px;">
                           <div>
                             <div style="font-family:var(--tb-font-display);font-weight:700;font-size:14.5px;">🚀 VR-Applicatie &amp; Oefening Klaarzetten</div>
-                            <div id="ddRightStudentSub" style="font-size:12px;color:var(--dd-muted);">Altijd beschikbaar — ook zonder live meekijken</div>
+                            <div id="ddRightStudentSub" style="font-size:12px;color:var(--dd-muted);">Altijd beschikbaar, ook zonder live meekijken</div>
                           </div>
                           <span id="ddAppOpenBadge" class="dd-badge" style="background:var(--dd-ok-bg);color:var(--dd-ok);border:1px solid var(--dd-ok-border);">✓ VR-App Open</span>
                         </div>
@@ -384,7 +397,7 @@
                           <img src="assets/img/logo/TechBuildsVR_Icon_Symbol_DarkBG.svg" alt="" width="30" height="30" />
                           <div>
                             <div style="font-family:var(--tb-font-display);font-weight:700;font-size:13.5px;">TECHBUILDS VR · PRAKTIJKOVERZICHT &amp; VRIJGAVE (A4)</div>
-                            <div id="ddA4AppSub" style="font-size:11px;color:#93C5FD;">Elektrotechniek VR · Drie doe-oefeningen aan de groepenkast · Docent Dashboard v2.4.0</div>
+                            <div id="ddA4AppSub" style="font-size:11px;color:#93C5FD;">Elektrotechniek VR · Drie doe-oefeningen aan de groepenkast · Docent Dashboard</div>
                           </div>
                         </div>
                         <div class="mono" style="text-align:right;font-size:11px;color:#E2E8F0;">
@@ -448,7 +461,7 @@
                       </div>
 
                       <div style="margin-top:11px;padding:8px 11px;background:#FFFBEB;border:1px solid #F59E0B;border-radius:7px;font-size:10.5px;color:#78350F;line-height:1.38;">
-                        <strong>VERPLICHTE ONDERWIJSVERKLARING (AC24 — GEEN BEVOEGDHEIDSCERTIFICAAT):</strong>
+                        <strong>VERPLICHTE ONDERWIJSVERKLARING (AC24 · GEEN BEVOEGDHEIDSCERTIFICAAT):</strong>
                         Dit overzicht wordt lokaal aangemaakt zonder cloudopslag (AVG) en bevestigt uitsluitend het oefenen in VR. Een VR-sessie vervangt nooit de persoonlijke instructie, keuring en vrijgave bij de echte installatie, kast of machine door een bevoegd vakdocent.
                       </div>
                     </div>
@@ -474,7 +487,7 @@
 
         <div class="hardware-practice-banner reveal-item">
           <div class="hardware-practice-media">
-            <img src="assets/img/hardware/hardware_04_vr_kar_praktijk_docent_16x9.webp" alt="Vakdocent in het praktijklokaal houdt de 13,1-inch docenttablet met het Docent Dashboard vast en pakt een opgeladen VR-bril uit de mobiele VR-laadkar" width="1600" height="900" loading="lazy" />
+            <img decoding="async" src="assets/img/hardware/hardware_04_vr_kar_praktijk_docent_16x9-1600.webp" srcset="assets/img/hardware/hardware_04_vr_kar_praktijk_docent_16x9-800.webp 800w, assets/img/hardware/hardware_04_vr_kar_praktijk_docent_16x9-1600.webp 1600w" sizes="(max-width: 980px) 100vw, 620px" alt="Vakdocent in het praktijklokaal houdt de 13,1-inch docenttablet met het Docent Dashboard vast en pakt een opgeladen VR-bril uit de mobiele VR-laadkar" width="1600" height="900" loading="lazy" />
           </div>
           <div class="hardware-practice-copy">
             <span class="card-step">IN HET PRAKTIJKLOKAAL · 1 STEKKER VOLSTAAT</span>
@@ -517,7 +530,7 @@
         </div>
 
         <div class="ac24-notice" style="margin-top:2.5rem;">
-          <strong>Goed om te weten:</strong> Het Docent Dashboard helpt de docent bij het klaarzetten, AVG-vriendelijk begeleiden (via de knop <em>Hulp nodig</em> rechtsboven in VR) en gezamenlijk afsluiten van onze technische VR-applicaties. De persoonlijke instructie, controle en vrijgave vinden altijd plaats bij de echte installatie, meterkast of machine door een bevoegd vakdocent.
+          <strong>Goed om te weten:</strong> Het Docent Dashboard helpt de docent bij het klaarzetten, bij het begeleiden met oog voor de AVG (via de knop <em>Hulp nodig</em> rechtsboven in VR) en bij het afsluiten van onze VR-applicaties. De persoonlijke instructie, controle en vrijgave vinden altijd plaats bij de echte installatie, meterkast of machine door een bevoegd vakdocent.
         </div>
       </div>
     </section>
@@ -528,11 +541,11 @@
     <div style="display:flex;align-items:center;justify-content:space-between;border-bottom:2px solid #0B5ED7;padding-bottom:14px;margin-bottom:16px;">
       <img src="assets/img/logo/TechBuildsVR_Logo_Primary_LightBG.svg" alt="TechBuilds VR" width="160" height="43" style="height:40px;width:auto;" />
       <div style="text-align:right;font-family:monospace;font-size:11px;color:#52657C;">
-        PRAKTIJKOVERZICHT &amp; VRIJGAVE (DOCENT DASHBOARD V2.4.0 · AVG-BEWUST)<br />
+        PRAKTIJKOVERZICHT &amp; VRIJGAVE (DOCENT DASHBOARD · AVG-BEWUST)<br />
         www.techbuildsvr.nl · info@techbuildsvr.nl
       </div>
     </div>
-    <h2 id="printRepTitle" style="font-size:18px;margin:0 0 6px 0;">TechBuilds VR — Praktijkoverzicht &amp; Vrijgave</h2>
+    <h2 id="printRepTitle" style="font-size:18px;margin:0 0 6px 0;">TechBuilds VR · Praktijkoverzicht en vrijgave</h2>
     <p style="margin:0 0 10px 0;"><strong>Sessie:</strong> <span id="printRepStudent">Bril 01 · Naam student (op papier): __________________________</span></p>
     <p id="printPhysSummary" style="margin:0 0 14px 0;font-family:monospace;padding:8px 10px;background:#F2F6FA;border-radius:6px;">Afgetekende praktijkpunten: Punt 1 t/m Punt 5</p>
     <p style="margin:0 0 18px 0;"><strong>Verplichte onderwijsverklaring (AC24):</strong> Het doorlopen van deze algemene technische VR-voorbereiding (op basis van Nederlandse en Europese veiligheidsrichtlijnen) vervangt nooit de persoonlijke instructie, controle en vrijgave bij de echte installatie, kast of machine door een bevoegd vakdocent.</p>
@@ -546,7 +559,7 @@
     <div class="container">
       <div class="footer-grid">
         <div>
-          <img src="assets/img/logo/TechBuildsVR_Logo_With_Tagline.svg" alt="TechBuilds VR — Veilig trainen. Vakbekwaam bouwen." class="footer-logo" width="140" height="42" />
+          <img src="assets/img/logo/TechBuildsVR_Logo_With_Tagline.svg" alt="TechBuilds VR. Veilig trainen. Vakbekwaam bouwen." class="footer-logo" width="140" height="42" />
           <p style="margin:0 0 0.65rem 0;font-size:0.9rem;color:var(--tb-text-secondary);max-width:40ch;">
             Ontwikkelaar van technische VR-applicaties volgens Nederlandse en Europese veiligheidsrichtlijnen voor techniekonderwijs en bedrijfsscholen. Veilig trainen. Vakbekwaam bouwen.
           </p>
@@ -598,7 +611,7 @@
 
   <div class="mobile-sticky-bar no-print" id="mobileStickyBar">
     <div class="mobile-sticky-copy">
-      Docent Dashboard v2.4.0
+      Docent Dashboard
       <span>Klaarzetten · ‘Hulp nodig’ (AVG) · afsluiten</span>
     </div>
     <a href="prijzen-contact.html?onderwerp=demo#aanvraag" class="btn btn-primary btn-sm" id="mobileStickyDemoBtn">Plan demo</a>
@@ -606,6 +619,6 @@
 
   <button type="button" class="back-to-top-btn no-print" id="backToTopBtn" aria-label="Terug naar boven">↑</button>
 
-  <script src="assets/js/main.js"></script>
+  <script src="assets/js/main.min.js" defer></script>
 </body>
 </html>

@@ -2724,7 +2724,7 @@ h1, h2, h3, h4 {
   margin-top: 0.18rem;
 }
 
-/* Apple-Minimalistische Module Snelwisselaar onder het 4-item hoofdmenu */
+/* Minimalistische Module Snelwisselaar onder het 4-item hoofdmenu */
 .module-subnav-wrap {
   padding: 1.15rem 0 0 0;
   background-color: var(--tb-pure-surface);
@@ -3623,3 +3623,15 @@ h1, h2, h3, h4 {
   box-shadow: 0 4px 10px -3px rgba(11, 94, 215, 0.34);
 }
 
+
+/* ------------------------------------------------------------------
+ * v2.9.0: minder beweging op verzoek
+ * ------------------------------------------------------------------ */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
