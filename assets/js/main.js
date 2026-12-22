@@ -980,7 +980,7 @@
         } else if (profKey === 'kar20') {
           elSubtitle.textContent = 'TechBuilds VR · docenttablet · VR-Kar 20 (Bril 01 t/m 20 · geen leerlingaccounts)';
         } else {
-          elSubtitle.textContent = 'TechBuilds VR · Losse docenttablet · Eigen brillen (' + customUnlimitedCount + ' gekoppeld)';
+          elSubtitle.textContent = 'TechBuilds VR · Losse docenttablet · VR-brillen (' + customUnlimitedCount + ' gekoppeld)';
         }
       }
       renderAll();
@@ -2078,20 +2078,20 @@
   const PACKAGES = {
     'optie-1-eigen-brillen': {
       num: '1',
-      shortLabel: 'Optie 1 · losse tablet',
-      title: 'Optie 1: losse docenttablet en eigen brillen',
-      bannerTitle: 'Optie 1: losse docenttablet (€ 10.000,- excl. BTW · 1e jaar service inbegrepen)',
-      upfront: 10000,
-      annual: 1500,
+      shortLabel: 'Optie 1 · startpakket',
+      title: 'Optie 1: startpakket met docenttablet',
+      bannerTitle: 'Optie 1: startpakket met docenttablet (€ 6.999,- excl. BTW · jaar 1)',
+      upfront: 6999,
+      annual: 3499,
       firstYearIncluded: true,
       heroImg: 'assets/img/hardware/hardware_01_regietablet_13_eigen_brillen-1600.webp',
-      heroCaption: 'Optie 1 (€ 10.000,-): Losse docenttablet met Docent Dashboard voor jullie eigen VR-brillen (geen licentie per leerling, 1 VR-training naar keuze, 1e jaar service inbegrepen)',
-      unitSingle: '1 Losse docenttablet-set (eigen brillen)',
-      unitPlural: 'Losse docenttablet-sets (eigen brillen)',
-      hwSub: 'Losse docenttablet met stevige hoes en Docent Dashboard voor jullie eigen VR-brillen',
-      srvSub: 'Hulp op afstand en software-updates (1e jaar bij de aanschaf inbegrepen)',
-      ruleHint: 'Het 1e jaar service zit bij de prijs in; vanaf jaar 2 betaal je € 1.500,- per jaar excl. BTW.',
-      formValue: 'Optie 1: Docent Dashboard & Eigen Brillen (€ 10.000,- excl. BTW, 1e jr incl., daarna € 1.500,-/jr)'
+      heroCaption: 'Optie 1 (€ 6.999,- jaar 1): docenttablet, 1 VR-bril, 1 applicatie voor 1 jaar voor een onbeperkt aantal VR-brillen, en 1 jaar service en onderhoud van de tablet',
+      unitSingle: '1 startpakket (docenttablet en 1 VR-bril)',
+      unitPlural: 'startpakketten (docenttablet en 1 VR-bril)',
+      hwSub: 'Docenttablet, 1 VR-bril, 1 applicatie voor 1 jaar (onbeperkt aantal VR-brillen) en 1 jaar service en onderhoud van de tablet',
+      srvSub: 'Vanaf jaar 2: applicatie (onbeperkt aantal VR-brillen) en service en onderhoud van de tablet',
+      ruleHint: 'Jaar 1 kost € 6.999,- excl. BTW. Vanaf jaar 2 betaal je € 3.499,- per jaar excl. BTW.',
+      formValue: 'Optie 1: startpakket met docenttablet (€ 6.999,- excl. BTW jaar 1, daarna € 3.499,-/jr)'
     },
     'optie-2-vr-kar-10': {
       num: '2',
@@ -2332,7 +2332,7 @@
         if (pkg.firstYearIncluded && res.billedYears === 0) {
           elFollowYears.textContent = '€ 0,- (1e jaar inbegrepen)';
         } else if (pkg.firstYearIncluded) {
-          elFollowYears.textContent = formatEuro(res.srv) + ' (' + res.billedYears + ' vervolgjaar × ' + formatEuro(annualRate) + ')';
+          elFollowYears.textContent = formatEuro(res.srv) + ' (' + res.billedYears + ' ' + (res.billedYears === 1 ? 'vervolgjaar' : 'vervolgjaren') + ' × ' + formatEuro(annualRate) + ')';
         } else {
           elFollowYears.textContent = formatEuro(res.srv) + ' (' + res.billedYears + ' jaar × ' + formatEuro(annualRate) + ')';
         }
