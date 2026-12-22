@@ -44,6 +44,13 @@ De pagina's laden `assets/css/site.min.css` en `assets/js/main.min.js`. Dat zijn
 
 ## Changelog
 
+### v2.9.1
+
+- **Teksten:** herschreven naar nuchter Nederlands voor mbo-docenten en teamleiders. Herhaling van netwerkdetails, PIN en certificaten is teruggebracht. Netwerk staat op de pagina Docent Dashboard en in de FAQ. Elke pagina heeft één korte onderwijsdisclaimer.
+- **Beloftes:** reactietijd is "meestal binnen twee werkdagen". Maatwerk heeft "doorlooptijd in overleg, afhankelijk van de opstelling". Ongeverifieerde claims (live meekijken naast een 2D-schema, tekenpen, A4-rapport, alles in één keer afsluiten, twee knoppen) zijn vervangen door wat er wel in zit: oefen- en toetsmodus, offline Nederlandse uitleg, oefenminuut, stap-voor-stap voortgang, live overzicht, starten/pauzeren en korte berichten.
+- **Taal:** interne codes en changelog-taal eruit. Menu en lopende tekst gebruiken "VR-trainingen". Footer-slogan is nuchter. KvK, adres en btw blijven `volgt`.
+- Het Productblad-PDF is niet aangepast.
+
 ### v2.9.0
 
 - **Teksten:** in gewoon Nederlands herschreven (je/jullie, geen streepjes als zinsscheiding, geen versienummers in zichtbare tekst of alt-teksten, geen onbewezen claims zoals "meest gekozen"). Feiten, prijzen en voorbehouden zijn niet veranderd. Juridische passages zijn alleen taalkundig aangepast: de betekenis en de voorbehouden zijn gelijk gebleven.

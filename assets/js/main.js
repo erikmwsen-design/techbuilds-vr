@@ -2,11 +2,11 @@
  * TechBuilds VR · Interactieve website-logica
  * Onderdelen:
  * 1. Vaste navigatiebalk, leesbalk, mobiele snelbalk, terug-naar-boven & subtiele scroll-animatie
- * 2. Interactieve Hero-tegels & fotowisselaar op het overzicht van VR-applicaties (modules.html)
+ * 2. Interactieve Hero-tegels & fotowisselaar op het overzicht van VR-trainingen (modules.html)
  * 3. Interactief stappenoverzicht voor Elektrotechniek VR (1–6) én Draaibank VR (3 onderdelen + sub-views) volgens NL & EU-richtlijnen
- * 4. Interactief Docent Dashboard (multi-app regie, 10/20/eigen brillen, AVG ‘Hulp nodig’-knop met echte VR-renders + A4-rapport)
+ * 4. Interactief Docent Dashboard (overzicht, starten, pauzeren en voortgang per bril)
  * 5. Vakgebied-wisselaar & Maatwerk-overzicht met directe e-mailkoppeling (maatwerk.html)
- * 6. Pakket- en VR-applicatiekeuze (Elektrotechniek VR eerst, extra app + € 5.000,-), meerjarenoverzicht & aanvraagformulier (prijzen-contact.html)
+ * 6. Pakket- en VR-trainingkeuze (Elektrotechniek VR eerst, extra training + € 5.000,-), meerjarenoverzicht & aanvraagformulier (prijzen-contact.html)
  */
 
 (function () {
@@ -154,8 +154,8 @@
     praktijklokaal: {
       img: 'assets/img/brand/hero_techbuilds_vr_werkplaats-1600.webp',
       alt: 'Modern technisch praktijklokaal voor elektrotechniek, installatietechniek en mechatronica met studenten in VR en een vakdocent met het Docent Dashboard op de tablet',
-      caption: 'Technische VR-applicaties volgens NL- en EU-richtlijnen · geen typetraining · begeleiden met oog voor de AVG',
-      linkText: 'Alle VR-applicaties →',
+      caption: 'VR-trainingen voor het technieklokaal · geen training voor één merk',
+      linkText: 'Alle VR-trainingen →',
       linkHref: 'modules.html'
     },
     elektro: {
@@ -167,22 +167,22 @@
     },
     tablet: {
       img: 'assets/img/dashboard/dashboard_01_overzicht_brillen-1600.webp',
-      alt: 'Overzicht brillen in het Docent Dashboard op de 13,1-inch docenttablet: 15 genummerde tegels met per bril de app, het batterijniveau en de status',
+      alt: 'Overzicht brillen in het Docent Dashboard op de docenttablet: genummerde tegels met per bril de training, het batterijniveau en de status',
       caption: 'Docent Dashboard: per bril de app, de batterij en de status zien, een training kiezen en starten, en eenmalig een bril koppelen. Alleen brilnummers, geen leerlingnamen',
       linkText: 'Bekijk het Docent Dashboard →',
       linkHref: 'docentapp-tablet.html#live-simulator'
     },
     modules: {
       img: 'assets/img/draaibank/draaibank_06_vr_keuzemenu_3_onderdelen.webp',
-      alt: 'Startmenu van Draaibank VR met 3 onderdelen: 1. De Buddy Check, 2. Voorbereiden en Veiligheid, 3. Praktijk met 5 objecten, en de knop Hulp nodig rechtsboven',
-      caption: 'Draaibank VR: 1. De Buddy Check (1-klik sieraden) · 2. Voorbereiden & noodstop · 3. Praktijkgebruik (5 werkstukken in 2 fasen)',
+      alt: 'Startmenu van Draaibank VR met 3 onderdelen: 1. De Buddy Check, 2. Voorbereiden en veiligheid, 3. Praktijk met 5 werkstukken',
+      caption: 'Draaibank VR: 1. De Buddy Check · 2. Voorbereiden en noodstop · 3. Praktijkgebruik (5 werkstukken)',
       linkText: 'Bekijk Draaibank VR →',
       linkHref: 'training-draaibank.html'
     },
     kar: {
       img: 'assets/img/hardware/hardware_02_mobiele_vr_kar_10_en_tablet-1600.webp',
-      alt: 'Verrijdbare mobiele VR-Kar 10 met exact 10 opgeladen VR-brillen, één 230V-stekker, ingebouwde 5G-verbinding en de 13,1-inch docenttablet bovenop',
-      caption: 'Docent-tablet met 5G is de hotspot tot ongeveer 10 brillen · daarboven een eigen router · gedeeld schoolnetwerk alleen via een VLAN',
+      alt: 'Verrijdbare mobiele VR-Kar 10 met 10 opgeladen VR-brillen, één 230V-stekker en de docenttablet bovenop',
+      caption: 'Mobiele VR-kar met docenttablet · details over het netwerk staan op de pagina Docent Dashboard en in de FAQ',
       linkText: 'Bekijk de VR-Karren →',
       linkHref: 'prijzen-contact.html?optie=2#pakket-keuze'
     }
@@ -244,20 +244,20 @@
   const DRAAIBANK_MODULES_DATA = {
     M1: {
       code: 'ONDERDEEL 1 · PERSOONLIJKE VEILIGHEID',
-      standplaats: 'Persoonlijke veiligheid · Breed 6-tegels scherm rechts',
-      title: 'De Buddy Check (mouwen op, handschoenen uit & 1-klik sieraden)',
-      summary: 'Voordat een student in de buurt van een draaibank komt, controleert hij of zij op het brede 16:10 scherm rechts eerst een medestudent in 3D en brengt alle kleding- en PBM-punten op orde: mouwen bij Stap 4 strak boven de elleboog opstropen (met blote onderarmen), oranje werkhandschoenen verplicht uittrekken bij Stap 5 en oorbellen, polshorloge en ringen bij Stap 6 met één klik in het bakje Sieraden leggen.',
+      standplaats: 'Persoonlijke veiligheid',
+      title: 'De Buddy Check (mouwen op, handschoenen uit, sieraden af)',
+      summary: 'Voordat een student bij de draaibank komt, loopt hij of zij eerst een medestudent na: haar vast, mouwen opgestroopt, werkhandschoenen uit, sieraden af. Daarna volgt de eigen controle van veiligheidsbril en schoenen.',
       image: 'assets/img/draaibank/draaibank_00b_buddy_check_compleet.webp',
       altImage: 'assets/img/draaibank/draaibank_00a_buddy_check_start.webp',
       caption: 'Na de controle (6/6 groen): mouwen in 3D boven de elleboog opgestroopt, blote onderarmen en handen, werkhandschoenen en sieraden in de bakjes, en eigen veiligheidsbril & S3-schoenen goedgekeurd.',
-      altCaption: 'Start van Onderdeel 1: 6-tegels scherm rechts met tegel 4 Mouwen op, medestudent met los haar, losse lange mouwen, oranje werkhandschoenen en 3D sieraden om.',
+      altCaption: 'Start van Onderdeel 1: medestudent met los haar, losse lange mouwen, werkhandschoenen aan en sieraden om.',
       hasBuddyToggle: true,
       hasObjectsBox: false,
       gateSafeMsg: 'punten in orde: de student mag door naar Onderdeel 2 bij de draaibank',
       gateWarnMsg: 'punten gecontroleerd. Vink alle 4 de veiligheidspunten aan om door te gaan naar Onderdeel 2',
-      telRpm: 'Stilstand · 6 tegels',
-      telTol: 'Mouwen op & 1-klik sieraden',
-      telPos: 'Rechts 16:10 scherm',
+      telRpm: 'Stilstand',
+      telTol: 'Mouwen op, sieraden af',
+      telPos: 'Kleding en bescherming',
       subViews: [
         {
           img: 'assets/img/draaibank/draaibank_00b_buddy_check_compleet.webp',
@@ -268,21 +268,21 @@
         {
           img: 'assets/img/draaibank/draaibank_00a_buddy_check_start.webp',
           label: 'Start (losse mouwen & handschoenen)',
-          caption: 'Start van Onderdeel 1: 6-tegels scherm rechts met tegel 4 Mouwen op, losse lange mouwen, oranje werkhandschoenen aan en gouden sieraden zichtbaar.',
+          caption: 'Start van Onderdeel 1: losse lange mouwen, werkhandschoenen aan en sieraden zichtbaar.',
           state: 'before'
         }
       ],
       checks: [
-        'Medestudent in 3D nalopen op bril, gehoorkap, vastgezet haar en bij Stap 4 mouwen strak boven de elleboog opstropen (met zichtbare blote onderarmen)',
-        'Bij Stap 5 verplicht de oranje werkhandschoenen uittrekken (intrekgevaar) en bij Stap 6 oplichtende 3D oorbellen, polshorloge en ringen met 1 klik in bakje Sieraden leggen',
-        'Eigen veiligheidsbril en S3-schoenen controleren; pas wanneer alle 6 tegels groen zijn, opent de knop Naar Draaibank'
+        'Medestudent nalopen op veiligheidsbril, gehoorkap, vastgezet haar en opgestroopte mouwen',
+        'Werkhandschoenen uittrekken, en oorbellen, polshorloge en ringen in het bakje Sieraden leggen',
+        'Eigen veiligheidsbril en schoenen controleren voordat de student naar de draaibank gaat'
       ]
     },
     M2: {
       code: 'ONDERDEEL 2 · OPBOUWEN, INTERLOCK & NOODSTOP',
       standplaats: 'Compacte draaibank · Zittend of staand oefenen',
       title: 'Voorbereiden & veiligheidstraining',
-      summary: 'Voor de compacte draaibank, met vrij zicht op het 16:10 6-tegels instructiescherm rechts en gespiegelde 3D VR-controllers, oefent de student het veilig vrijmaken, opspannen en ingrijpen volgens (EU) 2023/1230, EN ISO 23125 en EN ISO 13850.',
+      summary: 'Bij de draaibank oefent de student het vrijmaken, opspannen en ingrijpen. De uitleg is in het Nederlands en werkt zonder internet.',
       image: 'assets/img/draaibank/draaibank_05_vr_veiligheidsstop_m6.webp',
       caption: 'Onderdeel 2 · Stap 5: bank vrijgemaakt, sleutel in houder, kap gesloten, 500 RPM proefdraaien en direct op de rode noodstop drukken bij zichtbare slingering.',
       hasBuddyToggle: false,
@@ -298,8 +298,8 @@
         },
         {
           img: 'assets/img/draaibank/draaibank_02_vr_werkplaats_overzicht.webp',
-          label: 'Werkplek & 3D-controllers',
-          caption: 'Onderdeel 2 · Overzicht: compacte draaibank met vrij zicht op het 16:10 6-tegels scherm rechts en gespiegelde 3D-controllers (zittend of staand).'
+          label: 'Werkplek',
+          caption: 'Onderdeel 2 · Overzicht: compacte draaibank, zittend of staand oefenen.'
         },
         {
           img: 'assets/img/draaibank/draaibank_01_machine_3d_model.webp',
@@ -308,23 +308,23 @@
         }
       ],
       checks: [
-        'Los gereedschap van het machinebed halen, vrij zicht op het 6-tegels instructiescherm rechts houden en het werkstuk spanningsloos kort opspannen',
+        'Los gereedschap van het machinebed halen en het werkstuk spanningsloos opspannen',
         'De klauwplaatsleutel direct terug in de houder plaatsen en de beschermkap sluiten (anders start de draaibank niet)',
-        'Comfortabel zittend of staand oefenen met gespiegelde 3D-controllers, 500 RPM instellen en direct de noodstop indrukken bij slingering'
+        'Zittend of staand oefenen, 500 RPM instellen en de noodstop indrukken bij slingering'
       ]
     },
     M3: {
       code: 'ONDERDEEL 3 · VERPLICHTE 2-FASEN OPBOUW',
       standplaats: '5 werkstukken · Fase 1/2 Check + Fase 2/2 Draaien & Meten',
       title: 'Praktijkgebruik: 5 werkstukken in 2 fasen',
-      summary: 'In Onderdeel 3 begint elk van de vijf werkstukken (3.1 t/m 3.5) bewust op een onvoorbereide draaibank met Fase 1/2, de voorbereidende check (verplicht). Daarna volgt Fase 2/2: het werkstuk draaien, wachten tot de machine stilstaat (0 RPM) en nameten met de 3D-schuifmaat en 2,5× Nonius-loep.',
+      summary: 'In Onderdeel 3 begint elk van de vijf werkstukken met een voorbereidende check. Daarna draait de student het werkstuk, wacht tot de machine stilstaat en meet na met de schuifmaat.',
       image: 'assets/img/draaibank/draaibank_03_vr_trapdraaien_werktekening.webp',
-      caption: 'Onderdeel 3 · Fase 2/2: na de verplichte voorbereidende check draait de student het werkstuk volgens de live werktekening op het 16:10 scherm rechts.',
+      caption: 'Onderdeel 3: na de voorbereidende check draait de student het werkstuk volgens de werktekening.',
       hasBuddyToggle: false,
       hasObjectsBox: true,
       telRpm: 'Fase 1/2 + 2/2 → 0 RPM',
-      telTol: '3D Schuifmaat + 2,5× loep',
-      telPos: '5 werkstukken · AVG',
+      telTol: 'Schuifmaat',
+      telPos: '5 werkstukken',
       subViews: [
         {
           img: 'assets/img/draaibank/draaibank_03_vr_trapdraaien_werktekening.webp',
@@ -333,8 +333,8 @@
         },
         {
           img: 'assets/img/draaibank/draaibank_04_vr_schuifmaat_nameten.webp',
-          label: '0 RPM · 3D Schuifmaat + 2,5× loep',
-          caption: 'Onderdeel 3 · Nameten: pas bij 0 RPM stilstand opent de kap en meet de student bij de klauwplaat na met de 3D-schuifmaat en 2,5× Nonius-loep.'
+          label: 'Nameten bij stilstand',
+          caption: 'Onderdeel 3 · Nameten: pas als de machine stilstaat, meet de student na met de schuifmaat.'
         },
         {
           img: 'assets/img/draaibank/draaibank_07_vr_vijf_objecten.webp',
@@ -343,9 +343,9 @@
         }
       ],
       checks: [
-        'Elk werkstuk begint verplicht met Fase 1/2, de voorbereidende check (6 tegels op een onvoorbereide bank), zodat veilig voorbereiden een vaste gewoonte wordt',
+        'Elk werkstuk begint met een voorbereidende check, zodat veilig voorbereiden een vaste gewoonte wordt',
         'In Fase 2/2 draait de student het gekozen werkstuk volgens de werktekening en wacht rustig tot de klauwplaat volledig stilstaat (0 RPM)',
-        'Nauwkeurig nameten bij de klauwplaat met de 3D-schuifmaat en 2,5× Nonius-loep, en spanen veilig verwijderen met spanenhaak en kwast'
+        'Nameten bij de klauwplaat met de schuifmaat, en spanen veilig verwijderen met spanenhaak en kwast'
       ]
     }
   };
@@ -360,7 +360,7 @@
       image: 'assets/img/elektro/elektro_oef1_veiligheidscheck-1920.webp',
       caption: 'Veiligheidscheck met uitleg: nette groepenkast, schema op de deur en meetgereedschap op de werkbank.',
       hasBuddyToggle: false,
-      telRpm: 'Schema V1 · groepen',
+      telRpm: 'Groepenkast',
       telTol: 'Bruin, blauw, geel-groen',
       telPos: 'Met uitleg',
       subViews: [
@@ -679,12 +679,12 @@
   }
 
   /* ------------------------------------------------------------------
-   * 4. Docent Dashboard (Lichte Blueprint-UI · Multi-App · 3 Tabbladen · AVG ‘Hulp nodig’)
+   * 4. Docent Dashboard (overzicht, per bril, voortgang)
    * ------------------------------------------------------------------ */
   const DD_HERO_SHOTS = {
     '1': {
       img: 'assets/img/dashboard/dashboard_01_overzicht_brillen-1600.webp',
-      alt: 'Overzicht brillen in het Docent Dashboard op de 13,1-inch docenttablet: 15 genummerde tegels met per bril de app, het batterijniveau en de status',
+      alt: 'Overzicht brillen in het Docent Dashboard op de docenttablet: genummerde tegels met per bril de training, het batterijniveau en de status',
       caption: '<strong>1. Overzicht brillen:</strong> per bril zie je de app, de batterij en de status. Tik op een bril om hem te bedienen. Alleen brilnummer, geen namen.'
     },
     '2': {
@@ -749,7 +749,7 @@
         vrImg: 'assets/img/elektro/elektro_oef1_veiligheidscheck-1920.webp',
         voltageV: 0,
         statusLabel: 'Veiligheidscheck',
-        circuitCode: 'SCHEMA V1 · GROEPENKAST',
+        circuitCode: 'GROEPENKAST',
         note: 'De groepenkast nalopen met uitleg: schema, gereedschap en aders in bruin, blauw en geel-groen. Geen namen van leerlingen op de bril.'
       },
       EL_3: {
@@ -778,10 +778,10 @@
         key: 'M1',
         domain: 'draaibank',
         short: 'Draaibank · 1. Buddy Check',
-        title: 'Draaibank VR · 1. De Buddy Check (1-klik sieraden)',
+        title: 'Draaibank VR · 1. De Buddy Check',
         vrImg: 'assets/img/draaibank/draaibank_00b_buddy_check_compleet.webp',
         diaStart: 30.0, diaTarget: 30.0, stepTarget: null, lenMm: 80, rpm: 0,
-        note: 'Medestudent in 3D controleren, eigen veiligheidsbril opzetten, werkhandschoenen bij stap 5 uittrekken en 3D-oorbellen, horloge en ringen met 1 klik in het bakje leggen.'
+        note: 'Medestudent controleren, eigen veiligheidsbril opzetten, werkhandschoenen uittrekken en sieraden afdoen.'
       },
       P2: {
         key: 'P2',
@@ -799,7 +799,7 @@
         title: 'Draaibank VR · 3.1 Gladde Paspen (Fase 1/2 + 2/2 · Ø 29,4 mm)',
         vrImg: 'assets/img/draaibank/draaibank_04_vr_schuifmaat_nameten.webp',
         diaStart: 30.0, diaTarget: 29.4, stepTarget: null, lenMm: 76, rpm: 500,
-        note: 'Verplichte Fase 1/2 voorbereidende check op onvoorbereide bank, gevolgd door Fase 2/2 draaien naar Ø 29,4 mm, wachten tot 0 RPM en nameten met 2,5× Nonius-loep.'
+        note: 'Eerst de voorbereidende check, daarna draaien naar Ø 29,4 mm, wachten tot de machine stilstaat en nameten met de schuifmaat.'
       },
       OBJ_3: {
         key: 'OBJ_3',
@@ -826,12 +826,12 @@
 
     const DD_DOMAIN_PHYS = {
       elektro: {
-        cardTitle: '✅ Nabespreking bij de echte groepenkast (geen certificaat)',
-        cardIntro: 'De VR-oefening geeft geen bevoegdheid, geen VOP-, VP- of IV-aanwijzing en geen certificaat. Loop bij de echte kast na wat de student in VR heeft gedaan:',
-        boxTitle: 'NABESPREKING ECHTE GROEPENKAST:',
+        cardTitle: 'Voortgang bij Elektrotechniek VR',
+        cardIntro: 'Per brilnummer zie je welke stappen in VR zijn gedaan. Daarna volgt de praktijkles bij de echte kast:',
+        boxTitle: 'STAPPEN IN DE OEFENING:',
         appSub: 'Elektrotechniek VR · Drie doe-oefeningen aan de groepenkast · Docent Dashboard',
         prepName: 'Elektrotechniek VR (groepenkast, drie doe-oefeningen)',
-        printTitle: 'TechBuilds VR · Resultatenoverzicht (Elektrotechniek VR)',
+        printTitle: 'TechBuilds VR · Voortgang per bril (Elektrotechniek VR)',
         items: [
           { val: 'Punt 1: Veiligheidscheck met uitleg doorlopen', html: '<strong>Punt 1:</strong> Veiligheidscheck met uitleg doorlopen' },
           { val: 'Punt 2: Meterkast aangesloten zonder hulp, aders in de juiste kleur', html: '<strong>Punt 2:</strong> Meterkast aangesloten zonder hulp, aders in de juiste kleur' },
@@ -857,12 +857,12 @@
           '</tr>'
       },
       draaibank: {
-        cardTitle: '✅ 5-Punts Praktijkvrijgave (Echte Draaibank op School)',
-        cardIntro: 'Loop deze vijf vaste veiligheidspunten samen met de student na bij de echte draaibank in het praktijklokaal:',
-        boxTitle: 'PRAKTIJKVRIJGAVE ECHTE DRAAIBANK:',
+        cardTitle: 'Voortgang bij Draaibank VR',
+        cardIntro: 'Per brilnummer zie je welke stappen in VR zijn gedaan. Daarna volgt de praktijkles bij de echte draaibank:',
+        boxTitle: 'STAPPEN IN DE OEFENING:',
         appSub: 'Draaibank VR · Algemene voorbereiding (NL & EU-richtlijnen) · Docent Dashboard',
         prepName: 'Draaibank VR (Machinerichtlijn & EN ISO 23125)',
-        printTitle: 'TechBuilds VR · Praktijkoverzicht en vrijgave (Draaibank VR)',
+        printTitle: 'TechBuilds VR · Voortgang per bril (Draaibank VR)',
         items: [
           { val: 'Punt 1: Veiligheidsbril op, mouwen strak, werkhandschoenen uit en sieraden af', html: '<strong>Punt 1:</strong> Veiligheidsbril op, mouwen strak, werkhandschoenen uit en sieraden af' },
           { val: 'Punt 2: Noodstop, hoofdschakelaar en beschermkappen op echte draaibank aangewezen', html: '<strong>Punt 2:</strong> Noodstop, hoofdschakelaar en beschermkappen op echte draaibank aangewezen' },
@@ -873,7 +873,7 @@
         rowsHtml:
           '<tr>' +
             '<td style="padding:6px 8px;border:1px solid #DCE6F1;font-weight:700;">1 · De Buddy Check</td>' +
-            '<td style="padding:6px 8px;border:1px solid #DCE6F1;">3D-medestudent gecontroleerd, bril op, handschoenen uit &amp; 1-klik sieradenbakje</td>' +
+            '<td style="padding:6px 8px;border:1px solid #DCE6F1;">Medestudent gecontroleerd, bril op, handschoenen uit en sieraden af</td>' +
             '<td style="padding:6px 8px;border:1px solid #DCE6F1;color:#15803D;font-weight:700;">✓ Doorlopen</td>' +
           '</tr>' +
           '<tr>' +
@@ -883,7 +883,7 @@
           '</tr>' +
           '<tr>' +
             '<td style="padding:6px 8px;border:1px solid #DCE6F1;font-weight:700;">3 · Werkstuk (Fase 1/2 + 2/2)</td>' +
-            '<td style="padding:6px 8px;border:1px solid #DCE6F1;">Verplichte voorbereidende check + draaien op maat &amp; meten bij 0 RPM (Nonius 2,5×)</td>' +
+            '<td style="padding:6px 8px;border:1px solid #DCE6F1;">Voorbereidende check, draaien op maat en nameten bij stilstand</td>' +
             '<td style="padding:6px 8px;border:1px solid #DCE6F1;color:#0B5ED7;font-weight:700;">✓ Geoefend</td>' +
           '</tr>'
       }
@@ -1053,11 +1053,11 @@
       });
       if (elSubtitle) {
         if (profKey === 'kar10') {
-          elSubtitle.textContent = 'TechBuilds VR · 13,1-inch docenttablet · VR-Kar 10 (Bril 01 t/m 10 · geen leerlingaccounts)';
+          elSubtitle.textContent = 'TechBuilds VR · docenttablet · VR-Kar 10 (Bril 01 t/m 10 · geen leerlingaccounts)';
         } else if (profKey === 'kar20') {
-          elSubtitle.textContent = 'TechBuilds VR · 13,1-inch docenttablet · VR-Kar 20 (Bril 01 t/m 20 · geen leerlingaccounts)';
+          elSubtitle.textContent = 'TechBuilds VR · docenttablet · VR-Kar 20 (Bril 01 t/m 20 · geen leerlingaccounts)';
         } else {
-          elSubtitle.textContent = 'TechBuilds VR · Losse 13,1-inch docenttablet · Eigen brillen (' + customUnlimitedCount + ' gekoppeld)';
+          elSubtitle.textContent = 'TechBuilds VR · Losse docenttablet · Eigen brillen (' + customUnlimitedCount + ' gekoppeld)';
         }
       }
       renderAll();
@@ -1145,7 +1145,7 @@
       ctx.fill();
       ctx.fillStyle = '#0B192C';
       ctx.font = '700 11px Inter, sans-serif';
-      ctx.fillText('🙋 Hulp actief (VR)', w - 129, 28);
+      ctx.fillText('Melding', w - 129, 28);
 
       /* Onderbalk telemetrie passend bij de gekozen VR-applicatie */
       ctx.fillStyle = 'rgba(11, 25, 44, 0.88)';
@@ -1360,7 +1360,7 @@
       ctx.fillStyle = '#FFFFFF';
       ctx.font = '600 10.5px "JetBrains Mono", monospace';
       const relMm = (((markerX - x0) / totalW) * ex.lenMm).toFixed(1).replace('.', ',');
-      ctx.fillText('TechBuilds VR · Positie Z: ' + relMm + ' mm · Meten bij 0 RPM (2,5× Nonius)', 18, ht - 18);
+      ctx.fillText('TechBuilds VR · Positie Z: ' + relMm + ' mm · Meten bij stilstand', 18, ht - 18);
     }
 
     function renderTab1() {
@@ -1398,12 +1398,12 @@
         let cardCls = 'dd-headset-card';
         let badgeStyle = 'background:var(--dd-ok-bg);color:var(--dd-ok);border:1px solid var(--dd-ok-border);';
         let badgeText = '✓ Zelfstandig';
-        let subHint = 'AVG: geen live video · rustig bezig';
+        let subHint = 'Bezig met de oefening';
 
         if (!h.appOpen) {
           badgeStyle = 'background:var(--dd-subtle);color:var(--dd-muted);border:1px solid var(--dd-border);';
           badgeText = '⏹ App gesloten';
-          subHint = 'Tik om VR-applicatie klaar te zetten';
+          subHint = 'Tik om een VR-training klaar te zetten';
         } else if (h.paused) {
           badgeStyle = 'background:var(--dd-cobalt-soft);color:var(--dd-cobalt);border:1px solid var(--dd-cobalt);';
           badgeText = '⏸ Gepauzeerd';
@@ -1411,8 +1411,8 @@
         } else if (h.help) {
           cardCls += ' is-help';
           badgeStyle = 'background:#F59E0B;color:#0B192C;';
-          badgeText = '🙋 Hulp nodig';
-          subHint = 'Student tikte rechtsboven in VR → meekijken klaar';
+          badgeText = 'Melding';
+          subHint = 'Er is een melding van deze bril';
         } else if (h.freeze) {
           cardCls += ' is-freeze';
           badgeStyle = 'background:var(--dd-err-bg);color:var(--dd-err);border:1px solid var(--dd-err-border);';
@@ -1512,13 +1512,13 @@
       if (btnSimHelp) {
         if (!h.appOpen) {
           btnSimHelp.className = 'dd-btn-outline';
-          btnSimHelp.textContent = 'Open eerst de VR-applicatie om ‘Hulp nodig’ te testen';
+          btnSimHelp.textContent = 'Open eerst de VR-training om een melding te tonen';
         } else if (h.help) {
           btnSimHelp.className = 'dd-btn-ok';
-          btnSimHelp.textContent = '✓ Hulp afgerond: meekijken sluiten (AVG)';
+          btnSimHelp.textContent = 'Melding afgehandeld';
         } else {
           btnSimHelp.className = 'dd-btn-warn';
-          btnSimHelp.textContent = '🙋 Simuleer VR-klik rechtsboven: ‘Hulp nodig’';
+          btnSimHelp.textContent = 'Toon een melding van deze bril';
         }
       }
 
@@ -1570,16 +1570,16 @@
         if (!h.appOpen) {
           elLeftPane.innerHTML =
             '<div class="dd-card" style="padding:20px;">' +
-              '<span class="dd-badge mono" style="background:var(--dd-subtle);color:var(--dd-muted);border:1px solid var(--dd-border);margin-bottom:8px;">⏹ VR-APPLICATIE NOG GESLOTEN</span>' +
+              '<span class="dd-badge mono" style="background:var(--dd-subtle);color:var(--dd-muted);border:1px solid var(--dd-border);margin-bottom:8px;">VR-TRAINING NOG GESLOTEN</span>' +
               '<h3 style="font-family:var(--tb-font-display);font-size:17px;margin:4px 0 8px 0;">' + h.name + ' staat klaar in het keuzescherm</h3>' +
-              '<p style="font-size:13px;color:var(--dd-muted);margin:0 0 14px 0;">Open de gewenste VR-applicatie op deze bril of kies rechts direct een onderdeel van Elektrotechniek VR of Draaibank VR om klaar te zetten.</p>' +
-              '<button type="button" class="dd-btn-primary" id="ddQuickOpenLeftBtn">🚀 VR-Applicatie Openen op ' + h.name + '</button>' +
+              '<p style="font-size:13px;color:var(--dd-muted);margin:0 0 14px 0;">Open de gewenste VR-training op deze bril of kies rechts een onderdeel van Elektrotechniek VR of Draaibank VR.</p>' +
+              '<button type="button" class="dd-btn-primary" id="ddQuickOpenLeftBtn">VR-training openen op ' + h.name + '</button>' +
             '</div>';
           const qBtn = document.getElementById('ddQuickOpenLeftBtn');
           if (qBtn) {
             qBtn.addEventListener('click', function () {
               h.appOpen = true;
-              setStatusMsg('✓ VR-applicatie geopend op ' + h.name + ' (' + ex.title + ').');
+              setStatusMsg('VR-training geopend op ' + h.name + ' (' + ex.title + ').');
               renderAll();
             });
           }
@@ -1589,15 +1589,15 @@
             '<div class="dd-card" style="padding:16px;">' +
               '<div style="display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;padding-bottom:11px;border-bottom:1px solid var(--dd-border);">' +
                 '<div style="display:flex;align-items:center;gap:8px;">' +
-                  '<span class="dd-badge" style="background:var(--dd-ok-bg);color:var(--dd-ok);border:1px solid var(--dd-ok-border);">🔒 AVG Privacy-by-Design</span>' +
+                  '<span class="dd-badge" style="background:var(--dd-ok-bg);color:var(--dd-ok);border:1px solid var(--dd-ok-border);">Geen namen</span>' +
                   '<strong style="font-size:14px;">' + h.name + ' oefent zelfstandig</strong>' +
                 '</div>' +
-                '<span class="mono" style="font-size:11px;color:var(--dd-muted);">Geen live videostream actief</span>' +
+                '<span class="mono" style="font-size:11px;color:var(--dd-muted);">Voortgang per brilnummer</span>' +
               '</div>' +
 
               '<div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:12px 0;">' +
                 '<div style="background:var(--dd-bg);border:1px solid var(--dd-border);border-radius:9px;padding:9px 10px;">' +
-                  '<div class="mono" style="font-size:10.5px;color:var(--dd-muted);">ACTIEVE VR-APPLICATIE</div>' +
+                  '<div class="mono" style="font-size:10.5px;color:var(--dd-muted);">ACTIEVE VR-TRAINING</div>' +
                   '<div style="font-weight:700;font-size:12.5px;margin-top:2px;">' + ex.short + '</div>' +
                 '</div>' +
                 '<div style="background:var(--dd-bg);border:1px solid var(--dd-border);border-radius:9px;padding:9px 10px;">' +
@@ -1613,10 +1613,10 @@
               '<div style="background:#0F1E33;color:#F8FAFC;border-radius:11px;padding:15px 16px;border:1px solid #253B59;">' +
                 '<div style="display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:12px;">' +
                   '<span class="mono" style="font-size:11px;color:#93C5FD;">SCHERM VAN DE STUDENT IN VR (' + h.name.toUpperCase() + ')</span>' +
-                  '<button type="button" class="dd-btn-warn" id="ddInVrHelpTrigger" style="background:#F59E0B;color:#0B192C;border-color:#F59E0B;padding:5px 11px;font-size:11.5px;">🙋 Hulp nodig (rechtsboven in VR)</button>' +
+                  '<button type="button" class="dd-btn-warn" id="ddInVrHelpTrigger" style="background:#F59E0B;color:#0B192C;border-color:#F59E0B;padding:5px 11px;font-size:11.5px;">Toon melding van deze bril</button>' +
                 '</div>' +
                 '<p style="font-size:12.5px;color:#CBD5E1;margin:0;line-height:1.5;">' +
-                  'Zolang de student zelfstandig oefent, blijft de videostream uitgeschakeld. Zo voelt elke leerling zich vrij om rustig te oefenen in VR. <strong>Klik hierboven op ‘🙋 Hulp nodig’</strong> om te zien hoe het live 1e-persoons VR-beeld en het 2D-schema of de werktekening openen.' +
+                  'De docent ziet welk onderdeel loopt en hoe ver de student is. Een kort bericht naar de bril wordt niet bewaard. Dit is een voorbeeld op de website.' +
                 '</p>' +
               '</div>' +
             '</div>';
@@ -1626,7 +1626,7 @@
             vrTrig.addEventListener('click', function () {
               h.help = true;
               enforceSingleHelpStream(h.slot);
-              setStatusMsg('🙋 Student op ' + h.name + ' tikte rechtsboven in VR op ‘Hulp nodig’. Live meekijken is geopend.');
+              setStatusMsg('Melding van ' + h.name + ' getoond.');
               renderAll();
             });
           }
@@ -1642,31 +1642,14 @@
             '<div class="dd-card" style="padding:14px;border:2px solid var(--dd-warn-border);">' +
               '<div style="display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;padding:9px 12px;background:var(--dd-warn-bg);border:1px solid var(--dd-warn-border);border-radius:9px;margin-bottom:12px;">' +
                 '<div>' +
-                  '<strong style="font-size:13px;color:var(--dd-warn);">🙋 ' + h.name + ' tikte rechtsboven in VR op ‘Hulp nodig’</strong>' +
-                  '<div style="font-size:11.5px;color:var(--dd-fg);">Live meekijken tijdelijk geopend met toestemming van student (max. 1 bril tegelijk)</div>' +
+                  '<strong style="font-size:13px;color:var(--dd-warn);">Melding van ' + h.name + '</strong>' +
+                  '<div style="font-size:11.5px;color:var(--dd-fg);">De docent kan deze bril pauzeren of een kort bericht sturen</div>' +
                 '</div>' +
-                '<button type="button" class="dd-btn-ok" id="ddFinishHelpBtn">✓ Hulp afgerond: meekijken sluiten</button>' +
+                '<button type="button" class="dd-btn-ok" id="ddFinishHelpBtn">Melding afhandelen</button>' +
               '</div>' +
-
-              '<div style="display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:8px;">' +
-                '<span style="font-size:12px;font-weight:700;">Actief: ' + ex.title + '</span>' +
-                '<div style="display:flex;align-items:center;gap:5px;flex-wrap:wrap;">' +
-                  '<span class="mono" style="font-size:10.5px;color:var(--dd-muted);">KIJKHOEK:</span>' +
-                  '<button type="button" class="dd-pill ' + (h.camView === 'OVERVIEW_3Q' ? 'is-soft-active' : '') + '" data-dd-cam="OVERVIEW_3Q" style="padding:3px 8px;font-size:11px;">Overzicht</button>' +
-                  '<button type="button" class="dd-pill ' + (h.camView === 'CUT_ZONE' ? 'is-soft-active' : '') + '" data-dd-cam="CUT_ZONE" style="padding:3px 8px;font-size:11px;">' + camMidLabel + '</button>' +
-                  '<button type="button" class="dd-pill ' + (h.camView === 'CHUCK_CLOSE' ? 'is-soft-active' : '') + '" data-dd-cam="CHUCK_CLOSE" style="padding:3px 8px;font-size:11px;">' + camCloseLabel + '</button>' +
-                '</div>' +
-              '</div>' +
-
-              '<div class="dd-split-canvases">' +
-                '<div>' +
-                  '<canvas id="ddLiveVrCanvas" width="460" height="270" style="width:100%;height:auto;border-radius:9px;display:block;border:1px solid var(--dd-border);"></canvas>' +
-                '</div>' +
-                '<div>' +
-                  '<canvas id="ddLiveBpCanvas" width="460" height="270" style="width:100%;height:auto;border-radius:9px;display:block;border:1px solid var(--dd-border);cursor:crosshair;" title="' + bpHoverHint + '"></canvas>' +
-                '</div>' +
-              '</div>' +
-              '<p style="font-size:11.5px;color:var(--dd-muted);margin:8px 0 0 0;">' + ex.note + '</p>' +
+              '<p style="font-size:13px;margin:0 0 8px 0;"><strong>Actief:</strong> ' + ex.title + '</p>' +
+              '<p style="font-size:12.5px;color:var(--dd-muted);margin:0;">' + ex.note + '</p>' +
+              '<p style="font-size:12px;color:var(--dd-muted);margin:10px 0 0 0;">Stap-voor-stap voortgang: de student is bezig met dit onderdeel. Dit is een voorbeeld op de website.</p>' +
             '</div>';
 
           const finBtn = document.getElementById('ddFinishHelpBtn');
@@ -1674,7 +1657,7 @@
             finBtn.addEventListener('click', function () {
               h.help = false;
               h.freeze = false;
-              setStatusMsg('✓ Hulpvraag op ' + h.name + ' afgerond. Live meekijken is weer gesloten (AVG).');
+              setStatusMsg('Melding van ' + h.name + ' afgehandeld.');
               renderAll();
             });
           }
@@ -1713,12 +1696,12 @@
             : ('💧 Koeling ' + (h.coolant ? 'Uitzetten' : 'Aanzetten'));
 
           elContextTools.innerHTML =
-            '<div style="font-family:var(--tb-font-display);font-weight:700;font-size:14px;margin-bottom:6px;">🛠 Directe Hulpknoppen tijdens Meekijken</div>' +
+            '<div style="font-family:var(--tb-font-display);font-weight:700;font-size:14px;margin-bottom:6px;">Bediening van deze bril</div>' +
             '<div style="display:grid;grid-template-columns:1fr 1fr;gap:7px;">' +
               '<button type="button" class="dd-btn-outline" id="ddToolPrimary">' + primaryToolLabel + '</button>' +
               '<button type="button" class="dd-btn-outline" id="ddToolHeight">📏 Werkhoogte ijken</button>' +
               '<button type="button" class="dd-btn-outline" id="ddToolResetStop">🔄 Veiligheidsstop vrijgeven</button>' +
-              '<button type="button" class="dd-btn-outline" id="ddToolToRapport">✅ Naar Vrijgave (Tab 3)</button>' +
+              '<button type="button" class="dd-btn-outline" id="ddToolToRapport">Naar voortgang</button>' +
             '</div>';
 
           const bPrim = document.getElementById('ddToolPrimary');
@@ -1759,10 +1742,10 @@
           elContextTools.innerHTML =
             '<div style="display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;">' +
               '<div>' +
-                '<div style="font-family:var(--tb-font-display);font-weight:700;font-size:13.5px;">✅ Klaar met VR-oefenen?</div>' +
-                '<div style="font-size:12px;color:var(--dd-muted);">Loop samen de 5 punten bij de echte schakelkast of machine na op Tabblad 3.</div>' +
+                '<div style="font-family:var(--tb-font-display);font-weight:700;font-size:13.5px;">Voortgang bekijken?</div>' +
+                '<div style="font-size:12px;color:var(--dd-muted);">Bekijk per bril welke stappen in VR zijn gedaan.</div>' +
               '</div>' +
-              '<button type="button" class="dd-btn-outline" id="ddJumpToRapportBtn">Naar Tab 3: Vrijgave →</button>' +
+              '<button type="button" class="dd-btn-outline" id="ddJumpToRapportBtn">Naar voortgang →</button>' +
             '</div>';
           const jBtn = document.getElementById('ddJumpToRapportBtn');
           if (jBtn) {
@@ -1801,11 +1784,11 @@
       if (elA4PhysBoxTitle) elA4PhysBoxTitle.textContent = domCfg.boxTitle;
       if (printRepTitle) printRepTitle.textContent = domCfg.printTitle;
 
-      if (elA4SlotLabel) elA4SlotLabel.textContent = h.name.toUpperCase() + ' · AVG-BEWUST';
-      if (elA4StudentLine) elA4StudentLine.textContent = h.name + ' (naam pas op papier invullen · AVG)';
+      if (elA4SlotLabel) elA4SlotLabel.textContent = h.name.toUpperCase();
+      if (elA4StudentLine) elA4StudentLine.textContent = h.name + ' (geen naam van de leerling)';
       if (elA4ActiveEx) elA4ActiveEx.textContent = ex.title;
       if (printRepStudent) {
-        printRepStudent.textContent = h.name + ' · VR-applicatie: ' + domCfg.prepName + ' · Onderdeel: ' + ex.short + ' · Naam student (op papier): ______________________';
+        printRepStudent.textContent = h.name + ' · VR-training: ' + domCfg.prepName + ' · Onderdeel: ' + ex.short;
       }
 
       const total = physChecks.length || 5;
@@ -1879,7 +1862,7 @@
 
       hasSignature = true;
       if (elSigStatus) {
-        elSigStatus.textContent = 'Handtekening vakdocent geplaatst ✓ (teken gerust zelf in het vak)';
+        elSigStatus.textContent = 'Voorbeeld van een aantekening. Dit is een websitevoorbeeld.';
       }
       mirrorSignatureToA4();
     }
@@ -1890,7 +1873,7 @@
       sCtx.clearRect(0, 0, sigCanvas.width, sigCanvas.height);
       hasSignature = false;
       if (elSigStatus) {
-        elSigStatus.textContent = 'Zet hieronder met muis, vinger of tekenpen de handtekening voor praktijkvrijgave:';
+        elSigStatus.textContent = 'Zet hieronder een aantekening in het vak. Dit is een websitevoorbeeld.';
       }
       mirrorSignatureToA4();
     }
@@ -1931,7 +1914,7 @@
         sCtx.stroke();
         hasSignature = true;
         if (elSigStatus) {
-          elSigStatus.textContent = 'Handtekening vakdocent geplaatst ✓';
+          elSigStatus.textContent = 'Aantekening geplaatst';
         }
         mirrorSignatureToA4();
       });
@@ -2019,7 +2002,7 @@
           h.appOpen = true;
           h.paused = false;
         });
-        setStatusMsg('🚀 VR-applicaties geopend op alle ' + getActiveSlotsCount() + ' brillen in de groep.');
+        setStatusMsg('VR-trainingen gestart op alle ' + getActiveSlotsCount() + ' brillen in de groep.');
         renderAll();
       });
     }
@@ -2063,7 +2046,7 @@
           h.paused = false;
         });
         btnPauseGroup.textContent = '⏸ Pauzeer Groep';
-        setStatusMsg('⏹ Alle VR-applicaties zijn afgesloten. De brillen staan klaar voor de volgende klas.');
+        setStatusMsg('De oefeningen zijn gestopt. De brillen staan klaar voor de volgende klas.');
         renderAll();
       });
     }
@@ -2077,9 +2060,9 @@
         h.help = !h.help;
         if (h.help) {
           enforceSingleHelpStream(h.slot);
-          setStatusMsg('🙋 Student op ' + h.name + ' tikte rechtsboven in VR op ‘Hulp nodig’. Live meekijken is geopend.');
+          setStatusMsg('Melding van ' + h.name + ' getoond.');
         } else {
-          setStatusMsg('✓ Hulpvraag op ' + h.name + ' afgerond. Live meekijken is weer gesloten (AVG).');
+          setStatusMsg('Melding van ' + h.name + ' afgehandeld.');
         }
         renderAll();
       });
@@ -2090,7 +2073,7 @@
         const h = getSelectedHeadset();
         h.appOpen = true;
         h.paused = false;
-        setStatusMsg('🚀 VR-applicatie geopend op ' + h.name + '.');
+        setStatusMsg('VR-training geopend op ' + h.name + '.');
         renderAll();
       });
     }
@@ -2100,7 +2083,7 @@
         const h = getSelectedHeadset();
         h.appOpen = false;
         h.help = false;
-        setStatusMsg('⏹ VR-applicatie netjes gesloten op ' + h.name + '.');
+        setStatusMsg('VR-training gestopt op ' + h.name + '.');
         renderAll();
       });
     }
@@ -2152,8 +2135,8 @@
   const MW_SCENES = {
     klimaat: {
       img: 'assets/img/brand/domein_04_installatie_en_klimaat-1200.webp',
-      alt: 'Algemene technische VR-applicatie voor installatie- en klimaattechniek bij warmtepomp en leidingwerk',
-      caption: 'Installatie & Klimaat: algemene technische VR-applicatie voor drukloos stellen, afsluiters bedienen en veilig controleren',
+      alt: 'Algemene VR-training voor installatie- en klimaattechniek bij warmtepomp en leidingwerk',
+      caption: 'Installatie en klimaat: algemene VR-training voor drukloos stellen, afsluiters bedienen en veilig controleren',
       domeinOption: 'Installatie- & Klimaattechniek'
     },
     elektro: {
@@ -2164,13 +2147,13 @@
     },
     mechatronica: {
       img: 'assets/img/brand/domein_03_mechatronica_en_industrie-1200.webp',
-      alt: 'Algemene technische VR-applicatie voor oefenlijnen en machineveiligheid volgens Europese richtlijnen',
+      alt: 'Algemene VR-training voor oefenlijnen en machineveiligheid',
       caption: 'Mechatronica & Industrie: algemene voorbereiding op afscherming, vergrendeling en veilig vrijgeven van oefenlijnen',
       domeinOption: 'Mechatronica & Machineveiligheid'
     },
     metaal: {
       img: 'assets/img/brand/domein_01_metaal_en_verspaning-1200.webp',
-      alt: 'Algemene technische VR-applicatie voor metaalbewerking en verspaning op freesbank, kolomboormachine en draaibank',
+      alt: 'Algemene VR-training voor metaalbewerking en verspaning op freesbank, kolomboormachine en draaibank',
       caption: 'Metaal & Verspaning: algemene voorbereiding op veilig opspannen, afscherming en werken aan freesbank, boormachine of draaibank',
       domeinOption: 'Metaalbewerking & Verspaning'
     }
@@ -2234,16 +2217,16 @@
         : 'Kleding- en PBM-check, veilig opstarten en rustig uitschakelen';
 
       const fullText =
-        'SAMENVATTING VR-APPLICATIE OP MAAT · TECHBUILDS VR\n' +
+        'SAMENVATTING VR-TRAINING OP MAAT · TECHBUILDS VR\n' +
         '--------------------------------------------------------------\n' +
-        'Uitgangspunt    : Algemene technische VR-applicatie (NL & EU-richtlijnen, geen typetraining)\n' +
+        'Uitgangspunt    : Algemene VR-training voor de praktijkles, geen training voor één merk\n' +
         'Vakgebied       : ' + domein + '\n' +
         'Opstelling/kast : ' + machine + '\n' +
         'Voor wie        : ' + doelgroep + '\n' +
         'Onderdelen      : ' + goalsList + '\n' +
         'Gewenste vorm   : ' + pakketStatus + '\n' +
-        'Begeleiding     : Gewoon zichtbaar op het 13,1-inch Docent Dashboard + A4-rapport\n' +
-        'Doorlooptijd    : Gemiddeld 6 tot 10 weken van inventarisatie tot gebruik in de les';
+        'Begeleiding     : Docent Dashboard op de docenttablet, overzicht per brilnummer\n' +
+        'Doorlooptijd    : In overleg, afhankelijk van de opstelling';
 
       return { domein: domein, machine: machine, fullText: fullText };
     }
@@ -2256,7 +2239,7 @@
       if (btnMailScope) {
         btnMailScope.href =
           'mailto:info@techbuildsvr.nl?subject=' +
-          encodeURIComponent('VR-applicatie op maat: ' + data.machine) +
+          encodeURIComponent('VR-training op maat: ' + data.machine) +
           '&body=' +
           encodeURIComponent(data.fullText);
       }
@@ -2300,13 +2283,13 @@
   const MODULE_CHOICES = {
     elektro: {
       fee: 0,
-      sub: '1 VR-applicatie inbegrepen: Elektrotechniek VR: drie doe-oefeningen aan de groepenkast',
+      sub: '1 VR-training inbegrepen: Elektrotechniek VR: drie doe-oefeningen aan de groepenkast',
       feeText: '€ 0,- (inbegrepen)',
       formValue: 'Elektrotechniek VR: meterkast, groepenkast en schakelkast (inbegrepen)'
     },
     draaibank: {
       fee: 0,
-      sub: '1 VR-applicatie inbegrepen: Draaibank VR: 3 onderdelen (Buddy Check, Voorbereiden & 5 werkstukken)',
+      sub: '1 VR-training inbegrepen: Draaibank VR: 3 onderdelen (Buddy Check, Voorbereiden en 5 werkstukken)',
       feeText: '€ 0,- (inbegrepen)',
       formValue: 'Draaibank VR: algemene voorbereiding draaibank (inbegrepen)'
     },
@@ -2328,10 +2311,10 @@
       annual: 1500,
       firstYearIncluded: true,
       heroImg: 'assets/img/hardware/hardware_01_regietablet_13_eigen_brillen-1600.webp',
-      heroCaption: 'Optie 1 (€ 10.000,-): Losse 13,1-inch docenttablet met tekenpen en Docent Dashboard voor eigen VR-brillen (incl. 1 VR-applicatie naar keuze & 1e jaar service)',
+      heroCaption: 'Optie 1 (€ 10.000,-): Losse docenttablet met Docent Dashboard voor jullie eigen VR-brillen (geen licentie per leerling, 1 VR-training naar keuze, 1e jaar service inbegrepen)',
       unitSingle: '1 Losse docenttablet-set (eigen brillen)',
       unitPlural: 'Losse docenttablet-sets (eigen brillen)',
-      hwSub: 'Losse 13,1-inch docenttablet (tekenpen & stevige hoes) met Docent Dashboard om eigen VR-brillen op te starten, AVG-bewust te begeleiden en af te sluiten',
+      hwSub: 'Losse docenttablet met stevige hoes en Docent Dashboard voor jullie eigen VR-brillen',
       srvSub: 'Hulp op afstand en software-updates (1e jaar bij de aanschaf inbegrepen)',
       ruleHint: 'Het 1e jaar service zit bij de prijs in; vanaf jaar 2 betaal je € 1.500,- per jaar excl. BTW.',
       formValue: 'Optie 1: Docent Dashboard & Eigen Brillen (€ 10.000,- excl. BTW, 1e jr incl., daarna € 1.500,-/jr)'
@@ -2345,12 +2328,12 @@
       annual: 2500,
       firstYearIncluded: false,
       heroImg: 'assets/img/hardware/hardware_02_mobiele_vr_kar_10_en_tablet-1600.webp',
-      heroCaption: 'Optie 2 (€ 15.000,-): Mobiele VR-Kar 10 met 10 VR-brillen. De docent-tablet met 5G is zelf de hotspot. Eén stopcontact.',
+      heroCaption: 'Optie 2 (€ 15.000,-): Mobiele VR-Kar 10 met 10 VR-brillen en docenttablet. Eén stopcontact.',
       unitSingle: '1 VR-Kar 10 (10 VR-brillen)',
       unitPlural: 'VR-Karren 10',
-      hwSub: 'Verrijdbare oplaadkar (1 stekker) + 10 VR-brillen + docent-tablet met 5G als hotspot',
+      hwSub: 'Verrijdbare oplaadkar (1 stekker) + 10 VR-brillen + docenttablet',
       srvSub: 'Centraal beheer van alle brillen, 5G op de docent-tablet én elk jaar onderhoud op school',
-      ruleHint: 'De tablet met 5G is de hotspot voor deze 10 brillen. Jaarlijks onderhoud op school (€ 2.500,-/jr excl. BTW).',
+      ruleHint: 'Jaarlijks onderhoud op school (€ 2.500,-/jr excl. BTW). Netwerkdetails staan in de FAQ.',
       formValue: 'Optie 2: Complete VR-Kar 10 (€ 15.000,- excl. BTW + € 2.500,-/jr service & 5G)'
     },
     'optie-3-vr-kar-20': {
@@ -2362,12 +2345,12 @@
       annual: 3500,
       firstYearIncluded: false,
       heroImg: 'assets/img/hardware/hardware_03_mobiele_vr_kar_20_en_tablet-1600.webp',
-      heroCaption: 'Optie 3 (€ 25.000,-): Mobiele VR-Kar 20 met 20 VR-brillen, docent-tablet met 5G en een eigen router. Eén stopcontact.',
+      heroCaption: 'Optie 3 (€ 25.000,-): Mobiele VR-Kar 20 met 20 VR-brillen, docenttablet en een eigen router. Eén stopcontact.',
       unitSingle: '1 VR-Kar 20 (20 VR-brillen)',
       unitPlural: 'VR-Karren 20',
-      hwSub: 'Verrijdbare 20-vaks oplaadkar (1 stekker) + 20 VR-brillen + eigen router naast de docent-tablet met 5G',
+      hwSub: 'Verrijdbare 20-vaks oplaadkar (1 stekker) + 20 VR-brillen + eigen router naast de docenttablet',
       srvSub: 'Centraal beheer van alle 20 brillen, 5G op de docent-tablet én elk jaar onderhoud op school',
-      ruleHint: 'Meer dan ongeveer 10 brillen: eigen router naast de tablet met 5G. Jaarlijks onderhoud op school (€ 3.500,-/jr excl. BTW).',
+      ruleHint: 'Bij 20 brillen hoort een eigen router. Jaarlijks onderhoud op school (€ 3.500,-/jr excl. BTW). Netwerkdetails staan in de FAQ.',
       formValue: 'Optie 3: Complete VR-Kar 20 (€ 25.000,- excl. BTW + € 3.500,-/jr service & 5G)'
     }
   };
@@ -2482,7 +2465,7 @@
 
       if (showBanner && elSelectedBanner && elSelectedBannerTitle) {
         const curMod = (selModChoice && MODULE_CHOICES[selModChoice.value]) ? selModChoice.value : 'elektro';
-        const modSuffix = curMod === 'beide' ? ' + extra VR-applicatie (€ 5.000,-)' : (curMod === 'elektro' ? ' · Elektrotechniek VR' : ' · Draaibank VR');
+        const modSuffix = curMod === 'beide' ? ' + extra VR-training (€ 5.000,-)' : (curMod === 'elektro' ? ' · Elektrotechniek VR' : ' · Draaibank VR');
         elSelectedBannerTitle.textContent = '✓ ' + pkg.bannerTitle + modSuffix;
         elSelectedBanner.style.display = 'flex';
       }
@@ -2515,7 +2498,7 @@
       }).join('');
 
       elComparisonBars.innerHTML =
-        '<span class="tco-bars-title">Vergelijking over ' + years + ' jaar' + (extraModFee > 0 ? ' (incl. + € 5.000,- extra VR-applicatie)' : '') + '</span>' +
+        '<span class="tco-bars-title">Vergelijking over ' + years + ' jaar' + (extraModFee > 0 ? ' (incl. + € 5.000,- extra VR-training)' : '') + '</span>' +
         rowsHtml;
 
       elComparisonBars.querySelectorAll('[data-tco-bar-pkg]').forEach(function (row) {
@@ -2779,7 +2762,7 @@
         'E-mail       : ' + email + '\n' +
         'Telefoon     : ' + (tel || '-') + '\n' +
         'Voorkeur     : ' + type + '\n' +
-        'VR-app(s)    : ' + modChoiceText + '\n\n' +
+        'VR-training(en): ' + modChoiceText + '\n\n' +
         'Toelichting:\n' + (msg || '(Geen extra opmerkingen)');
 
       if (feedbackBox) {
