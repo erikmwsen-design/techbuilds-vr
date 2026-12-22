@@ -20,7 +20,7 @@ Deze map bevat de volledige, zelfstandige website in **HTML5, CSS en JavaScript*
 | `maatwerk.html` | **Technische VR-applicaties op maat:** Ontwikkeltraject (gemiddeld 6 tot 10 weken) voor nieuwe technische VR-applicaties op maat — zoals warmtepomp- en klimaatopstellingen, schakel- en verdelerkasten, afgeschermde oefenlijnen of verspanende machines — volledig volgens NL- en EU-richtlijnen en direct te begeleiden via hetzelfde Docent Dashboard. |
 | `training-draaibank.html` | **Draaibank VR — De 3 onderdelen (NL & EU-richtlijnen):** Voorzien van alle 10 nieuwste `1600×960` VR-renders: het onbelemmerde XL-keuzemenu, de rondleiding *Wegwijs op de draaibank*, **Onderdeel 1 — De Buddy Check** (breedbeeld `1440×900` 6-tegels scherm rechts, werkhandschoenen uit bij stap 5 en 3D-oorbellen, horloge en ringen met **1 klik** in het bakje *Sieraden*), **Onderdeel 2 — Voorbereiden & veiligheid** (compacte machine vrij van het scherm, gespiegelde 3D-controllers & noodstopoefening) en **Onderdeel 3 — Praktijkgebruik (5 werkstukken)** met verplichte **Fase 1/2 voorbereidende check** + **Fase 2/2 draaien, meten bij 0 RPM & `2,5×` Nonius-loep** (*Arbobesluit Hoofdstuk 7*, *Machinerichtlijn 2006/42/EG*, *Machineverordening (EU) 2023/1230*, *EN ISO 23125* en *EN ISO 13850*). |
 | `docentapp-tablet.html` | **Docent Dashboard (`3e menu-item`):** De docent ziet en bestuurt alle brillen vanaf de tablet. Koppelen gaat eenmalig via een USB-C-kabel en daarna draadloos. De docent-PIN is alleen een noodoptie. Geen namen van leerlingen; lesgegevens blijven lokaal. De tablet met 5G is de hotspot tot ongeveer 10 brillen; daarboven een eigen router. Een gedeeld schoolnetwerk alleen via een VLAN van de school-ICT. De verbinding is niet versleuteld. |
-| `prijzen-contact.html` | **Pakketten en prijzen (`4e menu-item`):** Heldere keuze tussen **Optie 1 Losse docenttablet** (`€ 10.000,-` incl. 1e jaar service, daarna `€ 1.500,-/jr`), **Optie 2 VR-Kar 10** (`€ 15.000,-` + `€ 2.500,-/jr`) en **Optie 3 VR-Kar 20** (`€ 25.000,-` + `€ 3.500,-/jr`), met keuze uit **Elektrotechniek VR** óf **Draaibank VR** inbegrepen (`+ € 5.000,-` eenmalig excl. BTW voor de tweede standaard VR-applicatie). | 
+| `prijzen-contact.html` | **Pakketten en prijzen (`4e menu-item`):** Heldere keuze tussen **Optie 1 startpakket met docenttablet** (`€ 6.999,-` in jaar 1: tablet, 1 VR-bril, 1 applicatie 1 jaar voor een onbeperkt aantal VR-brillen en 1 jaar service en onderhoud; daarna `€ 3.499,-/jr`), **Optie 2 VR-Kar 10** (`€ 15.000,-` + `€ 2.500,-/jr`) en **Optie 3 VR-Kar 20** (`€ 25.000,-` + `€ 3.500,-/jr`), met keuze uit **Elektrotechniek VR** óf **Draaibank VR** (`+ € 5.000,-` eenmalig excl. BTW voor de tweede standaard VR-applicatie). | 
 | `privacy.html` | **Privacy (AVG):** Geen cookies, geen analytics, niets van buiten. Het contactformulier opent alleen het eigen mailprogramma. Bewaartermijn, rechten en een korte alinea over de VR-apps (geen leerlingnamen, lesgegevens lokaal, de school is verantwoordelijk). |
 
 ---
@@ -43,6 +43,12 @@ De pagina's laden `assets/css/site.min.css` en `assets/js/main.min.js`. Dat zijn
 ---
 
 ## Changelog
+
+### Prijzen startpakket (22 december 2026)
+
+- **Startpakket met docenttablet:** jaar 1 is `€ 6.999,-` excl. btw. Daarin zitten de docenttablet, 1 VR-bril, 1 applicatie voor 1 jaar voor een onbeperkt aantal VR-brillen, en 1 jaar service en onderhoud van de tablet.
+- **Vanaf jaar 2:** `€ 3.499,-` per jaar excl. btw, als één jaarbedrag voor de applicatie (onbeperkt aantal VR-brillen) en service en onderhoud van de tablet.
+- VR-kar 10, VR-kar 20 en de extra standaardtraining (`€ 5.000,-`) zijn niet gewijzigd.
 
 ### v2.9.1
 
