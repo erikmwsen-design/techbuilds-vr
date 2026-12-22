@@ -3,16 +3,28 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>TechBuilds VR — Technische VR-Applicaties voor Onderwijs &amp; Bedrijfsscholen</title>
-  <meta name="description" content="TechBuilds VR ontwikkelt algemene technische VR-applicaties volgens Nederlandse en Europese veiligheidsrichtlijnen — voor onder meer elektrotechniek, installatietechniek, mechatronica en metaalbewerking — inclusief het vernieuwde Docent Dashboard." />
-  <meta property="og:title" content="TechBuilds VR — Technische VR-applicaties voor onderwijs &amp; bedrijfsscholen" />
-  <meta property="og:description" content="Geen merkspecifieke typetrainingen, maar algemene technische VR-applicaties volgens NL- en EU-richtlijnen. School kiest voor een VR-kar of losse tablet waarmee de docent studenten AVG-vriendelijk begeleidt." />
-  <meta property="og:image" content="assets/img/logo/OpenGraph_Social_Preview_1200x630.png" />
+  <title>TechBuilds VR | VR-oefeningen voor het technieklokaal</title>
+  <meta name="description" content="TechBuilds VR maakt VR-oefeningen voor techniekonderwijs en bedrijfsscholen: elektrotechniek, installatietechniek, mechatronica en metaalbewerking. De docent begeleidt vanaf één tablet, zonder namen van leerlingen." />
+  <meta property="og:title" content="TechBuilds VR | VR-oefeningen voor het technieklokaal" />
+  <meta property="og:description" content="Geen training voor één merk, maar algemene VR-oefeningen volgens Nederlandse en Europese veiligheidsregels. School kiest een VR-kar of een losse docenttablet." />
+  <link rel="canonical" href="https://www.techbuildsvr.nl/" />
+  <meta name="theme-color" content="#0B5ED7" />
   <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://www.techbuildsvr.nl/" />
+  <meta property="og:site_name" content="TechBuilds VR" />
+  <meta property="og:locale" content="nl_NL" />
+  <meta property="og:image" content="https://www.techbuildsvr.nl/assets/img/logo/OpenGraph_Social_Preview_1200x630.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="TechBuilds VR: schermen van het Docent Dashboard en van de VR-oefeningen" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.techbuildsvr.nl/#organisatie","name":"TechBuilds VR","url":"https://www.techbuildsvr.nl/","logo":"https://www.techbuildsvr.nl/assets/img/logo/TechBuildsVR_Icon_Symbol.svg","email":"info@techbuildsvr.nl","description":"VR-oefeningen voor het techniekonderwijs en bedrijfsscholen."},{"@type":"WebSite","@id":"https://www.techbuildsvr.nl/#website","url":"https://www.techbuildsvr.nl/","name":"TechBuilds VR","inLanguage":"nl-NL","publisher":{"@id":"https://www.techbuildsvr.nl/#organisatie"}},{"@type":"WebPage","@id":"https://www.techbuildsvr.nl/#pagina","url":"https://www.techbuildsvr.nl/","name":"TechBuilds VR | VR-oefeningen voor het technieklokaal","description":"TechBuilds VR maakt VR-oefeningen voor techniekonderwijs en bedrijfsscholen: elektrotechniek, installatietechniek, mechatronica en metaalbewerking. De docent begeleidt vanaf één tablet, zonder namen van leerlingen.","inLanguage":"nl-NL","isPartOf":{"@id":"https://www.techbuildsvr.nl/#website"}}]}</script>
   <link rel="icon" type="image/svg+xml" href="assets/img/logo/favicon.svg" />
   <link rel="icon" type="image/png" sizes="32x32" href="assets/img/logo/favicon-32x32.png" />
   <link rel="apple-touch-icon" href="assets/img/logo/apple-touch-icon.png" />
-  <link rel="stylesheet" href="assets/css/styles.css" />
+  <link rel="preload" href="assets/fonts/Inter-Regular.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/fonts/SpaceGrotesk-Bold.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="assets/css/site.min.css" />
 </head>
 <body class="has-mobile-bar">
   <a href="#hoofdinhoud" class="skip-link" id="skipToMain">Direct naar hoofdinhoud</a>
@@ -28,7 +40,7 @@
         <nav class="nav-center" aria-label="Hoofdmenu">
           <ul class="nav-links">
             <li><a href="index.html" class="nav-link" aria-current="page" id="navLinkHome">Over ons</a></li>
-            <li><a href="modules.html" class="nav-link" id="navLinkModules">VR-applicaties</a></li>
+            <li><a href="modules.html" class="nav-link" id="navLinkModules">VR-trainingen</a></li>
             <li><a href="docentapp-tablet.html" class="nav-link" id="navLinkTablet">Docent Dashboard</a></li>
             <li><a href="prijzen-contact.html" class="nav-link" id="navLinkPrijzen">Pakketten en prijzen</a></li>
           </ul>
@@ -54,7 +66,7 @@
       <div class="container">
         <ul class="mobile-drawer-list">
           <li><a href="index.html" aria-current="page" id="mobLinkHome">Over ons</a></li>
-          <li><a href="modules.html" id="mobLinkModules">VR-applicaties</a></li>
+          <li><a href="modules.html" id="mobLinkModules">VR-trainingen</a></li>
           <li><a href="docentapp-tablet.html" id="mobLinkTablet">Docent Dashboard</a></li>
           <li><a href="prijzen-contact.html" id="mobLinkPrijzen">Pakketten en prijzen</a></li>
         </ul>
@@ -68,19 +80,19 @@
     <section class="hero-calm" id="over-ons" aria-label="Introductie TechBuilds VR">
       <div class="container hero-calm-grid">
         <div class="hero-calm-copy">
-          <span class="hero-calm-kicker">Technische VR-applicaties · NL &amp; EU-richtlijnen</span>
-          <h1 class="hero-calm-title">Technische VR-applicaties die veilig voorbereiden op de praktijk.</h1>
+          <span class="hero-calm-kicker">VR-oefeningen voor het technieklokaal</span>
+          <h1 class="hero-calm-title">Eerst oefenen in VR, daarna aan de echte installatie.</h1>
           <p class="hero-calm-lead">
-            Wij ontwikkelen merkneutrale <strong>technische VR-applicaties</strong> voor het techniekonderwijs en bedrijfsscholen — géén specifieke typetrainingen voor één merk, maar algemene praktijkvoorbereidingen volgens Nederlandse en Europese veiligheidsrichtlijnen. Zo oefenen studenten veilig bij installaties, schakelkasten en werkplaatsopstellingen voordat de praktijkles start.
+            Wij maken <strong>VR-trainingen</strong> voor het techniekonderwijs en bedrijfsscholen. Geen training voor één merk of type machine, maar een algemene voorbereiding op de praktijkles. Studenten oefenen eerst in VR bij een schakelkast of werkplaatsopstelling. Daarna gaan ze, onder begeleiding van de docent, naar de echte.
           </p>
           <div class="btn-group">
-            <a href="#vr-applicaties" class="btn btn-primary btn-lg" id="heroBtnOnderdelen">Bekijk onze VR-applicaties ↓</a>
+            <a href="#vr-applicaties" class="btn btn-primary btn-lg" id="heroBtnOnderdelen">Bekijk onze VR-trainingen ↓</a>
             <a href="prijzen-contact.html?onderwerp=demo#aanvraag" class="btn btn-outline btn-lg" id="heroBtnDemo">Plan demo op school</a>
           </div>
         </div>
 
         <figure class="hero-calm-media">
-          <img src="assets/img/brand/hero_techbuilds_vr_werkplaats.webp" alt="Technieklokaal waar een student met een VR-bril oefent voor een schakel- en installatieopstelling terwijl de vakdocent begeleidt met het Docent Dashboard v2.4.0 op de 13,1-inch docenttablet naast de mobiele VR-kar" width="1600" height="1200" />
+          <img decoding="async" src="assets/img/brand/hero_techbuilds_vr_werkplaats-1600.webp" srcset="assets/img/brand/hero_techbuilds_vr_werkplaats-800.webp 800w, assets/img/brand/hero_techbuilds_vr_werkplaats-1600.webp 1600w" sizes="(max-width: 980px) 100vw, 620px" fetchpriority="high" alt="Technieklokaal waar een student met een VR-bril oefent voor een schakel- en installatieopstelling terwijl de vakdocent begeleidt met het Docent Dashboard op de docenttablet naast de mobiele VR-kar" width="1600" height="1200" />
         </figure>
       </div>
     </section>
@@ -89,10 +101,10 @@
     <section class="section section-paper" id="vr-applicaties" aria-label="Overzicht van onze technische VR-applicaties">
       <div class="container">
         <div class="section-intro">
-          <span class="section-kicker">Standaard &amp; op maat · Eén herkenbare opbouw</span>
-          <h2 class="h2-section">Wij ontwikkelen technische VR-applicaties voor meerdere vakgebieden.</h2>
+          <span class="section-kicker">Standaard en op maat</span>
+          <h2 class="h2-section">VR-trainingen voor meerdere vakgebieden.</h2>
           <p class="lead">
-            Elke VR-applicatie die wij bouwen werkt met dezelfde rustige tweeknopsbediening, volgt de geldende Nederlandse en Europese veiligheidsnormen en draait op één gezamenlijk Docent Dashboard:
+            Elke training draait op hetzelfde Docent Dashboard. In de oefening zitten een oefen- en toetsmodus, Nederlandse gesproken uitleg die offline werkt, een oefenminuut voor nieuwe studenten en stap-voor-stap voortgang.
           </p>
         </div>
 
@@ -104,7 +116,7 @@
             </div>
             <h3 class="h3-card">Elektrotechniek VR</h3>
             <p>
-              Drie doe-oefeningen aan een echte groepenkast: veiligheidscheck met uitleg, meterkast aansluiten zonder hulp, en chaos-kast herstellen. Daarna een toets, een korte optionele theorie en een resultatenoverzicht. Geen bevoegdheid, geen VOP-, VP- of IV-aanwijzing en geen certificaat.
+              Drie doe-oefeningen aan een groepenkast: veiligheidscheck met uitleg, meterkast aansluiten zonder hulp, en chaos-kast herstellen. Daarna een toets, een korte optionele theorie en een resultatenoverzicht.
             </p>
             <a href="training-elektrotechniek.html" class="part-step-link" id="homeCardLinkElektro">Bekijk Elektrotechniek VR →</a>
           </article>
@@ -114,11 +126,11 @@
               <span class="part-step-num">02</span>
               <span class="part-step-tag">Installatie, mechatronica &amp; meer</span>
             </div>
-            <h3 class="h3-card">VR-applicaties op maat</h3>
+            <h3 class="h3-card">VR-trainingen op maat</h3>
             <p>
-              Samen met vakdocenten en praktijkopleiders ontwikkelen wij in 6 tot 10 weken nieuwe technische VR-applicaties voor bijvoorbeeld warmtepompen, klimaattechniek, oefenlijnen en aanvullende werkplekken.
+              Samen met vakdocenten en praktijkopleiders bouwen we een nieuwe VR-training, bijvoorbeeld voor warmtepompen, klimaattechniek of een oefenlijn.
             </p>
-            <a href="maatwerk.html" class="part-step-link" id="homeCardLinkMaatwerk">Ontdek ontwikkeling op maat →</a>
+            <a href="maatwerk.html" class="part-step-link" id="homeCardLinkMaatwerk">Lees hoe maatwerk werkt →</a>
           </article>
 
           <article class="part-step-card">
@@ -128,7 +140,7 @@
             </div>
             <h3 class="h3-card">Draaibank VR</h3>
             <p>
-              Algemene voorbereiding in 3 vaste onderdelen: 1. De Buddy Check, 2. Voorbereiden en noodstop, 3. Vijf werkstukken. De app is een aanvulling en vervangt geen praktijkinstructie, toezicht van de docent of machinekeuring.
+              De student oefent eerst de Buddy Check, daarna het voorbereiden en de noodstop, en tot slot vijf werkstukken.
             </p>
             <a href="training-draaibank.html" class="part-step-link" id="homeCardLinkDraaibank">Bekijk de 3 onderdelen →</a>
           </article>
@@ -136,11 +148,11 @@
 
         <div class="parts-footer-bar">
           <p class="parts-footer-note">
-            Bij elk pakket is standaard <strong>één technische VR-applicatie naar keuze</strong> inbegrepen; een extra standaardapplicatie voeg je eenmalig toe op dezelfde set.
+            Bij elk pakket is standaard <strong>één VR-training naar keuze</strong> inbegrepen. Een extra standaardtraining voeg je eenmalig toe op dezelfde set.
           </p>
           <div class="btn-group">
-            <a href="modules.html" class="btn btn-primary btn-sm" id="homeBtnAllModules">Alle VR-applicaties →</a>
-            <a href="maatwerk.html" class="btn btn-white btn-sm" id="homeBtnMaatwerk">Nieuwe applicatie laten bouwen →</a>
+            <a href="modules.html" class="btn btn-primary btn-sm" id="homeBtnAllModules">Alle VR-trainingen →</a>
+            <a href="maatwerk.html" class="btn btn-white btn-sm" id="homeBtnMaatwerk">Nieuwe training laten bouwen →</a>
           </div>
         </div>
       </div>
@@ -150,65 +162,65 @@
     <section class="section section-surface" id="kar-of-tablet" aria-label="Keuze voor VR-kar of tablet en begeleiding door de docent">
       <div class="container">
         <div class="section-intro">
-          <span class="section-kicker">Eén platform voor al onze VR-applicaties · AVG-vriendelijk</span>
+          <span class="section-kicker">Eén dashboard voor alle VR-trainingen</span>
           <h2 class="h2-section">School kiest voor een VR-kar of een losse tablet.</h2>
           <p class="lead">
-            Al onze technische VR-applicaties werken met hetzelfde lichte <strong>Docent Dashboard (v2.4.0)</strong>. Of jullie nu een complete oplaadkar willen of met eigen VR-brillen werken: de docent begeleidt elke groep vanaf één overzichtelijke 13,1-inch docenttablet.
+            Alle trainingen werken met hetzelfde <strong>Docent Dashboard</strong>. Heeft de school een oplaadkar of eigen VR-brillen? In beide gevallen begeleidt de docent de groep vanaf één docenttablet.
           </p>
         </div>
 
         <div class="choice-two-grid">
           <article class="school-choice-card">
             <div class="school-choice-media">
-              <img src="assets/img/hardware/hardware_02_mobiele_vr_kar_10_en_tablet.webp" alt="Verrijdbare mobiele VR-Kar 10 met exact 10 opgeladen VR-brillen, 10 groene laadlampjes, één 230V-stekker en de 13,1-inch docenttablet bovenop" width="1600" height="1200" loading="lazy" />
+              <img decoding="async" src="assets/img/hardware/hardware_02_mobiele_vr_kar_10_en_tablet-1600.webp" srcset="assets/img/hardware/hardware_02_mobiele_vr_kar_10_en_tablet-800.webp 800w, assets/img/hardware/hardware_02_mobiele_vr_kar_10_en_tablet-1600.webp 1600w" sizes="(max-width: 980px) 100vw, 620px" alt="Verrijdbare mobiele VR-Kar 10 met exact 10 opgeladen VR-brillen, 10 groene laadlampjes, één 230V-stekker en de docenttablet bovenop" width="1600" height="1200" loading="lazy" />
             </div>
             <div class="school-choice-body">
-              <span class="card-step">KEUZE A · ALLES-IN-ÉÉN OP WIELEN</span>
+              <span class="card-step">KEUZE A · ALLES OP WIELEN</span>
               <h3 class="h3-card">Complete mobiele VR-kar (10 of 20 brillen)</h3>
               <p>
-                Een verrijdbare oplaadkar met 10 of 20 VR-brillen en de docent-tablet. Tot ongeveer 10 brillen is de tablet met 5G zelf de hotspot. Voor meer brillen komt er een eigen router. Een gedeeld schoolnetwerk mag alleen via een VLAN dat de ICT van de school inricht. De verbinding is niet versleuteld.
+                Een verrijdbare oplaadkar met 10 of 20 VR-brillen en de docenttablet. De docent start en pauzeert de oefening voor de hele groep of per bril, en ziet op de tablet hoe ver elke bril is.
               </p>
             </div>
           </article>
 
           <article class="school-choice-card">
             <div class="school-choice-media">
-              <img src="assets/img/hardware/hardware_01_regietablet_13_eigen_brillen.webp" alt="Losse 13,1-inch docenttablet in stevige werkplaatshoes met tekenpen en het lichte Docent Dashboard naast twee eigen VR-brillen op de werkbank" width="1600" height="1200" loading="lazy" />
+              <img decoding="async" src="assets/img/hardware/hardware_01_regietablet_13_eigen_brillen-1600.webp" srcset="assets/img/hardware/hardware_01_regietablet_13_eigen_brillen-800.webp 800w, assets/img/hardware/hardware_01_regietablet_13_eigen_brillen-1600.webp 1600w" sizes="(max-width: 980px) 100vw, 620px" alt="Losse docenttablet in stevige werkplaatshoes met het Docent Dashboard, naast twee eigen VR-brillen op de werkbank" width="1600" height="1200" loading="lazy" />
             </div>
             <div class="school-choice-body">
               <span class="card-step">KEUZE B · VOOR EIGEN VR-BRILLEN</span>
               <h3 class="h3-card">Losse docenttablet</h3>
               <p>
-                Heeft de school zelf al VR-brillen? Dan kies je de docent-tablet. Koppelen gaat eenmalig met een USB-C-kabel en daarna draadloos. De docent-PIN is alleen een noodoptie. Geen licentie per student. Tot ongeveer 10 brillen is de tablet met 5G de hotspot.
+                Heeft de school zelf al VR-brillen? Dan kies je de losse docenttablet. Voor jullie eigen VR-brillen, zonder licentie per leerling. Koppelen gaat eenmalig met een USB-C-kabel en daarna draadloos.
               </p>
             </div>
           </article>
         </div>
 
         <div class="guidance-three-box">
-          <span class="card-step" style="margin:0;">HOE HELPT HET DOCENT DASHBOARD BIJ ELKE VR-APPLICATIE?</span>
+          <span class="card-step" style="margin:0;">WAT DOET DE DOCENT MET HET DASHBOARD?</span>
           <div class="guidance-three-grid">
             <div class="guidance-item">
-              <span class="mono" style="font-size:0.75rem;color:var(--tb-cobalt);font-weight:600;">01 · KLAARZETTEN</span>
-              <h4>Opstarten van VR-applicatie en scenario</h4>
+              <span class="mono" style="font-size:0.75rem;color:var(--tb-cobalt);font-weight:600;">01 · OVERZICHT</span>
+              <h4>Live overzicht van de brillen</h4>
               <p>
-                De docent kiest centraal de gewenste technische VR-applicatie en zet het juiste onderdeel klaar op alle genummerde brillen, zodat studenten direct op de juiste plek starten zonder zoeken.
+                Op de tablet ziet de docent per brilnummer welke oefening loopt en hoe ver de student is. Er gaan geen namen van leerlingen mee.
               </p>
             </div>
 
             <div class="guidance-item">
-              <span class="mono" style="font-size:0.75rem;color:var(--tb-cobalt);font-weight:600;">02 · PRIVACY &amp; AVG</span>
-              <h4>Meekijken pas na ‘Hulp nodig’ in VR</h4>
+              <span class="mono" style="font-size:0.75rem;color:var(--tb-cobalt);font-weight:600;">02 · STARTEN EN PAUZEREN</span>
+              <h4>Klassikaal of per bril</h4>
               <p>
-                Live meekijken staat standaard uit en opent pas wanneer een student rechtsboven in VR op <strong>‘Hulp nodig’</strong> tikt. Er gaan geen namen van leerlingen mee. Lesgegevens blijven op het lokale netwerk.
+                De docent start of pauzeert de oefening voor de hele groep, of voor één bril. Zo kan de klas even stilstaan voor uitleg.
               </p>
             </div>
 
             <div class="guidance-item">
-              <span class="mono" style="font-size:0.75rem;color:var(--tb-cobalt);font-weight:600;">03 · NETJES AFRONDEN</span>
-              <h4>Afsluiten van de apps</h4>
+              <span class="mono" style="font-size:0.75rem;color:var(--tb-cobalt);font-weight:600;">03 · BERICHTEN</span>
+              <h4>Korte berichten sturen</h4>
               <p>
-                Aan het einde van de oefening sluit de docent de VR-applicaties op alle brillen in één keer rustig af. Zo staan de brillen direct weer klaar voor het volgende lesuur of een ander vakgebied.
+                De docent kan een kort bericht naar een bril sturen. Lesgegevens blijven op het eigen lokale netwerk van de tablet.
               </p>
             </div>
           </div>
@@ -226,9 +238,9 @@
       <div class="container">
         <div class="calm-cta-card" style="margin-bottom:1.75rem;">
           <div>
-            <h2 class="h2-section">Onze VR-applicaties zelf uitproberen op school?</h2>
+            <h2 class="h2-section">Zelf uitproberen op school?</h2>
             <p>
-              We komen graag vrijblijvend langs in jullie praktijklokaal met de docenttablet en een paar VR-brillen, zodat jij en je collega's onze technische VR-applicaties en het Docent Dashboard zelf kunnen ervaren.
+              Wij komen vrijblijvend langs in jullie praktijklokaal, met de docenttablet en een paar VR-brillen. Dan kunnen jij en je collega's de trainingen en het Docent Dashboard zelf uitproberen.
             </p>
           </div>
           <div class="btn-group">
@@ -236,9 +248,6 @@
           </div>
         </div>
 
-        <div class="ac24-notice">
-          <strong>Goed om te weten:</strong> Onze technische VR-applicaties zijn een algemene oefening en voorbereiding op de praktijkles en geen merkspecifieke typetraining of officieel certificaat. Ze vervangen nooit de persoonlijke uitleg, begeleiding en vrijgave door een bevoegd vakdocent bij de echte installatie, meterkast of machine.
-        </div>
       </div>
     </section>
   </main>
@@ -248,9 +257,9 @@
     <div class="container">
       <div class="footer-grid">
         <div>
-          <img src="assets/img/logo/TechBuildsVR_Logo_With_Tagline.svg" alt="TechBuilds VR — Veilig trainen. Vakbekwaam bouwen." class="footer-logo" width="140" height="42" />
+          <img src="assets/img/logo/TechBuildsVR_Logo_Primary_LightBG.svg" alt="TechBuilds VR" class="footer-logo" width="140" height="42" />
           <p style="margin:0 0 0.65rem 0;font-size:0.9rem;color:var(--tb-text-secondary);max-width:40ch;">
-            Ontwikkelaar van algemene technische VR-applicaties volgens Nederlandse en Europese richtlijnen voor het techniekonderwijs en bedrijfsscholen. Veilig trainen. Vakbekwaam bouwen.
+            VR-oefeningen voor het techniekonderwijs en bedrijfsscholen.
           </p>
           <a href="mailto:info@techbuildsvr.nl" class="mono" style="font-size:0.84rem;font-weight:600;color:var(--tb-cobalt);" id="footerMailLink">info@techbuildsvr.nl</a>
           <!-- TODO bedrijfsgegevens -->
@@ -265,19 +274,19 @@
           <h3 class="footer-heading">Menu</h3>
           <ul class="footer-links">
             <li><a href="index.html">Over ons</a></li>
-            <li><a href="modules.html">VR-applicaties</a></li>
+            <li><a href="modules.html">VR-trainingen</a></li>
             <li><a href="docentapp-tablet.html">Docent Dashboard</a></li>
             <li><a href="prijzen-contact.html">Pakketten en prijzen</a></li>
           </ul>
         </div>
 
         <div>
-          <h3 class="footer-heading">VR-applicaties &amp; Info</h3>
+          <h3 class="footer-heading">Trainingen en info</h3>
           <ul class="footer-links">
             <li><a href="training-elektrotechniek.html">Elektrotechniek VR</a></li>
-            <li><a href="maatwerk.html">VR-applicaties op maat</a></li>
+            <li><a href="maatwerk.html">VR-trainingen op maat</a></li>
             <li><a href="training-draaibank.html">Draaibank VR</a></li>
-            <li><a href="assets/docs/Productblad_TechBuilds_VR_v1.1.pdf" target="_blank" rel="noopener">Productblad (PDF)</a></li>
+            <li><a href="assets/docs/Productblad_TechBuildsVR.pdf" target="_blank" rel="noopener">Productblad (PDF)</a></li>
             <li><a href="prijzen-contact.html#faq">Veelgestelde vragen</a></li>
           </ul>
         </div>
@@ -294,12 +303,12 @@
       </div>
 
       <div class="footer-ac24">
-        <strong>Veiligheid voorop:</strong> VR-training is bedoeld als algemene voorbereiding op de praktijkles en vervangt nooit de uitleg, begeleiding en vrijgave door een vakdocent bij de echte installatie of machine.
+        <strong>Goed om te weten:</strong> VR is een voorbereiding op de praktijkles. De uitleg, het toezicht en de vrijgave bij de echte kast of machine blijven bij de vakdocent.
       </div>
 
       <div class="footer-bottom">
         <span>© 2026 TechBuilds VR · www.techbuildsvr.nl · Alle prijzen excl. BTW.</span>
-        <span class="mono">Veilig trainen. Vakbekwaam bouwen.</span>
+        <span class="mono">VR-oefeningen voor het technieklokaal</span>
       </div>
     </div>
   </footer>
@@ -307,7 +316,7 @@
   <!-- Mobiele Snelbalk (< 900px) -->
   <div class="mobile-sticky-bar no-print" id="mobileStickyBar">
     <div class="mobile-sticky-copy">
-      TechBuilds VR · Technische VR-apps
+      TechBuilds VR · VR-oefeningen
       <span>VR-kar of losse docenttablet</span>
     </div>
     <a href="prijzen-contact.html?onderwerp=demo#aanvraag" class="btn btn-primary btn-sm" id="mobileStickyDemoBtn">Plan demo</a>
@@ -315,6 +324,6 @@
 
   <button type="button" class="back-to-top-btn no-print" id="backToTopBtn" aria-label="Terug naar boven">↑</button>
 
-  <script src="assets/js/main.js"></script>
+  <script src="assets/js/main.min.js" defer></script>
 </body>
 </html>
