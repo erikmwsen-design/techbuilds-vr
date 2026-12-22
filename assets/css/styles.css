@@ -3482,6 +3482,33 @@ h1, h2, h3, h4 {
   .dd-body {
     padding: 12px;
   }
+  .dd-topbar,
+  .dd-nav-tabs {
+    flex-wrap: wrap;
+  }
+  .dd-screen .dd-btn-primary,
+  .dd-screen .dd-btn-outline,
+  .dd-screen .dd-select {
+    max-width: 100%;
+    white-space: normal;
+  }
+  .dd-split-guidance,
+  .dd-split-guidance > * {
+    min-width: 0;
+  }
+  #ddStudentStrip {
+    flex: 1 1 100%;
+    min-width: 0;
+    width: 100%;
+  }
+  #ddGroupExSelect,
+  .dd-select {
+    width: 100%;
+    max-width: 100%;
+  }
+  #ddExerciseGrid {
+    grid-template-columns: 1fr !important;
+  }
   .hero-photo-tile--dashboard {
     min-height: 0;
     padding: 12px;

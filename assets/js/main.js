@@ -160,7 +160,7 @@
     },
     elektro: {
       img: 'assets/img/elektro/elektro_oef1_veiligheidscheck-1920.webp',
-      alt: 'Oefening Veiligheidscheck met uitleg: groepenkast in VR met hoofdschakelaar, aardlekschakelaars, automaten en bedrading in bruin, blauw en geel-groen',
+      alt: 'Oefening Veiligheidscheck met uitleg: groepenkast in VR met hoofdschakelaar, aardlekschakelaars en automaten',
       caption: 'Elektrotechniek VR: drie doe-oefeningen aan een groepenkast (veiligheidscheck, meterkast aansluiten, chaos-kast herstellen), plus toets, optionele theorie en resultaten',
       linkText: 'Bekijk Elektrotechniek VR →',
       linkHref: 'training-elektrotechniek.html'
@@ -249,20 +249,20 @@
       summary: 'Voordat een student bij de draaibank komt, loopt hij of zij eerst een medestudent na: haar vast, mouwen opgestroopt, werkhandschoenen uit, sieraden af. Daarna volgt de eigen controle van veiligheidsbril en schoenen.',
       image: 'assets/img/draaibank/draaibank_00b_buddy_check_compleet.webp',
       altImage: 'assets/img/draaibank/draaibank_00a_buddy_check_start.webp',
-      caption: 'Na de controle (6/6 groen): mouwen in 3D boven de elleboog opgestroopt, blote onderarmen en handen, werkhandschoenen en sieraden in de bakjes, en eigen veiligheidsbril & S3-schoenen goedgekeurd.',
+      caption: 'Na de controle: mouwen opgestroopt, werkhandschoenen en sieraden in de bakjes, en eigen veiligheidsbril en schoenen in orde.',
       altCaption: 'Start van Onderdeel 1: medestudent met los haar, losse lange mouwen, werkhandschoenen aan en sieraden om.',
       hasBuddyToggle: true,
       hasObjectsBox: false,
-      gateSafeMsg: 'punten in orde: de student mag door naar Onderdeel 2 bij de draaibank',
-      gateWarnMsg: 'punten gecontroleerd. Vink alle 4 de veiligheidspunten aan om door te gaan naar Onderdeel 2',
+      gateSafeMsg: 'Alle vier de punten zijn in orde. De student mag door naar onderdeel 2 bij de draaibank.',
+      gateWarnMsg: 'Nog niet alle punten zijn aangevinkt. Controleer ze alle vier voordat de student doorgaat.',
       telRpm: 'Stilstand',
       telTol: 'Mouwen op, sieraden af',
       telPos: 'Kleding en bescherming',
       subViews: [
         {
           img: 'assets/img/draaibank/draaibank_00b_buddy_check_compleet.webp',
-          label: 'Na controle (6/6 veilig)',
-          caption: 'Na de controle (6/6 groen): mouwen in 3D boven de elleboog opgestroopt, blote onderarmen en handen, werkhandschoenen en sieraden in de bakjes, en eigen PBM op orde.',
+          label: 'Na de controle',
+          caption: 'Na de controle: mouwen opgestroopt, werkhandschoenen en sieraden in de bakjes, en eigen bescherming in orde.',
           state: 'after'
         },
         {
@@ -314,22 +314,22 @@
       ]
     },
     M3: {
-      code: 'ONDERDEEL 3 · VERPLICHTE 2-FASEN OPBOUW',
-      standplaats: '5 werkstukken · Fase 1/2 Check + Fase 2/2 Draaien & Meten',
-      title: 'Praktijkgebruik: 5 werkstukken in 2 fasen',
+      code: 'ONDERDEEL 3 · PRAKTIJKGEBRUIK',
+      standplaats: 'Vijf werkstukken',
+      title: 'Praktijkgebruik: vijf werkstukken',
       summary: 'In Onderdeel 3 begint elk van de vijf werkstukken met een voorbereidende check. Daarna draait de student het werkstuk, wacht tot de machine stilstaat en meet na met de schuifmaat.',
       image: 'assets/img/draaibank/draaibank_03_vr_trapdraaien_werktekening.webp',
       caption: 'Onderdeel 3: na de voorbereidende check draait de student het werkstuk volgens de werktekening.',
       hasBuddyToggle: false,
       hasObjectsBox: true,
-      telRpm: 'Fase 1/2 + 2/2 → 0 RPM',
+      telRpm: 'Eerst nalopen, dan draaien',
       telTol: 'Schuifmaat',
       telPos: '5 werkstukken',
       subViews: [
         {
           img: 'assets/img/draaibank/draaibank_03_vr_trapdraaien_werktekening.webp',
-          label: 'Fase 2/2 · Trapdraaien & tekening',
-          caption: 'Onderdeel 3 · Fase 2/2: werken met handwielen, schaalverdeling en live werktekening nadat Fase 1/2 (voorbereidende check) groen is afgerond.'
+          label: 'Draaien volgens de tekening',
+          caption: 'Onderdeel 3: werken met handwielen, schaalverdeling en werktekening nadat de voorbereidende check klaar is.'
         },
         {
           img: 'assets/img/draaibank/draaibank_04_vr_schuifmaat_nameten.webp',
@@ -344,7 +344,7 @@
       ],
       checks: [
         'Elk werkstuk begint met een voorbereidende check, zodat veilig voorbereiden een vaste gewoonte wordt',
-        'In Fase 2/2 draait de student het gekozen werkstuk volgens de werktekening en wacht rustig tot de klauwplaat volledig stilstaat (0 RPM)',
+        'Daarna draait de student het gekozen werkstuk volgens de werktekening en wacht tot de klauwplaat stilstaat',
         'Nameten bij de klauwplaat met de schuifmaat, en spanen veilig verwijderen met spanenhaak en kwast'
       ]
     }
@@ -356,7 +356,7 @@
       code: 'OEFENING 1 · VEILIGHEIDSCHECK MET UITLEG',
       standplaats: 'Groepenkast · met uitleg',
       title: 'Veiligheidscheck met uitleg',
-      summary: 'De student loopt een echte groepenkast in VR na, met uitleg bij elke stap. Op de werkbank liggen de spanningzoeker, de multimeter, de voltstick en de proefbron. In de kast zitten de hoofdschakelaar, de aardlekschakelaars en de automaten, met aders in bruin, blauw en geel-groen.',
+      summary: 'De student loopt een groepenkast in VR na, met uitleg bij elke stap. Op de werkbank liggen de spanningzoeker, de multimeter, de voltstick en de proefbron. In de kast zitten de hoofdschakelaar, de aardlekschakelaars en de automaten.',
       image: 'assets/img/elektro/elektro_oef1_veiligheidscheck-1920.webp',
       caption: 'Veiligheidscheck met uitleg: nette groepenkast, schema op de deur en meetgereedschap op de werkbank.',
       hasBuddyToggle: false,
@@ -377,7 +377,7 @@
       ],
       checks: [
         'De kast, het schema op de deur en het gereedschap op de werkbank bekijken terwijl de uitleg meeloopt',
-        'Zien welke ader waar hoort: bruin, blauw en geel-groen',
+        'Zien welke ader waar hoort',
         'De check afronden voordat de student zelfstandig verdergaat met aansluiten of herstellen'
       ]
     },
@@ -406,7 +406,7 @@
       telPos: 'Zelf aansluiten',
       checks: [
         'De meterkast zelfstandig aansluiten, zonder de uitleg van oefening 1',
-        'Aders in de juiste kleur op de klemmen zetten: bruin, blauw en geel-groen',
+        'Aders in de juiste kleur op de klemmen zetten',
         'Het schema op de deur aanhouden en de kast netjes achterlaten'
       ]
     },
@@ -423,7 +423,7 @@
       telPos: 'Nieuwe klemmen',
       checks: [
         'Fouten in de bedrading opzoeken: losse aders, verkeerde kleuren en draden die niet op hun plek zitten',
-        'Herstellen met draad in bruin, blauw en geel-groen, een striptang en nieuwe klemmen',
+        'Herstellen met draad in de juiste kleur, een striptang en nieuwe klemmen',
         'De kast weer leesbaar maken volgens het schema op de deur'
       ]
     }
@@ -533,10 +533,10 @@
       if (elM1GateBanner) {
         if (!isBefore && checkedCount === totalChips) {
           elM1GateBanner.className = 'm1-gate-banner is-safe';
-          elM1GateBanner.textContent = '✓ ' + checkedCount + '/' + totalChips + ' ' + m.gateSafeMsg;
+          elM1GateBanner.textContent = m.gateSafeMsg;
         } else {
           elM1GateBanner.className = 'm1-gate-banner is-open';
-          elM1GateBanner.textContent = '⚠ ' + checkedCount + '/' + totalChips + ' ' + m.gateWarnMsg;
+          elM1GateBanner.textContent = m.gateWarnMsg;
         }
       }
       if (activeModKey === FIRST_MOD_KEY) {
@@ -700,7 +700,7 @@
     '4': {
       img: 'assets/img/dashboard/dashboard_04_koppelen_via_usb_c-1600.webp',
       alt: 'Koppelen via USB-C in het Docent Dashboard: de bril hangt met een USB-C-kabel aan de tablet en de app wacht op bevestiging in de docentinstelling op de bril',
-      caption: '<strong>4. Koppelen via USB-C:</strong> de bril hangt eenmalig met een USB-C-kabel aan de tablet. Bevestig de koppeling in de docentinstelling op de bril. Daarna praat de bril draadloos mee. De PIN is alleen een noodoptie.'
+      caption: '<strong>4. Koppelen:</strong> de bril hangt aan de tablet. Bevestig de koppeling in de docentinstelling op de bril.'
     }
   };
 
@@ -750,7 +750,7 @@
         voltageV: 0,
         statusLabel: 'Veiligheidscheck',
         circuitCode: 'GROEPENKAST',
-        note: 'De groepenkast nalopen met uitleg: schema, gereedschap en aders in bruin, blauw en geel-groen. Geen namen van leerlingen op de bril.'
+        note: 'De groepenkast nalopen met uitleg: schema, gereedschap en de aders in de kast. Geen namen van leerlingen op de bril.'
       },
       EL_3: {
         key: 'EL_3',
@@ -796,7 +796,7 @@
         key: 'OBJ_1',
         domain: 'draaibank',
         short: 'Draaibank · 3.1 Gladde Paspen',
-        title: 'Draaibank VR · 3.1 Gladde Paspen (Fase 1/2 + 2/2 · Ø 29,4 mm)',
+        title: 'Draaibank VR · 3.1 Gladde paspen',
         vrImg: 'assets/img/draaibank/draaibank_04_vr_schuifmaat_nameten.webp',
         diaStart: 30.0, diaTarget: 29.4, stepTarget: null, lenMm: 76, rpm: 500,
         note: 'Eerst de voorbereidende check, daarna draaien naar Ø 29,4 mm, wachten tot de machine stilstaat en nameten met de schuifmaat.'
@@ -805,89 +805,24 @@
         key: 'OBJ_3',
         domain: 'draaibank',
         short: 'Draaibank · 3.3 Getrapte As',
-        title: 'Draaibank VR · 3.3 Getrapte As (Fase 1/2 + 2/2 · Ø 29,4 & 28,0 mm)',
+        title: 'Draaibank VR · 3.3 Getrapte as',
         vrImg: 'assets/img/draaibank/draaibank_03_vr_trapdraaien_werktekening.webp',
         diaStart: 30.0, diaTarget: 29.4, stepTarget: 28.0, lenMm: 90, rpm: 710,
-        note: 'Eerst Fase 1/2 voorbereidende check afronden; daarna twee diameters volgens werktekening draaien (Ø 29,4 mm en trap Ø 28,0 mm over 34 mm lengte).'
+        note: 'Eerst de voorbereidende check afronden. Daarna twee diameters volgens de werktekening draaien.'
       },
       OBJ_5: {
         key: 'OBJ_5',
         domain: 'draaibank',
         short: 'Draaibank · 3.5 Centerpen',
-        title: 'Draaibank VR · 3.5 Centerpen (Fase 1/2 + 2/2 · met storing)',
+        title: 'Draaibank VR · 3.5 Centerpen, met storing',
         vrImg: 'assets/img/draaibank/draaibank_02_vr_werkplaats_overzicht.webp',
         diaStart: 30.0, diaTarget: 28.4, stepTarget: null, lenMm: 82, rpm: 500,
-        note: 'Fase 1/2 voorbereidende check + Fase 2/2 draaien naar Ø 28,4 mm en rustig uitschakelen wanneer halverwege de machinelamp uitvalt.'
+        note: 'Eerst de voorbereidende check. Daarna draaien en rustig uitschakelen wanneer halverwege de machinelamp uitvalt.'
       }
     };
     const DD_EX_ORDER = ['EL_1', 'EL_3', 'EL_4', 'M1', 'P2', 'OBJ_1', 'OBJ_3', 'OBJ_5'];
 
     const DEFAULT_EX_CYCLE = ['EL_4', 'EL_3', 'OBJ_3', 'EL_1', 'P2', 'M1', 'OBJ_1', 'EL_4', 'OBJ_5', 'EL_3'];
-
-    const DD_DOMAIN_PHYS = {
-      elektro: {
-        cardTitle: 'Voortgang bij Elektrotechniek VR',
-        cardIntro: 'Per brilnummer zie je welke stappen in VR zijn gedaan. Daarna volgt de praktijkles bij de echte kast:',
-        boxTitle: 'STAPPEN IN DE OEFENING:',
-        appSub: 'Elektrotechniek VR · Drie doe-oefeningen aan de groepenkast · Docent Dashboard',
-        prepName: 'Elektrotechniek VR (groepenkast, drie doe-oefeningen)',
-        printTitle: 'TechBuilds VR · Voortgang per bril (Elektrotechniek VR)',
-        items: [
-          { val: 'Punt 1: Veiligheidscheck met uitleg doorlopen', html: '<strong>Punt 1:</strong> Veiligheidscheck met uitleg doorlopen' },
-          { val: 'Punt 2: Meterkast aangesloten zonder hulp, aders in de juiste kleur', html: '<strong>Punt 2:</strong> Meterkast aangesloten zonder hulp, aders in de juiste kleur' },
-          { val: 'Punt 3: Chaos-kast: fouten gevonden en hersteld', html: '<strong>Punt 3:</strong> Chaos-kast: fouten gevonden en hersteld' },
-          { val: 'Punt 4: Toets gemaakt en resultaten bekeken', html: '<strong>Punt 4:</strong> Toets gemaakt en resultaten bekeken' },
-          { val: 'Punt 5: Bij de echte kast blijft de docent verantwoordelijk', html: '<strong>Punt 5:</strong> Bij de echte kast blijft de docent verantwoordelijk' }
-        ],
-        rowsHtml:
-          '<tr>' +
-            '<td style="padding:6px 8px;border:1px solid #DCE6F1;font-weight:700;">1 · Veiligheidscheck</td>' +
-            '<td style="padding:6px 8px;border:1px solid #DCE6F1;">Groepenkast nagelopen met uitleg, aders bruin, blauw en geel-groen</td>' +
-            '<td style="padding:6px 8px;border:1px solid #DCE6F1;color:#15803D;font-weight:700;">✓ Doorlopen</td>' +
-          '</tr>' +
-          '<tr>' +
-            '<td style="padding:6px 8px;border:1px solid #DCE6F1;font-weight:700;">2 · Meterkast</td>' +
-            '<td style="padding:6px 8px;border:1px solid #DCE6F1;">Meterkast aangesloten zonder meelopende hulp</td>' +
-            '<td style="padding:6px 8px;border:1px solid #DCE6F1;color:#15803D;font-weight:700;">✓ Doorlopen</td>' +
-          '</tr>' +
-          '<tr>' +
-            '<td style="padding:6px 8px;border:1px solid #DCE6F1;font-weight:700;">3 · Chaos-kast</td>' +
-            '<td style="padding:6px 8px;border:1px solid #DCE6F1;">Fouten gezocht en hersteld, plus toets en resultatenoverzicht</td>' +
-            '<td style="padding:6px 8px;border:1px solid #DCE6F1;color:#0B5ED7;font-weight:700;">✓ Geoefend</td>' +
-          '</tr>'
-      },
-      draaibank: {
-        cardTitle: 'Voortgang bij Draaibank VR',
-        cardIntro: 'Per brilnummer zie je welke stappen in VR zijn gedaan. Daarna volgt de praktijkles bij de echte draaibank:',
-        boxTitle: 'STAPPEN IN DE OEFENING:',
-        appSub: 'Draaibank VR · Algemene voorbereiding (NL & EU-richtlijnen) · Docent Dashboard',
-        prepName: 'Draaibank VR (Machinerichtlijn & EN ISO 23125)',
-        printTitle: 'TechBuilds VR · Voortgang per bril (Draaibank VR)',
-        items: [
-          { val: 'Punt 1: Veiligheidsbril op, mouwen strak, werkhandschoenen uit en sieraden af', html: '<strong>Punt 1:</strong> Veiligheidsbril op, mouwen strak, werkhandschoenen uit en sieraden af' },
-          { val: 'Punt 2: Noodstop, hoofdschakelaar en beschermkappen op echte draaibank aangewezen', html: '<strong>Punt 2:</strong> Noodstop, hoofdschakelaar en beschermkappen op echte draaibank aangewezen' },
-          { val: 'Punt 3: Werkstuk spanningsloos opgespannen en klauwplaatsleutel direct teruggehangen', html: '<strong>Punt 3:</strong> Werkstuk spanningsloos opgespannen en klauwplaatsleutel direct teruggehangen' },
-          { val: 'Punt 4: Juist toerental gekozen op echte bank en vrije loop gecontroleerd', html: '<strong>Punt 4:</strong> Juist toerental gekozen op echte bank en vrije loop gecontroleerd' },
-          { val: 'Punt 5: Wachten op 0 RPM stilstand vóór meten met schuifmaat (vrijgegeven door docent)', html: '<strong>Punt 5:</strong> Wachten op 0 RPM stilstand vóór meten met schuifmaat (vrijgegeven)' }
-        ],
-        rowsHtml:
-          '<tr>' +
-            '<td style="padding:6px 8px;border:1px solid #DCE6F1;font-weight:700;">1 · De Buddy Check</td>' +
-            '<td style="padding:6px 8px;border:1px solid #DCE6F1;">Medestudent gecontroleerd, bril op, handschoenen uit en sieraden af</td>' +
-            '<td style="padding:6px 8px;border:1px solid #DCE6F1;color:#15803D;font-weight:700;">✓ Doorlopen</td>' +
-          '</tr>' +
-          '<tr>' +
-            '<td style="padding:6px 8px;border:1px solid #DCE6F1;font-weight:700;">2 · Voorbereiden &amp; Noodstop</td>' +
-            '<td style="padding:6px 8px;border:1px solid #DCE6F1;">Bank vrijgemaakt, sleutel direct in houder, kap dicht &amp; noodstop geoefend</td>' +
-            '<td style="padding:6px 8px;border:1px solid #DCE6F1;color:#15803D;font-weight:700;">✓ Doorlopen</td>' +
-          '</tr>' +
-          '<tr>' +
-            '<td style="padding:6px 8px;border:1px solid #DCE6F1;font-weight:700;">3 · Werkstuk (Fase 1/2 + 2/2)</td>' +
-            '<td style="padding:6px 8px;border:1px solid #DCE6F1;">Voorbereidende check, draaien op maat en nameten bij stilstand</td>' +
-            '<td style="padding:6px 8px;border:1px solid #DCE6F1;color:#0B5ED7;font-weight:700;">✓ Geoefend</td>' +
-          '</tr>'
-      }
-    };
 
     /* Preload echte VR-renders voor het live meekijkpaneel op Tabblad 2 */
     const ddVrImgCache = {};
@@ -917,7 +852,7 @@
         help: slotNum === 2,
         freeze: slotNum === 5,
         exKey: exKey,
-        mode: slotNum <= 2 ? 'Stap-voor-stap' : 'Begeleid',
+        mode: slotNum <= 2 ? 'Vrij' : 'Begeleid',
         battery: 96 - ((slotNum * 3) % 24),
         coolant: exKey === 'OBJ_3',
         testerChecked: true,
@@ -937,10 +872,9 @@
     let activeFilter = 'ALL';
     let selectedSlot = 1;
     let stagedExKey = 'EL_4';
-    let stagedMode = 'Begeleid';
+    let stagedMode = 'Vrij';
     let isDarkTheme = false;
     let bpHoverNormX = null;
-    let lastChecklistDomain = 'elektro';
 
     const elSubtitle = document.getElementById('ddSubtitleLine');
     const elStatusText = document.getElementById('ddStatusText');
@@ -979,7 +913,6 @@
     const btnStageOne = document.getElementById('ddBtnStageOne');
     const elContextTools = document.getElementById('ddContextToolsCard');
 
-    const physChecks = cockpitRoot.querySelectorAll('input[name="physCheck"]');
     const elPhysCardTitle = document.getElementById('ddPhysCardTitle');
     const elPhysCardIntro = document.getElementById('ddPhysCardIntro');
     const elPhysCounter = document.getElementById('physCheckedCounter');
@@ -990,19 +923,9 @@
     const elA4SlotLabel = document.getElementById('ddA4SlotLabel');
     const elA4StudentLine = document.getElementById('ddA4StudentLine');
     const elA4ActiveEx = document.getElementById('ddA4ActiveEx');
+    const elA4ModeLine = document.getElementById('ddA4ModeLine');
     const elA4PhysSummary = document.getElementById('ddA4PhysSummary');
-    const sigCanvas = document.getElementById('penSignatureCanvas');
-    const a4SigPreview = document.getElementById('ddA4SigPreview');
-    const elSigStatus = document.getElementById('penSignatureStatus');
-    const btnDemoSig = document.getElementById('btnDemoSignature');
-    const btnClearSig = document.getElementById('btnClearSignature');
-    const btnPrintA4 = document.getElementById('btnPrintA4Report');
     const btnHeroReport = document.getElementById('tabletHeroReportBtn');
-
-    const printRepTitle = document.getElementById('printRepTitle');
-    const printRepStudent = document.getElementById('printRepStudent');
-    const printPhysSummary = document.getElementById('printPhysSummary');
-    const printSigImg = document.getElementById('printSignaturePreview');
 
     function getActiveSlotsCount() {
       if (currentProfile === 'kar10') return 10;
@@ -1154,13 +1077,13 @@
       ctx.font = '600 11px "JetBrains Mono", monospace';
       if (ex.domain === 'elektro') {
         const elTele = h.freeze
-          ? '⚠ Veiligheidsmelding: oefening stilgezet, lees de uitleg'
-          : (ex.circuitCode + ' · Voor/na-test ' + (h.testerChecked ? 'OK ✓' : 'open'));
+          ? 'Veiligheidsmelding: oefening stilgezet, lees de uitleg'
+          : (ex.circuitCode + ' · Voor/na-test ' + (h.testerChecked ? 'OK' : 'open'));
         ctx.fillText(elTele, 12, ht - 11);
       } else {
         const capLabel = h.freeze
-          ? '⚠ Veiligheidsstop actief in VR'
-          : ('Fase 1/2 ✓ · Kap dicht · Koeling ' + (h.coolant ? 'AAN' : 'UIT'));
+          ? 'Veiligheidsstop actief in VR'
+          : ('Voorbereidende check gedaan · Kap dicht · Koeling ' + (h.coolant ? 'aan' : 'uit'));
         ctx.fillText(capLabel + ' · X = ' + h.carriageX.toFixed(1) + ' mm', 12, ht - 11);
       }
     }
@@ -1274,7 +1197,7 @@
         ctx.fillRect(10, ht - 34, w - 20, 24);
         ctx.fillStyle = '#FFFFFF';
         ctx.font = '600 10.5px "JetBrains Mono", monospace';
-        ctx.fillText('TechBuilds VR · Groepenkast · bruin, blauw en geel-groen', 18, ht - 18);
+        ctx.fillText('TechBuilds VR · Groepenkast', 18, ht - 18);
         return;
       }
 
@@ -1376,7 +1299,7 @@
       if (elCntFreeze) elCntFreeze.textContent = String(cntFreeze);
 
       if (elHelpNavBadge) {
-        elHelpNavBadge.textContent = '🙋 ' + cntHelp;
+        elHelpNavBadge.textContent = String(cntHelp);
         elHelpNavBadge.style.background = cntHelp > 0 ? '#B45309' : '#64748B';
       }
 
@@ -1397,16 +1320,16 @@
         const ex = DD_EXERCISES[h.exKey] || DD_EXERCISES.EL_4;
         let cardCls = 'dd-headset-card';
         let badgeStyle = 'background:var(--dd-ok-bg);color:var(--dd-ok);border:1px solid var(--dd-ok-border);';
-        let badgeText = '✓ Zelfstandig';
+        let badgeText = 'Bezig';
         let subHint = 'Bezig met de oefening';
 
         if (!h.appOpen) {
           badgeStyle = 'background:var(--dd-subtle);color:var(--dd-muted);border:1px solid var(--dd-border);';
-          badgeText = '⏹ App gesloten';
+          badgeText = 'VR-app dicht';
           subHint = 'Tik om een VR-training klaar te zetten';
         } else if (h.paused) {
           badgeStyle = 'background:var(--dd-cobalt-soft);color:var(--dd-cobalt);border:1px solid var(--dd-cobalt);';
-          badgeText = '⏸ Gepauzeerd';
+          badgeText = 'Gepauzeerd';
           subHint = 'Groepspauze actief voor klassikale uitleg';
         } else if (h.help) {
           cardCls += ' is-help';
@@ -1416,7 +1339,7 @@
         } else if (h.freeze) {
           cardCls += ' is-freeze';
           badgeStyle = 'background:var(--dd-err-bg);color:var(--dd-err);border:1px solid var(--dd-err-border);';
-          badgeText = '⚠ Veiligheidsstop';
+          badgeText = 'Veiligheidsstop';
           subHint = ex.domain === 'elektro'
             ? 'Oefening stilgezet · leest de uitleg in VR'
             : 'Sleutel nog in klauwplaat · leest uitleg in VR';
@@ -1449,7 +1372,7 @@
           '<button type="button" class="dd-headset-card" id="ddAddExtraHeadsetBtn" style="border-style:dashed;align-items:center;justify-content:center;text-align:center;gap:6px;">' +
             '<span style="font-size:20px;color:var(--dd-cobalt);font-weight:700;">+</span>' +
             '<strong style="font-size:12.5px;color:var(--dd-cobalt);">Eigen bril koppelen</strong>' +
-            '<span style="font-size:11px;color:var(--dd-muted);">Geen licentie per bril</span>' +
+            '<span style="font-size:11px;color:var(--dd-muted);">geen licentie per leerling</span>' +
           '</button>'
         );
       }
@@ -1476,7 +1399,7 @@
           if (customUnlimitedCount < 24) {
             customUnlimitedCount += 1;
             setProfile('unlimited');
-            setStatusMsg('✓ Bril ' + (customUnlimitedCount < 10 ? '0' + customUnlimitedCount : customUnlimitedCount) + ' gekoppeld op het Docent Dashboard.');
+            setStatusMsg('Bril ' + (customUnlimitedCount < 10 ? '0' + customUnlimitedCount : customUnlimitedCount) + ' gekoppeld op het Docent Dashboard.');
           }
         });
       }
@@ -1490,7 +1413,7 @@
       if (elStudentStrip) {
         elStudentStrip.innerHTML = roster.map(function (item) {
           const act = item.slot === h.slot;
-          const suffix = (item.appOpen && item.help) ? ' 🙋' : ((item.appOpen && item.freeze) ? ' ⚠' : '');
+          const suffix = (item.appOpen && item.help) ? ' · melding' : ((item.appOpen && item.freeze) ? ' · stop' : '');
           return (
             '<button type="button" class="dd-pill ' + (act ? 'is-active' : '') + '" data-dd-strip-slot="' + item.slot + '" style="flex-shrink:0;">' +
               item.name + suffix +
@@ -1528,10 +1451,10 @@
       if (elAppOpenBadge) {
         if (h.appOpen) {
           elAppOpenBadge.style.cssText = 'background:var(--dd-ok-bg);color:var(--dd-ok);border:1px solid var(--dd-ok-border);';
-          elAppOpenBadge.textContent = '✓ VR-App Open';
+          elAppOpenBadge.textContent = 'VR-app open';
         } else {
           elAppOpenBadge.style.cssText = 'background:var(--dd-subtle);color:var(--dd-muted);border:1px solid var(--dd-border);';
-          elAppOpenBadge.textContent = '⏹ VR-App Gesloten';
+          elAppOpenBadge.textContent = 'VR-app dicht';
         }
       }
 
@@ -1562,7 +1485,7 @@
 
       if (btnStageOne) {
         const stEx = DD_EXERCISES[stagedExKey] || DD_EXERCISES.EL_4;
-        btnStageOne.textContent = '📋 Zet ‘' + stEx.short + '’ Klaar op ' + h.name;
+        btnStageOne.textContent = 'Zet oefening klaar op ' + h.name;
       }
 
       /* Linkerkolom: AVG-gate vs. Live Meekijken na klik op ‘Hulp nodig’ in VR */
@@ -1590,7 +1513,7 @@
               '<div style="display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;padding-bottom:11px;border-bottom:1px solid var(--dd-border);">' +
                 '<div style="display:flex;align-items:center;gap:8px;">' +
                   '<span class="dd-badge" style="background:var(--dd-ok-bg);color:var(--dd-ok);border:1px solid var(--dd-ok-border);">Geen namen</span>' +
-                  '<strong style="font-size:14px;">' + h.name + ' oefent zelfstandig</strong>' +
+                  '<strong style="font-size:14px;">' + h.name + ' is bezig met de oefening</strong>' +
                 '</div>' +
                 '<span class="mono" style="font-size:11px;color:var(--dd-muted);">Voortgang per brilnummer</span>' +
               '</div>' +
@@ -1602,7 +1525,7 @@
                 '</div>' +
                 '<div style="background:var(--dd-bg);border:1px solid var(--dd-border);border-radius:9px;padding:9px 10px;">' +
                   '<div class="mono" style="font-size:10.5px;color:var(--dd-muted);">STATUS IN VR</div>' +
-                  '<div style="font-weight:700;font-size:12.5px;margin-top:2px;color:' + (h.freeze ? 'var(--dd-err)' : 'var(--dd-ok)') + ';">' + (h.freeze ? '⚠ Veiligheidsstop' : '✓ Rustig bezig') + '</div>' +
+                  '<div style="font-weight:700;font-size:12.5px;margin-top:2px;color:' + (h.freeze ? 'var(--dd-err)' : 'var(--dd-ok)') + ';">' + (h.freeze ? 'Veiligheidsstop' : 'Bezig') + '</div>' +
                 '</div>' +
                 '<div style="background:var(--dd-bg);border:1px solid var(--dd-border);border-radius:9px;padding:9px 10px;">' +
                   '<div class="mono" style="font-size:10.5px;color:var(--dd-muted);">HULPNIVEAU &amp; ACCU</div>' +
@@ -1649,7 +1572,7 @@
               '</div>' +
               '<p style="font-size:13px;margin:0 0 8px 0;"><strong>Actief:</strong> ' + ex.title + '</p>' +
               '<p style="font-size:12.5px;color:var(--dd-muted);margin:0;">' + ex.note + '</p>' +
-              '<p style="font-size:12px;color:var(--dd-muted);margin:10px 0 0 0;">Stap-voor-stap voortgang: de student is bezig met dit onderdeel. Dit is een voorbeeld op de website.</p>' +
+              '<p style="font-size:12px;color:var(--dd-muted);margin:10px 0 0 0;">De student is bezig met dit onderdeel. Dit is een voorbeeld op de website.</p>' +
             '</div>';
 
           const finBtn = document.getElementById('ddFinishHelpBtn');
@@ -1692,15 +1615,15 @@
       if (elContextTools) {
         if (h.appOpen && h.help) {
           const primaryToolLabel = ex.domain === 'elektro'
-            ? ('⚡ Voor/na-test ' + (h.testerChecked ? 'bevestigd ✓' : 'markeren'))
-            : ('💧 Koeling ' + (h.coolant ? 'Uitzetten' : 'Aanzetten'));
+            ? ('Voor/na-test ' + (h.testerChecked ? 'bevestigd' : 'markeren'))
+            : ('Koeling ' + (h.coolant ? 'uitzetten' : 'aanzetten'));
 
           elContextTools.innerHTML =
             '<div style="font-family:var(--tb-font-display);font-weight:700;font-size:14px;margin-bottom:6px;">Bediening van deze bril</div>' +
             '<div style="display:grid;grid-template-columns:1fr 1fr;gap:7px;">' +
               '<button type="button" class="dd-btn-outline" id="ddToolPrimary">' + primaryToolLabel + '</button>' +
-              '<button type="button" class="dd-btn-outline" id="ddToolHeight">📏 Werkhoogte ijken</button>' +
-              '<button type="button" class="dd-btn-outline" id="ddToolResetStop">🔄 Veiligheidsstop vrijgeven</button>' +
+              '<button type="button" class="dd-btn-outline" id="ddToolHeight">Werkhoogte ijken</button>' +
+              '<button type="button" class="dd-btn-outline" id="ddToolResetStop">Veiligheidsstop vrijgeven</button>' +
               '<button type="button" class="dd-btn-outline" id="ddToolToRapport">Naar voortgang</button>' +
             '</div>';
 
@@ -1713,23 +1636,23 @@
             bPrim.addEventListener('click', function () {
               if (ex.domain === 'elektro') {
                 h.testerChecked = !h.testerChecked;
-                setStatusMsg('⚡ Tweepolige voor/na-test op ' + h.name + ' besproken (' + (h.testerChecked ? 'bevestigd ✓' : 'opnieuw uitvoeren') + ').');
+                setStatusMsg('Voor/na-test op ' + h.name + ' besproken (' + (h.testerChecked ? 'bevestigd' : 'opnieuw uitvoeren') + ').');
               } else {
                 h.coolant = !h.coolant;
-                setStatusMsg('💧 Koeling op ' + h.name + ' ' + (h.coolant ? 'ingeschakeld' : 'uitgeschakeld') + '.');
+                setStatusMsg('Koeling op ' + h.name + ' ' + (h.coolant ? 'ingeschakeld' : 'uitgeschakeld') + '.');
               }
               renderTab2();
             });
           }
           if (bHeight) {
             bHeight.addEventListener('click', function () {
-              setStatusMsg('📏 Werkhoogte van de VR-opstelling automatisch afgestemd voor ' + h.name + '.');
+              setStatusMsg('Werkhoogte van de VR-opstelling afgestemd voor ' + h.name + '.');
             });
           }
           if (bReset) {
             bReset.addEventListener('click', function () {
               h.freeze = false;
-              setStatusMsg('✓ Veiligheidsmelding besproken en vrijgegeven op ' + h.name + '.');
+              setStatusMsg('Veiligheidsmelding besproken op ' + h.name + '.');
               renderAll();
             });
           }
@@ -1757,196 +1680,48 @@
       }
     }
 
+    function headsetStatusLabel(item) {
+      if (!item.appOpen) return 'VR-app dicht';
+      if (item.paused) return 'Gepauzeerd';
+      if (item.help) return 'Melding';
+      if (item.freeze) return 'Veiligheidsstop';
+      return 'Bezig';
+    }
+
     function syncA4ChecklistAndHeader() {
-      const h = getSelectedHeadset();
-      const ex = DD_EXERCISES[h.exKey] || DD_EXERCISES.EL_4;
-      const domKey = ex.domain === 'draaibank' ? 'draaibank' : 'elektro';
-      const domCfg = DD_DOMAIN_PHYS[domKey];
-
-      /* Werk de 5 controlepunten en A4-tabel bij wanneer tussen VR-applicaties wordt gewisseld */
-      if (domKey !== lastChecklistDomain) {
-        lastChecklistDomain = domKey;
-        physChecks.forEach(function (chk, idx) {
-          const item = domCfg.items[idx];
-          if (!item) return;
-          chk.value = item.val;
-          chk.checked = true;
-          const lbl = document.getElementById('lblPhys0' + (idx + 1));
-          if (lbl) lbl.innerHTML = item.html;
-        });
-      }
-
-      if (elPhysCardTitle) elPhysCardTitle.textContent = domCfg.cardTitle;
-      if (elPhysCardIntro) elPhysCardIntro.textContent = domCfg.cardIntro;
-      if (elA4AppSub) elA4AppSub.textContent = domCfg.appSub;
-      if (elA4PrepName) elA4PrepName.textContent = domCfg.prepName;
-      if (elA4TableBody) elA4TableBody.innerHTML = domCfg.rowsHtml;
-      if (elA4PhysBoxTitle) elA4PhysBoxTitle.textContent = domCfg.boxTitle;
-      if (printRepTitle) printRepTitle.textContent = domCfg.printTitle;
-
-      if (elA4SlotLabel) elA4SlotLabel.textContent = h.name.toUpperCase();
-      if (elA4StudentLine) elA4StudentLine.textContent = h.name + ' (geen naam van de leerling)';
-      if (elA4ActiveEx) elA4ActiveEx.textContent = ex.title;
-      if (printRepStudent) {
-        printRepStudent.textContent = h.name + ' · VR-training: ' + domCfg.prepName + ' · Onderdeel: ' + ex.short;
-      }
-
-      const total = physChecks.length || 5;
-      const checkedList = [];
-      const summaryLines = [];
-      const realTargetWord = domKey === 'elektro' ? 'de echte schakelkast' : 'de echte draaibank';
-
-      physChecks.forEach(function (chk, idx) {
-        const num = idx + 1;
-        if (chk.checked) {
-          checkedList.push(chk.value);
-          summaryLines.push('<div style="color:#15803D;font-weight:600;">✓ ' + chk.value + '</div>');
-        } else {
-          summaryLines.push('<div style="color:#B45309;">○ Punt ' + num + ': nog samen nalopen bij ' + realTargetWord + '</div>');
-        }
+      const roster = getVisibleRoster();
+      const first = roster[0] || getSelectedHeadset();
+      const ex = DD_EXERCISES[first.exKey] || DD_EXERCISES.EL_4;
+      const domains = {};
+      roster.forEach(function (item) {
+        const itemEx = DD_EXERCISES[item.exKey] || DD_EXERCISES.EL_4;
+        domains[itemEx.domain === 'draaibank' ? 'draaibank' : 'elektro'] = true;
       });
+      const mixed = domains.elektro && domains.draaibank;
+      const title = mixed
+        ? 'Voortgang per bril'
+        : (domains.draaibank ? 'Voortgang bij Draaibank VR' : 'Voortgang bij Elektrotechniek VR');
 
+      if (elPhysCardTitle) elPhysCardTitle.textContent = title;
+      if (elPhysCardIntro) {
+        elPhysCardIntro.textContent = 'Per brilnummer zie je welk onderdeel loopt en wat de status is. Dit is een voorbeeld op de website.';
+      }
       if (elPhysCounter) {
-        elPhysCounter.textContent = checkedList.length + '/' + total + ' afgevinkt' + (checkedList.length === total ? ' ✓' : '');
+        elPhysCounter.textContent = roster.length + ' brillen';
       }
-      if (elA4PhysSummary) {
-        elA4PhysSummary.innerHTML = summaryLines.join('');
+      if (elA4TableBody) {
+        elA4TableBody.innerHTML = roster.map(function (item) {
+          const itemEx = DD_EXERCISES[item.exKey] || DD_EXERCISES.EL_4;
+          return (
+            '<tr>' +
+              '<td style="padding:6px 8px;border:1px solid var(--dd-border);font-weight:700;">' + item.name + '</td>' +
+              '<td style="padding:6px 8px;border:1px solid var(--dd-border);">' + itemEx.short + '</td>' +
+              '<td style="padding:6px 8px;border:1px solid var(--dd-border);">' + item.mode + '</td>' +
+              '<td style="padding:6px 8px;border:1px solid var(--dd-border);">' + headsetStatusLabel(item) + '</td>' +
+            '</tr>'
+          );
+        }).join('');
       }
-      if (printPhysSummary) {
-        printPhysSummary.textContent = checkedList.length > 0
-          ? ('Afgetekende praktijkpunten bij ' + realTargetWord + ' (' + checkedList.length + '/' + total + '): ' + checkedList.join(' · '))
-          : ('Nog samen bij ' + realTargetWord + ' langs te lopen: Punt 1 t/m Punt 5');
-      }
-    }
-
-    /* Tekenpen-handtekening op Tabblad 3 + live kopie op het A4-voorbeeld */
-    let hasSignature = false;
-    let isDrawingSig = false;
-
-    function mirrorSignatureToA4() {
-      if (!sigCanvas || !a4SigPreview || !a4SigPreview.getContext) return;
-      const pCtx = a4SigPreview.getContext('2d');
-      pCtx.clearRect(0, 0, a4SigPreview.width, a4SigPreview.height);
-      pCtx.fillStyle = '#FFFFFF';
-      pCtx.fillRect(0, 0, a4SigPreview.width, a4SigPreview.height);
-      if (hasSignature) {
-        pCtx.drawImage(sigCanvas, 0, 0, a4SigPreview.width, a4SigPreview.height);
-      } else {
-        pCtx.fillStyle = '#94A3B8';
-        pCtx.font = '500 11px Inter, sans-serif';
-        pCtx.fillText('(Nog niet ondertekend)', 14, 36);
-      }
-    }
-
-    function drawSampleSignature() {
-      if (!sigCanvas || !sigCanvas.getContext) return;
-      const sCtx = sigCanvas.getContext('2d');
-      sCtx.clearRect(0, 0, sigCanvas.width, sigCanvas.height);
-      sCtx.strokeStyle = '#0B5ED7';
-      sCtx.lineWidth = 2.4;
-      sCtx.lineCap = 'round';
-      sCtx.lineJoin = 'round';
-
-      sCtx.beginPath();
-      sCtx.moveTo(44, 78);
-      sCtx.bezierCurveTo(68, 28, 108, 30, 96, 74);
-      sCtx.bezierCurveTo(88, 92, 128, 48, 152, 66);
-      sCtx.bezierCurveTo(174, 82, 198, 42, 224, 64);
-      sCtx.bezierCurveTo(248, 82, 286, 52, 336, 62);
-      sCtx.stroke();
-
-      sCtx.beginPath();
-      sCtx.moveTo(40, 90);
-      sCtx.quadraticCurveTo(188, 78, 356, 86);
-      sCtx.stroke();
-
-      hasSignature = true;
-      if (elSigStatus) {
-        elSigStatus.textContent = 'Voorbeeld van een aantekening. Dit is een websitevoorbeeld.';
-      }
-      mirrorSignatureToA4();
-    }
-
-    function clearSignaturePad() {
-      if (!sigCanvas || !sigCanvas.getContext) return;
-      const sCtx = sigCanvas.getContext('2d');
-      sCtx.clearRect(0, 0, sigCanvas.width, sigCanvas.height);
-      hasSignature = false;
-      if (elSigStatus) {
-        elSigStatus.textContent = 'Zet hieronder een aantekening in het vak. Dit is een websitevoorbeeld.';
-      }
-      mirrorSignatureToA4();
-    }
-
-    if (sigCanvas && sigCanvas.getContext) {
-      const sCtx = sigCanvas.getContext('2d');
-      const getSigPos = function (ev) {
-        const rect = sigCanvas.getBoundingClientRect();
-        const scaleX = sigCanvas.width / Math.max(1, rect.width);
-        const scaleY = sigCanvas.height / Math.max(1, rect.height);
-        return {
-          x: (ev.clientX - rect.left) * scaleX,
-          y: (ev.clientY - rect.top) * scaleY
-        };
-      };
-
-      sigCanvas.addEventListener('pointerdown', function (ev) {
-        if (!hasSignature) {
-          sCtx.clearRect(0, 0, sigCanvas.width, sigCanvas.height);
-        }
-        isDrawingSig = true;
-        const p = getSigPos(ev);
-        sCtx.strokeStyle = '#0B5ED7';
-        sCtx.lineWidth = 2.4;
-        sCtx.lineCap = 'round';
-        sCtx.lineJoin = 'round';
-        sCtx.beginPath();
-        sCtx.moveTo(p.x, p.y);
-        if (sigCanvas.setPointerCapture) {
-          try { sigCanvas.setPointerCapture(ev.pointerId); } catch (_) { /* ignore */ }
-        }
-      });
-
-      sigCanvas.addEventListener('pointermove', function (ev) {
-        if (!isDrawingSig) return;
-        const p = getSigPos(ev);
-        sCtx.lineTo(p.x, p.y);
-        sCtx.stroke();
-        hasSignature = true;
-        if (elSigStatus) {
-          elSigStatus.textContent = 'Aantekening geplaatst';
-        }
-        mirrorSignatureToA4();
-      });
-
-      const stopDrawing = function () {
-        isDrawingSig = false;
-      };
-      sigCanvas.addEventListener('pointerup', stopDrawing);
-      sigCanvas.addEventListener('pointercancel', stopDrawing);
-      sigCanvas.addEventListener('pointerleave', stopDrawing);
-
-      drawSampleSignature();
-    }
-
-    if (btnDemoSig) btnDemoSig.addEventListener('click', drawSampleSignature);
-    if (btnClearSig) btnClearSig.addEventListener('click', clearSignaturePad);
-
-    physChecks.forEach(function (chk) {
-      chk.addEventListener('change', syncA4ChecklistAndHeader);
-    });
-
-    if (btnPrintA4) {
-      btnPrintA4.addEventListener('click', function () {
-        syncA4ChecklistAndHeader();
-        if (sigCanvas && printSigImg && hasSignature) {
-          printSigImg.src = sigCanvas.toDataURL('image/png');
-          printSigImg.style.display = 'block';
-        } else if (printSigImg) {
-          printSigImg.style.display = 'none';
-        }
-        window.print();
-      });
     }
 
     function renderAll() {
@@ -1955,7 +1730,6 @@
         renderTab2();
       }
       syncA4ChecklistAndHeader();
-      mirrorSignatureToA4();
     }
 
     /* Event-listeners voor Tabbladen, Profielen, Filters & Groepsacties */
@@ -1992,7 +1766,7 @@
       elThemeBtn.addEventListener('click', function () {
         isDarkTheme = !isDarkTheme;
         cockpitRoot.classList.toggle('is-dark', isDarkTheme);
-        elThemeBtn.textContent = isDarkTheme ? '☀ Licht' : '☾ Donker';
+        elThemeBtn.textContent = isDarkTheme ? 'Licht' : 'Donker';
       });
     }
 
@@ -2018,7 +1792,7 @@
           h.freeze = false;
         });
         stagedExKey = chosenKey;
-        setStatusMsg('📋 Klaargezet voor alle ' + getActiveSlotsCount() + ' brillen: ' + chosenEx.title + '.');
+        setStatusMsg('Klaargezet voor alle ' + getActiveSlotsCount() + ' brillen: ' + chosenEx.title + '.');
         renderAll();
       });
     }
@@ -2030,10 +1804,10 @@
         roster.forEach(function (h) {
           if (h.appOpen) h.paused = anyUnpaused;
         });
-        btnPauseGroup.textContent = anyUnpaused ? '▶ Hervat Groep' : '⏸ Pauzeer Groep';
+        btnPauseGroup.textContent = anyUnpaused ? 'Hervat de groep' : 'Pauzeer de groep';
         setStatusMsg(anyUnpaused
-          ? '⏸ Alle brillen rustig gepauzeerd voor klassikale toelichting door de docent.'
-          : '▶ Groep hervat: studenten oefenen weer verder in VR.');
+          ? 'Alle brillen zijn gepauzeerd voor uitleg van de docent.'
+          : 'De groep gaat verder met oefenen.');
         renderAll();
       });
     }
@@ -2045,7 +1819,7 @@
           h.help = false;
           h.paused = false;
         });
-        btnPauseGroup.textContent = '⏸ Pauzeer Groep';
+        btnPauseGroup.textContent = 'Pauzeer de groep';
         setStatusMsg('De oefeningen zijn gestopt. De brillen staan klaar voor de volgende klas.');
         renderAll();
       });
@@ -2104,7 +1878,7 @@
         h.exKey = stagedExKey;
         h.mode = stagedMode;
         h.freeze = false;
-        setStatusMsg('📋 Klaargezet op ' + h.name + ': ' + ex.title + ' (' + stagedMode + ').');
+        setStatusMsg('Klaargezet op ' + h.name + ': ' + ex.title + ' (' + stagedMode + ').');
         renderAll();
       });
     }
@@ -2137,25 +1911,25 @@
       img: 'assets/img/brand/domein_04_installatie_en_klimaat-1200.webp',
       alt: 'Algemene VR-training voor installatie- en klimaattechniek bij warmtepomp en leidingwerk',
       caption: 'Installatie en klimaat: algemene VR-training voor drukloos stellen, afsluiters bedienen en veilig controleren',
-      domeinOption: 'Installatie- & Klimaattechniek'
+      domeinOption: 'Installatie- en klimaattechniek'
     },
     elektro: {
       img: 'assets/img/elektro/elektro_meterkast-1920.webp',
-      alt: 'Meterkast in VR met meetvensters, hoofdschakelaar op uit en bedrading in bruin, blauw en geel-groen',
+      alt: 'Meterkast in VR met meetvensters en hoofdschakelaar op uit',
       caption: 'Elektrotechniek VR: drie doe-oefeningen aan de groepenkast · op maat uit te breiden naar andere kasten en installaties',
-      domeinOption: 'Elektrotechniek & Energie (Meterkast & Schakelkast)'
+      domeinOption: 'Elektrotechniek en energie (meterkast en schakelkast)'
     },
     mechatronica: {
       img: 'assets/img/brand/domein_03_mechatronica_en_industrie-1200.webp',
       alt: 'Algemene VR-training voor oefenlijnen en machineveiligheid',
       caption: 'Mechatronica & Industrie: algemene voorbereiding op afscherming, vergrendeling en veilig vrijgeven van oefenlijnen',
-      domeinOption: 'Mechatronica & Machineveiligheid'
+      domeinOption: 'Mechatronica en machineveiligheid'
     },
     metaal: {
       img: 'assets/img/brand/domein_01_metaal_en_verspaning-1200.webp',
       alt: 'Algemene VR-training voor metaalbewerking en verspaning op freesbank, kolomboormachine en draaibank',
       caption: 'Metaal & Verspaning: algemene voorbereiding op veilig opspannen, afscherming en werken aan freesbank, boormachine of draaibank',
-      domeinOption: 'Metaalbewerking & Verspaning'
+      domeinOption: 'Metaalbewerking en verspaning'
     }
   };
 
@@ -2304,7 +2078,7 @@
   const PACKAGES = {
     'optie-1-eigen-brillen': {
       num: '1',
-      shortLabel: 'Optie 1 · Losse Tablet',
+      shortLabel: 'Optie 1 · losse tablet',
       title: 'Optie 1: losse docenttablet en eigen brillen',
       bannerTitle: 'Optie 1: losse docenttablet (€ 10.000,- excl. BTW · 1e jaar service inbegrepen)',
       upfront: 10000,
@@ -2466,7 +2240,7 @@
       if (showBanner && elSelectedBanner && elSelectedBannerTitle) {
         const curMod = (selModChoice && MODULE_CHOICES[selModChoice.value]) ? selModChoice.value : 'elektro';
         const modSuffix = curMod === 'beide' ? ' + extra VR-training (€ 5.000,-)' : (curMod === 'elektro' ? ' · Elektrotechniek VR' : ' · Draaibank VR');
-        elSelectedBannerTitle.textContent = '✓ ' + pkg.bannerTitle + modSuffix;
+        elSelectedBannerTitle.textContent = pkg.bannerTitle + modSuffix;
         elSelectedBanner.style.display = 'flex';
       }
     }

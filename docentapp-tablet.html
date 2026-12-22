@@ -84,7 +84,7 @@
             <span class="section-kicker" style="margin-bottom:0.5rem;display:block;">Docent Dashboard · alle VR-trainingen op één tablet</span>
             <h1 class="h1-page">Eén dashboard voor elke VR-training, op een VR-kar of een losse tablet.</h1>
             <p class="lead">
-              De docent ziet alle brillen vanaf de tablet, op een eigen lokaal netwerk. Koppelen gaat <strong>eenmalig via een USB-C-kabel</strong> en daarna draadloos. Er gaan <strong>geen namen van leerlingen</strong> mee. Met het dashboard bedien je <strong>Elektrotechniek VR</strong>, maatwerk en <strong>Draaibank VR</strong>: live overzicht, klassikaal of per bril starten en pauzeren, en korte berichten sturen.
+              De docent ziet alle brillen vanaf de tablet, op een eigen lokaal netwerk. Er gaan <strong>geen namen van leerlingen</strong> mee. Met het dashboard bedien je <strong>Elektrotechniek VR</strong>, maatwerk en <strong>Draaibank VR</strong>: live overzicht, klassikaal of per bril starten en pauzeren, en korte berichten sturen.
             </p>
             <div class="btn-group">
               <a href="#live-simulator" class="btn btn-primary" id="tabletHeroSimBtn">Probeer het dashboard zelf ↓</a>
@@ -170,9 +170,9 @@
               <span class="part-step-num">3</span>
               <span class="part-step-tag">Tab 3 · Voortgang</span>
             </div>
-            <h3 class="h3-card">Stap-voor-stap voortgang per bril</h3>
+            <h3 class="h3-card">Voortgang per bril</h3>
             <p>
-              Na of tijdens het oefenen ziet de docent per brilnummer welke stappen zijn gedaan. Daarna volgt de praktijkles bij de echte kast of machine, onder begeleiding van de vakdocent.
+              Tijdens het oefenen ziet de docent per brilnummer welke stappen zijn gedaan en welk onderdeel nu loopt.
             </p>
           </article>
         </div>
@@ -220,8 +220,8 @@
 
                 <!-- Systeemstatus & Licht/Donker wisselaar -->
                 <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap;">
-                  <span class="dd-pill is-soft-active mono" style="cursor:default;">● Lokaal verbonden</span>
-                  <button type="button" class="dd-pill" id="ddThemeBtn" title="Wissel tussen lichte en donkere weergave">☾ Donker</button>
+                  <span class="dd-pill is-soft-active mono" style="cursor:default;">Lokaal verbonden</span>
+                  <button type="button" class="dd-pill" id="ddThemeBtn" title="Wissel tussen lichte en donkere weergave">Donker</button>
                 </div>
               </div>
 
@@ -247,15 +247,15 @@
                       <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap;">
                         <span class="mono" style="font-weight:700;font-size:11.5px;color:var(--dd-muted);">FILTER:</span>
                         <button type="button" class="dd-pill is-soft-active" data-dd-filter="ALL" id="ddFltAll">Alle (<span id="ddCntAll">10</span>)</button>
-                        <button type="button" class="dd-pill" data-dd-filter="SELF" id="ddFltSelf">Zelfstandig (<span id="ddCntSelf">8</span>)</button>
+                        <button type="button" class="dd-pill" data-dd-filter="SELF" id="ddFltSelf">Bezig (<span id="ddCntSelf">8</span>)</button>
                         <button type="button" class="dd-pill" data-dd-filter="HELP" id="ddFltHelp">Bericht of vraag (<span id="ddCntHelp">1</span>)</button>
-                        <button type="button" class="dd-pill" data-dd-filter="FREEZE" id="ddFltFreeze">⚠ Veiligheidsstop (<span id="ddCntFreeze">1</span>)</button>
+                        <button type="button" class="dd-pill" data-dd-filter="FREEZE" id="ddFltFreeze">Veiligheidsstop (<span id="ddCntFreeze">1</span>)</button>
                       </div>
                     </div>
 
                     <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;padding-top:11px;">
                       <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
-                        <button type="button" class="dd-btn-primary" id="ddBtnOpenGroup">🚀 Apps Openen (Groep)</button>
+                        <button type="button" class="dd-btn-primary" id="ddBtnOpenGroup">Start voor de groep</button>
                         <div style="display:flex;align-items:center;gap:6px;background:var(--dd-subtle);padding:4px 8px;border-radius:9px;border:1px solid var(--dd-border);flex-wrap:wrap;">
                           <label for="ddGroupExSelect" style="font-size:12px;font-weight:700;color:var(--dd-muted);">Klaarzetten:</label>
                           <select id="ddGroupExSelect" class="dd-select">
@@ -267,18 +267,18 @@
                             <optgroup label="Draaibank VR (Machinerichtlijn &amp; EN ISO 23125)">
                               <option value="M1">Draaibank · 1. De Buddy Check</option>
                               <option value="P2">Draaibank · 2. Voorbereiden &amp; noodstop</option>
-                              <option value="OBJ_1">Draaibank · 3.1 Gladde Paspen (Fase 1/2 + 2/2)</option>
-                              <option value="OBJ_3">Draaibank · 3.3 Getrapte As (Ø 29,4 &amp; 28,0)</option>
+                              <option value="OBJ_1">Draaibank · 3.1 Gladde paspen</option>
+                              <option value="OBJ_3">Draaibank · 3.3 Getrapte as</option>
                               <option value="OBJ_5">Draaibank · 3.5 Centerpen (met storing)</option>
                             </optgroup>
                           </select>
-                          <button type="button" class="dd-btn-primary" style="padding:6px 12px;" id="ddBtnStageGroup">📋 Zet Klaar voor Groep</button>
+                          <button type="button" class="dd-btn-primary" style="padding:6px 12px;" id="ddBtnStageGroup">Zet oefening klaar</button>
                         </div>
                       </div>
 
                       <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
-                        <button type="button" class="dd-btn-outline" id="ddBtnPauseGroup">⏸ Pauzeer Groep</button>
-                        <button type="button" class="dd-btn-outline" style="color:var(--dd-err);border-color:var(--dd-err-border);" id="ddBtnCloseGroup">⏹ Apps Sluiten</button>
+                        <button type="button" class="dd-btn-outline" id="ddBtnPauseGroup">Pauzeer de groep</button>
+                        <button type="button" class="dd-btn-outline" style="color:var(--dd-err);border-color:var(--dd-err-border);" id="ddBtnCloseGroup">Stop de groep</button>
                       </div>
                     </div>
                   </div>
@@ -290,7 +290,7 @@
                 <!-- TAB 2: LEERLING & KLAARZETTEN -->
                 <div id="ddTabLeerling" style="display:none;">
                   <div class="dd-card" style="padding:9px 13px;margin-bottom:12px;display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;">
-                    <div id="ddStudentStrip" style="display:flex;align-items:center;gap:6px;overflow-x:auto;flex:1;"></div>
+                    <div id="ddStudentStrip" style="display:flex;align-items:center;gap:6px;overflow-x:auto;flex:1 1 100%;min-width:0;width:100%;"></div>
                     <button type="button" class="dd-btn-warn" id="ddSimHelpBtn">Toon een melding van deze bril</button>
                   </div>
 
@@ -306,12 +306,12 @@
                             <div style="font-family:var(--tb-font-display);font-weight:700;font-size:14.5px;">VR-training en oefening klaarzetten</div>
                             <div id="ddRightStudentSub" style="font-size:12px;color:var(--dd-muted);">Starten, pauzeren en een kort bericht sturen</div>
                           </div>
-                          <span id="ddAppOpenBadge" class="dd-badge" style="background:var(--dd-ok-bg);color:var(--dd-ok);border:1px solid var(--dd-ok-border);">✓ VR-App Open</span>
+                          <span id="ddAppOpenBadge" class="dd-badge" style="background:var(--dd-ok-bg);color:var(--dd-ok);border:1px solid var(--dd-ok-border);">VR-app open</span>
                         </div>
 
                         <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:12px;">
-                          <button type="button" class="dd-btn-primary" id="ddBtnOpenOne">🚀 App Openen op Bril</button>
-                          <button type="button" class="dd-btn-outline" id="ddBtnCloseOne">⏹ App Sluiten op Bril</button>
+                          <button type="button" class="dd-btn-primary" id="ddBtnOpenOne">Open VR-app</button>
+                          <button type="button" class="dd-btn-outline" id="ddBtnCloseOne">Stop VR-app</button>
                         </div>
 
                         <div class="mono" style="font-weight:700;font-size:11px;color:var(--dd-muted);margin-bottom:6px;">KIES VR-TRAINING EN ONDERDEEL:</div>
@@ -319,13 +319,12 @@
 
                         <div style="display:flex;align-items:center;gap:6px;margin-bottom:10px;flex-wrap:wrap;">
                           <span style="font-size:12px;font-weight:700;color:var(--dd-muted);">Hulpniveau:</span>
-                          <button type="button" class="dd-pill" data-dd-mode="Stap-voor-stap">Stap-voor-stap</button>
-                          <button type="button" class="dd-pill is-soft-active" data-dd-mode="Begeleid">Begeleid</button>
-                          <button type="button" class="dd-pill" data-dd-mode="Zelfstandig">Zelfstandig</button>
+                          <button type="button" class="dd-pill is-soft-active" data-dd-mode="Vrij">Vrij</button>
+                          <button type="button" class="dd-pill" data-dd-mode="Begeleid">Begeleid</button>
                         </div>
 
                         <button type="button" class="dd-btn-primary" style="width:100%;padding:10px 14px;font-size:13px;" id="ddBtnStageOne">
-                          📋 Zet Oefening Klaar zodat Student kan Starten
+                          Zet oefening klaar
                         </button>
                       </div>
 
@@ -334,136 +333,28 @@
                   </div>
                 </div>
 
-                <!-- TAB 3: VRIJGAVE & A4 RAPPORT -->
+                <!-- TAB 3: VOORTGANG -->
                 <div id="ddTabRapport" style="display:none;">
-                  <div class="dd-split-rapport">
-                    <!-- Links: voortgang per bril -->
-                    <div style="display:flex;flex-direction:column;gap:12px;">
-                      <div class="dd-card" style="padding:15px;">
-                        <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:6px;">
-                          <div id="ddPhysCardTitle" style="font-family:var(--tb-font-display);font-weight:700;font-size:14.5px;">Voortgang bij Elektrotechniek VR</div>
-                          <span class="dd-badge mono" style="background:var(--dd-cobalt-soft);color:var(--dd-cobalt);" id="physCheckedCounter">5/5 afgevinkt ✓</span>
-                        </div>
-                        <p id="ddPhysCardIntro" style="font-size:12px;color:var(--dd-muted);margin:0 0 10px 0;">
-                          Per brilnummer zie je welke stappen in VR zijn gedaan. Daarna volgt de praktijkles bij de echte kast:
-                        </p>
-                        <div id="ddPhysChecklist" style="display:flex;flex-direction:column;gap:7px;">
-                          <label class="phys-check-label" style="background:var(--dd-bg);border:1px solid var(--dd-border);padding:7px 9px;border-radius:8px;">
-                            <input type="checkbox" name="physCheck" value="Punt 1: Veiligheidscheck met uitleg doorlopen" checked id="chkPhys01" />
-                            <span id="lblPhys01"><strong>Punt 1:</strong> Veiligheidscheck met uitleg doorlopen</span>
-                          </label>
-                          <label class="phys-check-label" style="background:var(--dd-bg);border:1px solid var(--dd-border);padding:7px 9px;border-radius:8px;">
-                            <input type="checkbox" name="physCheck" value="Punt 2: Meterkast aangesloten zonder hulp, aders in de juiste kleur" checked id="chkPhys02" />
-                            <span id="lblPhys02"><strong>Punt 2:</strong> Meterkast aangesloten zonder hulp, aders in de juiste kleur</span>
-                          </label>
-                          <label class="phys-check-label" style="background:var(--dd-bg);border:1px solid var(--dd-border);padding:7px 9px;border-radius:8px;">
-                            <input type="checkbox" name="physCheck" value="Punt 3: Chaos-kast: fouten gevonden en hersteld" checked id="chkPhys03" />
-                            <span id="lblPhys03"><strong>Punt 3:</strong> Chaos-kast: fouten gevonden en hersteld</span>
-                          </label>
-                          <label class="phys-check-label" style="background:var(--dd-bg);border:1px solid var(--dd-border);padding:7px 9px;border-radius:8px;">
-                            <input type="checkbox" name="physCheck" value="Punt 4: Toets gemaakt en resultaten bekeken" checked id="chkPhys04" />
-                            <span id="lblPhys04"><strong>Punt 4:</strong> Toets gemaakt en resultaten bekeken</span>
-                          </label>
-                          <label class="phys-check-label" style="background:var(--dd-bg);border:1px solid var(--dd-border);padding:7px 9px;border-radius:8px;">
-                            <input type="checkbox" name="physCheck" value="Punt 5: Bij de echte kast blijft de docent verantwoordelijk" checked id="chkPhys05" />
-                            <span id="lblPhys05"><strong>Punt 5:</strong> Bij de echte kast blijft de docent verantwoordelijk</span>
-                          </label>
-                        </div>
-                      </div>
-
-                      <div class="dd-card" style="padding:15px;">
-                        <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:6px;flex-wrap:wrap;">
-                          <div style="font-family:var(--tb-font-display);font-weight:700;font-size:14.5px;">Aantekening van de vakdocent</div>
-                          <div style="display:flex;gap:6px;">
-                            <button type="button" class="dd-btn-outline" style="padding:4px 9px;font-size:11.5px;" id="btnDemoSignature">Voorbeeld</button>
-                            <button type="button" class="dd-btn-outline" style="padding:4px 9px;font-size:11.5px;" id="btnClearSignature">Wissen</button>
-                          </div>
-                        </div>
-                        <div style="font-size:11.5px;color:var(--dd-muted);margin-bottom:8px;" id="penSignatureStatus">
-                          Voorbeeld van een aantekening. Dit is een websitevoorbeeld, geen lesrapport.
-                        </div>
-                        <canvas id="penSignatureCanvas" class="pen-signature-canvas" width="480" height="116" style="background:#F8FBFF;"></canvas>
-                        <div style="display:flex;align-items:center;justify-content:space-between;margin-top:10px;gap:8px;flex-wrap:wrap;">
-                          <span style="font-size:12px;color:var(--dd-muted);">Alleen een voorbeeld op deze pagina</span>
-                          <button type="button" class="dd-btn-primary" id="btnPrintA4Report">Print dit voorbeeld</button>
-                        </div>
-                      </div>
+                  <div class="dd-card" style="padding:15px;">
+                    <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:6px;flex-wrap:wrap;">
+                      <div id="ddPhysCardTitle" style="font-family:var(--tb-font-display);font-weight:700;font-size:14.5px;">Voortgang bij Elektrotechniek VR</div>
+                      <span class="dd-badge mono" style="background:var(--dd-cobalt-soft);color:var(--dd-cobalt);" id="physCheckedCounter">3 van 3 onderdelen</span>
                     </div>
-
-                    <!-- Rechts: Live WYSIWYG A4 Praktijkoverzicht -->
-                    <div class="dd-card" style="padding:18px 22px;background:#FFFFFF;color:#0B192C;border:1px solid #CBD5E1;">
-                      <div style="background:#0B192C;color:#FFFFFF;border-radius:9px;padding:12px 16px;border-bottom:4px solid #0B5ED7;display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;">
-                        <div style="display:flex;align-items:center;gap:10px;">
-                          <img src="assets/img/logo/TechBuildsVR_Icon_Symbol_DarkBG.svg" alt="" width="30" height="30" />
-                          <div>
-                            <div style="font-family:var(--tb-font-display);font-weight:700;font-size:13.5px;">TECHBUILDS VR · VOORTGANG PER BRIL</div>
-                            <div id="ddA4AppSub" style="font-size:11px;color:#93C5FD;">Elektrotechniek VR · Drie doe-oefeningen aan de groepenkast · Docent Dashboard</div>
-                          </div>
-                        </div>
-                        <div class="mono" style="text-align:right;font-size:11px;color:#E2E8F0;">
-                          <div id="ddA4SlotLabel">BRIL 01</div>
-                          <div>www.techbuildsvr.nl</div>
-                        </div>
-                      </div>
-
-                      <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px;padding:10px 12px;background:#F2F6FA;border:1px solid #DCE6F1;border-radius:8px;font-size:12px;">
-                        <div><strong>Bril:</strong> <span id="ddA4StudentLine">Bril 01 (geen naam van de leerling)</span></div>
-                        <div><strong>VR-training:</strong> <span id="ddA4PrepName">Elektrotechniek VR (groepenkast, drie doe-oefeningen)</span></div>
-                        <div><strong>Actief onderdeel:</strong> <span id="ddA4ActiveEx">Elektro · 3. Chaos-kast herstellen</span></div>
-                        <div><strong>Contact:</strong> <span class="mono">info@techbuildsvr.nl</span></div>
-                      </div>
-
-                      <div style="margin-top:12px;">
-                        <div id="ddA4TableHeading" class="mono" style="font-weight:700;font-size:11px;color:#0B192C;margin-bottom:5px;">GEOEFENDE ONDERDELEN IN DE VR-TRAINING:</div>
-                        <div class="tech-table-wrap">
-                          <table style="width:100%;border-collapse:collapse;font-size:11.5px;">
-                            <thead>
-                              <tr style="background:#E8F0F8;text-align:left;">
-                                <th style="padding:6px 8px;border:1px solid #DCE6F1;">Onderdeel</th>
-                                <th style="padding:6px 8px;border:1px solid #DCE6F1;">Wat de student heeft geoefend</th>
-                                <th style="padding:6px 8px;border:1px solid #DCE6F1;">Status</th>
-                              </tr>
-                            </thead>
-                            <tbody id="ddA4TableBody">
-                              <tr>
-                                <td style="padding:6px 8px;border:1px solid #DCE6F1;font-weight:700;">1 · Veiligheidscheck</td>
-                                <td style="padding:6px 8px;border:1px solid #DCE6F1;">Groepenkast nagelopen met uitleg, aders bruin, blauw en geel-groen</td>
-                                <td style="padding:6px 8px;border:1px solid #DCE6F1;color:#15803D;font-weight:700;">✓ Doorlopen</td>
-                              </tr>
-                              <tr>
-                                <td style="padding:6px 8px;border:1px solid #DCE6F1;font-weight:700;">2 · Meterkast</td>
-                                <td style="padding:6px 8px;border:1px solid #DCE6F1;">Meterkast aangesloten zonder meelopende hulp</td>
-                                <td style="padding:6px 8px;border:1px solid #DCE6F1;color:#15803D;font-weight:700;">✓ Doorlopen</td>
-                              </tr>
-                              <tr>
-                                <td style="padding:6px 8px;border:1px solid #DCE6F1;font-weight:700;">3 · Chaos-kast</td>
-                                <td style="padding:6px 8px;border:1px solid #DCE6F1;">Fouten gezocht en hersteld, plus toets en resultatenoverzicht</td>
-                                <td style="padding:6px 8px;border:1px solid #DCE6F1;color:#0B5ED7;font-weight:700;">✓ Geoefend</td>
-                              </tr>
-                            </tbody>
-                          </table>
-                        </div>
-                      </div>
-
-                      <div style="display:grid;grid-template-columns:1.2fr 0.8fr;gap:10px;margin-top:12px;align-items:stretch;">
-                        <div style="padding:9px 11px;background:#F8FBFF;border:1px solid #DCE6F1;border-radius:8px;font-size:11px;">
-                          <div id="ddA4PhysBoxTitle" class="mono" style="font-weight:700;margin-bottom:4px;color:#0B192C;">STAPPEN IN DE OEFENING:</div>
-                          <div id="ddA4PhysSummary" style="display:flex;flex-direction:column;gap:2px;"></div>
-                        </div>
-                        <div style="padding:9px 11px;background:#F8FBFF;border:1px solid #0B5ED7;border-radius:8px;display:flex;flex-direction:column;justify-content:space-between;">
-                          <div class="mono" style="font-size:10.5px;font-weight:700;color:#0B5ED7;">AANTEKENING DOCENT:</div>
-                          <canvas id="ddA4SigPreview" width="240" height="64" style="width:100%;height:58px;background:#FFFFFF;border-radius:4px;border:1px solid #DCE6F1;margin:4px 0;"></canvas>
-                          <div style="font-size:10.5px;color:#475569;display:flex;justify-content:space-between;">
-                            <span>Vakdocent op school</span>
-                            <span class="mono">Voortgang</span>
-                          </div>
-                        </div>
-                      </div>
-
-                      <div style="margin-top:11px;padding:8px 11px;background:#FFFBEB;border:1px solid #F59E0B;border-radius:7px;font-size:10.5px;color:#78350F;line-height:1.38;">
-                        <strong>Goed om te weten:</strong>
-                        Dit overzicht toont alleen het oefenen in VR. De uitleg, het toezicht en de vrijgave bij de echte kast of machine blijven bij de vakdocent.
-                      </div>
+                    <p id="ddPhysCardIntro" style="font-size:12px;color:var(--dd-muted);margin:0 0 10px 0;">
+                      Per brilnummer zie je welke stappen in VR zijn gedaan. Dit is een voorbeeld op de website.
+                    </p>
+                    <div class="tech-table-wrap">
+                      <table style="width:100%;border-collapse:collapse;font-size:12px;">
+                        <thead>
+                          <tr style="background:var(--dd-subtle);text-align:left;">
+                            <th style="padding:6px 8px;border:1px solid var(--dd-border);">Bril</th>
+                            <th style="padding:6px 8px;border:1px solid var(--dd-border);">Onderdeel</th>
+                            <th style="padding:6px 8px;border:1px solid var(--dd-border);">Hulpniveau</th>
+                            <th style="padding:6px 8px;border:1px solid var(--dd-border);">Status</th>
+                          </tr>
+                        </thead>
+                        <tbody id="ddA4TableBody"></tbody>
+                      </table>
                     </div>
                   </div>
                 </div>
@@ -481,7 +372,7 @@
           <span class="section-kicker">Koppelen, besturen en netwerk</span>
           <h2 class="h2-section">Alle brillen vanaf de tablet, zonder namen van leerlingen.</h2>
           <p class="lead">
-            De docent ziet en bestuurt elke bril vanaf de tablet. Lesgegevens blijven op het lokale netwerk. Een gedeeld schoolnetwerk mag alleen als de ICT van de school een eigen afgeschermd netwerkdeel (VLAN) inricht.
+            De docent ziet en bestuurt elke bril vanaf de tablet. Lesgegevens blijven op het lokale netwerk.
           </p>
         </div>
 
@@ -490,10 +381,10 @@
             <img decoding="async" src="assets/img/hardware/hardware_04_vr_kar_praktijk_docent_16x9-1600.webp" srcset="assets/img/hardware/hardware_04_vr_kar_praktijk_docent_16x9-800.webp 800w, assets/img/hardware/hardware_04_vr_kar_praktijk_docent_16x9-1600.webp 1600w" sizes="(max-width: 980px) 100vw, 620px" alt="Vakdocent in het praktijklokaal houdt de docenttablet met het Docent Dashboard vast en pakt een opgeladen VR-bril uit de mobiele VR-laadkar" width="1600" height="900" loading="lazy" />
           </div>
           <div class="hardware-practice-copy">
-            <span class="card-step">IN HET PRAKTIJKLOKAAL · 1 STEKKER VOLSTAAT</span>
-            <h3 class="h3-card">Rol de kar naar binnen, pak de docenttablet en start direct.</h3>
+            <span class="card-step">In het praktijklokaal</span>
+            <h3 class="h3-card">De kar heeft één stekker nodig.</h3>
             <p class="muted" style="margin:0 0 0.85rem 0;">
-              Elke VR-bril ligt op een eigen genummerde plek (<em>Bril 01 t/m Bril 10</em> of <em>Bril 20</em>). Koppelen gaat eenmalig met een USB-C-kabel en daarna draadloos. Studenten loggen nergens in met hun naam.
+              Elke VR-bril ligt op een eigen genummerde plek (<em>Bril 01 t/m Bril 10</em> of <em>Bril 20</em>). Studenten loggen nergens in met hun naam.
             </p>
             <a href="prijzen-contact.html#pakket-keuze" class="btn btn-white btn-sm">Vergelijk tablet &amp; VR-karren →</a>
           </div>
@@ -501,8 +392,8 @@
 
         <div class="grid-3">
           <article class="bento-tile reveal-item">
-            <span class="card-step">KOPPELEN · USB-C</span>
-            <h3 class="h3-card">Eenmalig met USB-C, daarna draadloos</h3>
+            <span class="card-step">Koppelen</span>
+            <h3 class="h3-card">Koppelen via USB-C, daarna draadloos</h3>
             <p class="muted" style="margin:0;">
               De docent koppelt elke bril één keer met een USB-C-kabel. Daarna praat de bril draadloos met de tablet. Lukt koppelen via de kabel niet, dan is er een PIN als noodoptie. Studenten hebben geen account en geen wachtwoord.
             </p>
@@ -517,10 +408,10 @@
           </article>
 
           <article class="bento-tile reveal-item">
-            <span class="card-step">HOTSPOT, ROUTER OF VLAN</span>
+            <span class="card-step">Hotspot of router</span>
             <h3 class="h3-card">Tot ongeveer 10 brillen via de tablet</h3>
             <p class="muted" style="margin:0;">
-              De tablet met 5G is zelf de hotspot, tot ongeveer 10 brillen. Voor meer brillen, bijvoorbeeld 15, komt er een eigen router. Een gedeeld schoolnetwerk mag alleen met een eigen afgeschermd netwerkdeel (VLAN) dat de ICT van de school inricht.
+              De tablet met 5G is zelf de hotspot, tot ongeveer 10 brillen. Voor meer brillen, bijvoorbeeld 15, komt er een eigen router.
             </p>
           </article>
         </div>
@@ -529,31 +420,9 @@
           <strong>De verbinding is niet versleuteld.</strong> Gebruik de brillen daarom alleen op het eigen netwerk van de tablet, op de eigen router, of op het afgeschermde netwerkdeel (VLAN) dat de ICT van de school inricht. Een gewoon gedeeld schoolnetwerk is daar niet geschikt voor.
         </div>
 
-        <div class="ac24-notice" style="margin-top:2.5rem;">
-          <strong>Goed om te weten:</strong> Het Docent Dashboard helpt de docent bij het overzicht, starten, pauzeren en korte berichten. De uitleg, het toezicht en de vrijgave bij de echte kast of machine blijven bij de vakdocent.
-        </div>
       </div>
     </section>
   </main>
-
-  <!-- Printweergave A4 -->
-  <div class="print-report-only" id="printReportSheet" style="padding:28px;font-size:12px;line-height:1.55;">
-    <div style="display:flex;align-items:center;justify-content:space-between;border-bottom:2px solid #0B5ED7;padding-bottom:14px;margin-bottom:16px;">
-      <img src="assets/img/logo/TechBuildsVR_Logo_Primary_LightBG.svg" alt="TechBuilds VR" width="160" height="43" style="height:40px;width:auto;" />
-      <div style="text-align:right;font-family:monospace;font-size:11px;color:#52657C;">
-        VOORTGANG PER BRIL (DOCENT DASHBOARD)<br />
-        www.techbuildsvr.nl · info@techbuildsvr.nl
-      </div>
-    </div>
-    <h2 id="printRepTitle" style="font-size:18px;margin:0 0 6px 0;">TechBuilds VR · Voortgang per bril</h2>
-    <p style="margin:0 0 10px 0;"><strong>Bril:</strong> <span id="printRepStudent">Bril 01 · geen naam van de leerling</span></p>
-    <p id="printPhysSummary" style="margin:0 0 14px 0;font-family:monospace;padding:8px 10px;background:#F2F6FA;border-radius:6px;">Gedane stappen: Punt 1 t/m Punt 5</p>
-    <p style="margin:0 0 18px 0;"><strong>Goed om te weten:</strong> Dit overzicht toont alleen het oefenen in VR. De uitleg, het toezicht en de vrijgave bij de echte kast of machine blijven bij de vakdocent.</p>
-    <div style="margin-top:20px;">
-      <strong>Aantekening vakdocent:</strong>
-      <img id="printSignaturePreview" alt="Handtekening vakdocent" style="max-width:340px;height:auto;border-bottom:1px solid #0B192C;margin-top:8px;display:none;" />
-    </div>
-  </div>
 
   <footer class="site-footer no-print">
     <div class="container">
@@ -561,7 +430,7 @@
         <div>
           <img src="assets/img/logo/TechBuildsVR_Logo_Primary_LightBG.svg" alt="TechBuilds VR" class="footer-logo" width="140" height="42" />
           <p style="margin:0 0 0.65rem 0;font-size:0.9rem;color:var(--tb-text-secondary);max-width:40ch;">
-            VR-oefeningen voor het techniekonderwijs en bedrijfsscholen. Studenten oefenen eerst in het lokaal. Daarna volgt de praktijkles bij de echte opstelling.
+            VR-oefeningen voor het techniekonderwijs en bedrijfsscholen.
           </p>
           <a href="mailto:info@techbuildsvr.nl" class="mono" style="font-size:0.84rem;font-weight:600;color:var(--tb-cobalt);">info@techbuildsvr.nl</a>
           <!-- TODO bedrijfsgegevens -->
@@ -586,7 +455,7 @@
             <li><a href="training-elektrotechniek.html">Elektrotechniek VR</a></li>
             <li><a href="maatwerk.html">VR-trainingen op maat</a></li>
             <li><a href="training-draaibank.html">Draaibank VR</a></li>
-            <li><a href="assets/docs/Productblad_TechBuilds_VR_v1.1.pdf" target="_blank" rel="noopener">Productblad (PDF)</a></li>
+            <li><a href="assets/docs/Productblad_TechBuildsVR.pdf" target="_blank" rel="noopener">Productblad (PDF)</a></li>
             <li><a href="prijzen-contact.html#faq">Veelgestelde vragen</a></li>
           </ul>
         </div>
