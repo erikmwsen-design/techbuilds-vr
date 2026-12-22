@@ -6,7 +6,7 @@
  * 3. Interactief stappenoverzicht voor Elektrotechniek VR (1–6) én Draaibank VR (3 onderdelen + sub-views) volgens NL & EU-richtlijnen
  * 4. Interactief Docent Dashboard (overzicht, starten, pauzeren en voortgang per bril)
  * 5. Vakgebied-wisselaar & Maatwerk-overzicht met directe e-mailkoppeling (maatwerk.html)
- * 6. Pakket- en VR-trainingkeuze (Elektrotechniek VR eerst, extra training + € 5.000,-), meerjarenoverzicht & aanvraagformulier (prijzen-contact.html)
+ * 6. Pakket- en VR-trainingkeuze (Elektrotechniek VR eerst, extra training + € 2.499,-/jr), meerjarenoverzicht & aanvraagformulier (prijzen-contact.html)
  */
 
 (function () {
@@ -2051,9 +2051,9 @@
   }
 
   /* ------------------------------------------------------------------
-   * 6. Pakket- & VR-Applicatiekeuze (+ € 5.000,- losse VR-app), Kostenoverzicht & Offerte
+   * 6. Pakket- & VR-Applicatiekeuze (+ € 2.499,-/jr extra applicatielicentie), Kostenoverzicht & Offerte
    * ------------------------------------------------------------------ */
-  const EXTRA_MODULE_PRICE = 5000;
+  const EXTRA_MODULE_PRICE = 2499;
   const MODULE_CHOICES = {
     elektro: {
       fee: 0,
@@ -2070,8 +2070,8 @@
     beide: {
       fee: EXTRA_MODULE_PRICE,
       sub: 'Elektrotechniek VR + Draaibank VR samen op dezelfde docenttablet en VR-brillen',
-      feeText: '+ € 5.000,- (eenmalig)',
-      formValue: 'Beide modules: Draaibank VR + Elektrotechniek VR (+ € 5.000,- eenmalig excl. BTW)'
+      feeText: '+ € 2.499,-/jr',
+      formValue: 'Beide modules: Draaibank VR + Elektrotechniek VR (+ € 2.499,- per jaar excl. BTW)'
     }
   };
 
@@ -2090,7 +2090,7 @@
       unitPlural: 'startpakketten (docenttablet en 1 VR-bril)',
       hwSub: 'Docenttablet, 1 VR-bril, 1 applicatie voor 1 jaar (onbeperkt aantal VR-brillen) en 1 jaar service en onderhoud van de tablet',
       srvSub: 'Vanaf jaar 2: applicatie (onbeperkt aantal VR-brillen) en service en onderhoud van de tablet',
-      ruleHint: 'Jaar 1 kost € 6.999,- excl. BTW. Vanaf jaar 2 betaal je € 3.499,- per jaar excl. BTW.',
+      ruleHint: 'Jaar 1 kost € 6.999,- excl. BTW. Vanaf jaar 2 betaal je € 3.499,- per jaar excl. BTW, inclusief de eerste applicatie en service en onderhoud van de tablet.',
       formValue: 'Optie 1: startpakket met docenttablet (€ 6.999,- excl. BTW jaar 1, daarna € 3.499,-/jr)'
     },
     'optie-2-vr-kar-10': {
@@ -2138,18 +2138,21 @@
     'optie3': 'optie-3-vr-kar-20'
   };
 
-  function calcTotalForPkg(pkg, sets, years, extraModFee) {
+  function calcTotalForPkg(pkg, sets, years, extraModAnnual) {
     const upfrontBase = sets * pkg.upfront;
-    const modFee = extraModFee || 0;
+    const extraAnnual = extraModAnnual || 0;
+    const extraTotal = years * extraAnnual;
     const billedYears = pkg.firstYearIncluded ? Math.max(0, years - 1) : years;
     const srv = billedYears * sets * pkg.annual;
     return {
       upfrontBase: upfrontBase,
-      modFee: modFee,
-      upfront: upfrontBase + modFee,
+      extraAnnual: extraAnnual,
+      extraTotal: extraTotal,
+      modFee: extraTotal,
+      upfront: upfrontBase,
       billedYears: billedYears,
       srv: srv,
-      total: upfrontBase + modFee + srv
+      total: upfrontBase + extraTotal + srv
     };
   }
 
@@ -2239,7 +2242,7 @@
 
       if (showBanner && elSelectedBanner && elSelectedBannerTitle) {
         const curMod = (selModChoice && MODULE_CHOICES[selModChoice.value]) ? selModChoice.value : 'elektro';
-        const modSuffix = curMod === 'beide' ? ' + extra VR-training (€ 5.000,-)' : (curMod === 'elektro' ? ' · Elektrotechniek VR' : ' · Draaibank VR');
+        const modSuffix = curMod === 'beide' ? ' + extra VR-training (€ 2.499,-/jr)' : (curMod === 'elektro' ? ' · Elektrotechniek VR' : ' · Draaibank VR');
         elSelectedBannerTitle.textContent = pkg.bannerTitle + modSuffix;
         elSelectedBanner.style.display = 'flex';
       }
@@ -2272,7 +2275,7 @@
       }).join('');
 
       elComparisonBars.innerHTML =
-        '<span class="tco-bars-title">Vergelijking over ' + years + ' jaar' + (extraModFee > 0 ? ' (incl. + € 5.000,- extra VR-training)' : '') + '</span>' +
+        '<span class="tco-bars-title">Vergelijking over ' + years + ' jaar' + (extraModFee > 0 ? ' (incl. extra VR-training à € 2.499,-/jr)' : '') + '</span>' +
         rowsHtml;
 
       elComparisonBars.querySelectorAll('[data-tco-bar-pkg]').forEach(function (row) {
@@ -2314,7 +2317,11 @@
       if (elHwSub) elHwSub.textContent = pkg.hwSub;
       if (elModSub) elModSub.textContent = modInfo.sub;
       if (elExtraModFee) {
-        elExtraModFee.textContent = modInfo.feeText;
+        if (modInfo.fee > 0) {
+          elExtraModFee.textContent = formatEuro(res.extraTotal) + ' (' + years + ' jaar × ' + formatEuro(modInfo.fee) + ')';
+        } else {
+          elExtraModFee.textContent = modInfo.feeText;
+        }
         elExtraModFee.style.fontWeight = modInfo.fee > 0 ? '600' : '400';
         elExtraModFee.style.color = modInfo.fee > 0 ? 'var(--tb-cobalt)' : '';
       }
