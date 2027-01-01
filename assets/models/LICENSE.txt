@@ -1,0 +1,18 @@
+Homepage 3D-modellen
+====================
+
+product-set.glb
+- Origineel procedureel model, gemaakt voor TechBuilds VR.
+- Vrijgegeven als CC0 1.0 (publiek domein).
+- Bevat een merkloze docenttablet en een merkloze VR-bril.
+- Geen meshes of logo's van andere fabrikanten.
+- Het tabletscherm gebruikt een bestaande schermafbeelding van het Docent Dashboard uit deze repository.
+- Bron: tools/blender/build_story_models.py
+
+Stillbeelden in assets/img/story/
+- Gerenderd uit hetzelfde procedurele model en uit bestaande Elektrotechniek VR-beelden in deze repository.
+- Zelfde CC0-voorwaarden als het 3D-model.
+
+three.js (assets/js/vendor/)
+- three.js r170, MIT-licentie.
+- Zie assets/js/vendor/THREE_LICENSE.txt.

@@ -24,9 +24,18 @@
   <link rel="apple-touch-icon" href="assets/img/logo/apple-touch-icon.png" />
   <link rel="preload" href="assets/fonts/Inter-Regular.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="preload" href="assets/fonts/SpaceGrotesk-Bold.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/models/product-set.glb" as="fetch" type="model/gltf-binary" crossorigin />
   <link rel="stylesheet" href="assets/css/site.min.css" />
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "./assets/js/vendor/three.module.min.js",
+      "three/addons/": "./assets/js/vendor/addons/"
+    }
+  }
+  </script>
 </head>
-<body class="has-mobile-bar">
+<body class="has-mobile-bar home-calm">
   <a href="#hoofdinhoud" class="skip-link" id="skipToMain">Direct naar hoofdinhoud</a>
 
   <!-- Witte Sticky Header (70px · 4-item simpel menu) -->
@@ -76,29 +85,100 @@
   </header>
 
   <main id="hoofdinhoud">
-    <!-- Rustige KISS Hero: ontwikkelaar van technische VR-applicaties -->
-    <section class="hero-calm" id="over-ons" aria-label="Introductie TechBuilds VR">
-      <div class="container hero-calm-grid">
-        <div class="hero-calm-copy">
-          <span class="hero-calm-kicker">VR-oefeningen voor het technieklokaal</span>
-          <h1 class="hero-calm-title">Eerst oefenen in VR, daarna aan de echte installatie.</h1>
-          <p class="hero-calm-lead">
-            Wij maken <strong>VR-trainingen</strong> voor het techniekonderwijs en bedrijfsscholen. Geen training voor één merk of type machine, maar een algemene voorbereiding op de praktijkles. Studenten oefenen eerst in VR bij een schakelkast of werkplaatsopstelling. Daarna gaan ze, onder begeleiding van de docent, naar de echte.
-          </p>
-          <div class="btn-group">
-            <a href="#vr-applicaties" class="btn btn-primary btn-lg" id="heroBtnOnderdelen">Bekijk onze VR-trainingen ↓</a>
-            <a href="prijzen-contact.html?onderwerp=demo#aanvraag" class="btn btn-outline btn-lg" id="heroBtnDemo">Plan demo op school</a>
+    <!-- Scrollverhaal: product in het midden, daarna in de VR-bril naar Elektrotechniek VR -->
+    <section class="product-story" id="productverhaal" aria-label="Van product naar VR-oefening">
+      <div class="product-story-live" hidden>
+        <div class="product-story-stage">
+          <canvas id="storyCanvas" aria-hidden="true"></canvas>
+          <div class="story-elektro" aria-hidden="true">
+            <img src="assets/img/story/elektro-in-bril-1600.webp" srcset="assets/img/story/elektro-in-bril-800.webp 800w, assets/img/story/elektro-in-bril-1600.webp 1600w" sizes="100vw" alt="" width="1600" height="817" />
+          </div>
+          <div class="story-copy-stack">
+            <div class="story-copy is-first" data-story-copy data-from="0" data-to="0.22">
+              <span class="story-kicker">VR-oefeningen voor het technieklokaal</span>
+              <h1>Eerst oefenen in VR, daarna aan de echte installatie.</h1>
+              <p>Docenttablet en VR-bril. De docent begeleidt vanaf één tablet.</p>
+              <div class="btn-group">
+                <a href="#vr-applicaties" class="btn btn-primary btn-lg" id="heroBtnOnderdelen">Bekijk onze VR-trainingen ↓</a>
+                <a href="prijzen-contact.html?onderwerp=demo#aanvraag" class="btn btn-outline btn-lg" id="heroBtnDemo">Plan demo op school</a>
+              </div>
+            </div>
+            <div class="story-copy" data-story-copy data-from="0.20" data-to="0.40" aria-hidden="true">
+              <span class="story-kicker">Het product</span>
+              <h2>Dichter bij de VR-bril.</h2>
+              <p>Studenten oefenen eerst in VR bij een schakelkast of werkplaatsopstelling.</p>
+            </div>
+            <div class="story-copy" data-story-copy data-from="0.40" data-to="0.64" aria-hidden="true">
+              <span class="story-kicker">De VR-bril</span>
+              <h2>De bril draait naar je toe.</h2>
+              <p>Daarna ga je de oefening in.</p>
+            </div>
+            <div class="story-copy story-copy-inside" data-story-copy data-from="0.78" data-to="1.02" aria-hidden="true">
+              <span class="story-kicker">Elektrotechniek VR</span>
+              <h2>In de werkplaats, aan de groepenkast.</h2>
+              <p>Drie doe-oefeningen: veiligheidscheck, meterkast aansluiten en chaos-kast herstellen.</p>
+            </div>
           </div>
         </div>
+      </div>
 
-        <figure class="hero-calm-media">
-          <img decoding="async" src="assets/img/brand/hero_techbuilds_vr_werkplaats-1600.webp" srcset="assets/img/brand/hero_techbuilds_vr_werkplaats-800.webp 800w, assets/img/brand/hero_techbuilds_vr_werkplaats-1600.webp 1600w" sizes="(max-width: 980px) 100vw, 620px" fetchpriority="high" alt="Technieklokaal waar een student met een VR-bril oefent voor een schakel- en installatieopstelling terwijl de vakdocent begeleidt met het Docent Dashboard op de docenttablet naast de mobiele VR-kar" width="1600" height="1200" />
-        </figure>
+      <div class="product-story-static" id="over-ons">
+        <div class="container story-static-hero">
+          <div>
+            <span class="story-kicker">VR-oefeningen voor het technieklokaal</span>
+            <h1>Eerst oefenen in VR, daarna aan de echte installatie.</h1>
+            <p>
+              Wij maken <strong>VR-trainingen</strong> voor het techniekonderwijs en bedrijfsscholen. Geen training voor één merk of type machine, maar een algemene voorbereiding op de praktijkles. Studenten oefenen eerst in VR bij een schakelkast of werkplaatsopstelling. Daarna gaan ze, onder begeleiding van de docent, naar de echte.
+            </p>
+            <div class="btn-group">
+              <a href="#vr-applicaties" class="btn btn-primary btn-lg">Bekijk onze VR-trainingen ↓</a>
+              <a href="prijzen-contact.html?onderwerp=demo#aanvraag" class="btn btn-outline btn-lg">Plan demo op school</a>
+            </div>
+          </div>
+          <figure>
+            <picture>
+              <source media="(max-width: 760px)" type="image/webp" srcset="assets/img/story/story-hero-900.webp" />
+              <img decoding="async" src="assets/img/story/story-hero-1600.webp" srcset="assets/img/story/story-hero-800.webp 800w, assets/img/story/story-hero-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 720px" fetchpriority="high" alt="Docenttablet met het Docent Dashboard naast een VR-bril zonder logo" width="1600" height="1000" />
+            </picture>
+          </figure>
+        </div>
+        <div class="container story-static-frames">
+          <figure>
+            <picture>
+              <source media="(max-width: 760px)" type="image/webp" srcset="assets/img/story/story-zoom-900.webp" />
+              <img decoding="async" src="assets/img/story/story-zoom-1600.webp" srcset="assets/img/story/story-zoom-800.webp 800w, assets/img/story/story-zoom-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 720px" alt="Dichterbij: de VR-bril" width="1600" height="1000" loading="lazy" />
+            </picture>
+            <figcaption>Scroll verder: de camera gaat naar de VR-bril.</figcaption>
+          </figure>
+          <figure>
+            <picture>
+              <source media="(max-width: 760px)" type="image/webp" srcset="assets/img/story/story-turn-900.webp" />
+              <img decoding="async" src="assets/img/story/story-turn-1600.webp" srcset="assets/img/story/story-turn-800.webp 800w, assets/img/story/story-turn-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 720px" alt="De VR-bril gedraaid naar de kijker" width="1600" height="1000" loading="lazy" />
+            </picture>
+            <figcaption>De VR-bril draait naar je toe.</figcaption>
+          </figure>
+          <figure>
+            <img decoding="async" src="assets/img/story/elektro-in-bril-1600.webp" srcset="assets/img/story/elektro-in-bril-800.webp 800w, assets/img/story/elektro-in-bril-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 720px" alt="Elektrotechniek VR: groepenkast aan de wand en werkbank met gereedschap" width="1600" height="817" loading="lazy" />
+            <figcaption>In de VR-bril: Elektrotechniek VR, met de groepenkast en de werkbank.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-paper home-what" id="wat-het-is" aria-label="Wat TechBuilds VR maakt">
+      <div class="container">
+        <div class="section-intro">
+          <span class="section-kicker">Wat het is</span>
+          <h2 class="h2-section">Algemene voorbereiding op de praktijkles.</h2>
+          <p class="lead">
+            Wij maken <strong>VR-trainingen</strong> voor het techniekonderwijs en bedrijfsscholen. Geen training voor één merk of type machine, maar een algemene voorbereiding op de praktijkles. Studenten oefenen eerst in VR bij een schakelkast of werkplaatsopstelling. Daarna gaan ze, onder begeleiding van de docent, naar de echte.
+          </p>
+        </div>
       </div>
     </section>
 
     <!-- Blok 1: Wij maken technische VR-applicaties voor meerdere vakrichtingen -->
-    <section class="section section-paper" id="vr-applicaties" aria-label="Overzicht van onze technische VR-applicaties">
+    <section class="section section-surface" id="vr-applicaties" aria-label="Overzicht van onze technische VR-applicaties">
       <div class="container">
         <div class="section-intro">
           <span class="section-kicker">Standaard en op maat</span>
@@ -159,7 +239,7 @@
     </section>
 
     <!-- Blok 2: School kiest voor VR-kar of tablet + AVG-vriendelijke begeleiding -->
-    <section class="section section-surface" id="kar-of-tablet" aria-label="Keuze voor VR-kar of tablet en begeleiding door de docent">
+    <section class="section section-paper" id="kar-of-tablet" aria-label="Keuze voor VR-kar of tablet en begeleiding door de docent">
       <div class="container">
         <div class="section-intro">
           <span class="section-kicker">Eén dashboard voor alle VR-trainingen</span>
@@ -229,6 +309,59 @@
             <a href="docentapp-tablet.html" class="btn btn-primary" id="homeBtnDashboard">Bekijk het Docent Dashboard →</a>
             <a href="prijzen-contact.html" class="btn btn-white" id="homeBtnPrijzen">Bekijk pakketten en prijzen →</a>
           </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Prijzen: dezelfde bedragen als op de pagina Pakketten en prijzen -->
+    <section class="section section-surface" id="pakketten" aria-label="Pakketten en prijzen">
+      <div class="container">
+        <div class="section-intro">
+          <span class="section-kicker">Pakketten en prijzen</span>
+          <h2 class="h2-section">Kies een losse tablet of een complete VR-kar.</h2>
+          <p class="lead">
+            Alle prijzen excl. BTW. Bij het startpakket zit 1 applicatie naar keuze 1 jaar in, voor een onbeperkt aantal VR-brillen. Een extra applicatielicentie kost € 2.499,- excl. BTW per jaar.
+          </p>
+        </div>
+        <div class="home-price-grid">
+          <article class="home-price-card">
+            <span class="card-step">Optie 1 · Startpakket</span>
+            <h3 class="h3-card">Startpakket met docenttablet</h3>
+            <p class="price-figure">€ 6.999,-</p>
+            <p>Jaar 1 excl. BTW. Daarin zitten de docenttablet, 1 VR-bril, 1 applicatie voor 1 jaar en 1 jaar service en onderhoud van de tablet. Vanaf jaar 2: € 3.499,- per jaar excl. BTW.</p>
+          </article>
+          <article class="home-price-card">
+            <span class="card-step">Optie 2 · Mobiele kar</span>
+            <h3 class="h3-card">Complete VR-kar 10</h3>
+            <p class="price-figure">€ 15.000,-</p>
+            <p>Eenmalige aanschaf excl. BTW, plus € 2.500,-/jr excl. BTW voor service, beheer en 5G. 10 VR-brillen en de docenttablet.</p>
+          </article>
+          <article class="home-price-card">
+            <span class="card-step">Optie 3 · Mobiele kar</span>
+            <h3 class="h3-card">Complete VR-kar 20</h3>
+            <p class="price-figure">€ 25.000,-</p>
+            <p>Eenmalige aanschaf excl. BTW, plus € 3.500,-/jr excl. BTW voor service, beheer en 5G. 20 VR-brillen en de docenttablet.</p>
+          </article>
+        </div>
+        <div class="btn-group" style="margin-top:1.5rem;">
+          <a href="prijzen-contact.html" class="btn btn-primary" id="homeBtnPrijzenBlok">Bekijk pakketten en prijzen →</a>
+          <a href="assets/docs/Productblad_TechBuildsVR.pdf" class="btn btn-white" target="_blank" rel="noopener">Productblad (PDF)</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section section-paper" id="contact" aria-label="Contact">
+      <div class="container home-contact-panel">
+        <div>
+          <span class="section-kicker">Contact</span>
+          <h2 class="h2-section">Mail of plan een demo op school.</h2>
+          <p class="lead">Wij komen vrijblijvend langs in jullie praktijklokaal, met de docenttablet en een paar VR-brillen.</p>
+          <p><a href="mailto:info@techbuildsvr.nl" class="mono" id="homeMailLink">info@techbuildsvr.nl</a></p>
+        </div>
+        <div class="btn-group">
+          <a href="prijzen-contact.html?onderwerp=demo#aanvraag" class="btn btn-primary btn-lg">Plan demo op school</a>
+          <a href="prijzen-contact.html?onderwerp=maatwerk#aanvraag" class="btn btn-outline btn-lg">Vraag maatwerk aan</a>
         </div>
       </div>
     </section>
@@ -325,5 +458,6 @@
   <button type="button" class="back-to-top-btn no-print" id="backToTopBtn" aria-label="Terug naar boven">↑</button>
 
   <script src="assets/js/main.min.js" defer></script>
+  <script type="module" src="assets/js/product-story.min.js"></script>
 </body>
 </html>
