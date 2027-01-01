@@ -3662,3 +3662,324 @@ h1, h2, h3, h4 {
     scroll-behavior: auto !important;
   }
 }
+
+/* ------------------------------------------------------------------
+ * Homepage: scrollverhaal van product naar Elektrotechniek VR
+ * ------------------------------------------------------------------ */
+.product-story {
+  position: relative;
+  background: var(--tb-blueprint-paper);
+}
+
+.product-story-live {
+  display: none;
+}
+
+.has-story-live .product-story:not(.is-static) {
+  height: 480vh;
+}
+
+.has-story-live .product-story:not(.is-static) .product-story-static {
+  display: none;
+}
+
+.has-story-live .product-story:not(.is-static) .product-story-live {
+  display: block;
+  position: sticky;
+  top: var(--tb-nav-height);
+  height: calc(100vh - var(--tb-nav-height));
+  overflow: hidden;
+  background: var(--tb-blueprint-paper);
+}
+
+.product-story-stage {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+#storyCanvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.story-elektro {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  pointer-events: none;
+  background: #1a1d22;
+  z-index: 1;
+}
+
+.story-elektro::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(11, 25, 44, 0.82) 0%, rgba(11, 25, 44, 0.28) 46%, rgba(11, 25, 44, 0.10) 100%);
+}
+
+.story-elektro img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 62%;
+}
+
+.story-copy-stack {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 0;
+  bottom: 0;
+  padding: clamp(1.25rem, 3.5vw, 2.4rem) clamp(1.25rem, 4vw, 3rem) 0;
+  pointer-events: none;
+  z-index: 3;
+}
+
+.story-copy {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  top: clamp(1.1rem, 3vw, 2.1rem);
+  width: min(42rem, calc(100% - 2.5rem));
+  text-align: center;
+  opacity: 0;
+  color: var(--tb-deep-navy);
+}
+
+.story-copy.is-first {
+  opacity: 1;
+}
+
+.story-copy h1,
+.story-copy h2 {
+  font-family: var(--tb-font-display);
+  font-weight: 700;
+  letter-spacing: -0.034em;
+  line-height: 1.05;
+  margin: 0 0 0.7rem 0;
+  color: inherit;
+}
+
+.story-copy h1 {
+  font-size: clamp(1.85rem, 1.25rem + 2.1vw, 3.15rem);
+  max-width: 16ch;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.story-copy h2 {
+  font-size: clamp(1.7rem, 1.2rem + 1.8vw, 2.7rem);
+  max-width: 18ch;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.story-copy p {
+  margin: 0 auto;
+  max-width: 38ch;
+  font-size: clamp(1rem, 0.95rem + 0.25vw, 1.15rem);
+  line-height: 1.5;
+  color: var(--tb-text-secondary);
+}
+
+.story-copy .btn-group {
+  pointer-events: auto;
+  margin-top: 1.15rem;
+  justify-content: center;
+}
+
+.story-copy-inside.is-on-dark {
+  color: #F8FAFC;
+}
+
+.story-copy-inside.is-on-dark p {
+  color: #E2E8F0;
+}
+
+.story-kicker {
+  display: block;
+  font-family: var(--tb-font-mono);
+  font-size: 0.76rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--tb-cobalt);
+  margin: 0 0 0.7rem 0;
+}
+
+.story-copy-inside.is-on-dark .story-kicker {
+  color: #7DD3FC;
+}
+
+.product-story-static {
+  padding: clamp(2rem, 5vw, 4rem) 0 clamp(3rem, 6vw, 5rem);
+}
+
+.story-static-hero {
+  display: grid;
+  gap: 1.75rem;
+  align-items: center;
+}
+
+.story-static-hero h1 {
+  font-family: var(--tb-font-display);
+  font-size: clamp(2.15rem, 1.5rem + 2.4vw, 3.45rem);
+  line-height: 1.06;
+  letter-spacing: -0.032em;
+  margin: 0 0 1rem 0;
+}
+
+.story-static-hero p {
+  margin: 0 0 1.4rem 0;
+  color: var(--tb-text-secondary);
+  max-width: 42ch;
+}
+
+.story-static-hero img,
+.story-static-frames picture,
+.story-static-hero picture {
+  display: block;
+  width: 100%;
+}
+
+.story-static-hero img {
+  width: 100%;
+  height: auto;
+}
+
+.story-static-frames {
+  display: grid;
+  gap: 1.5rem;
+  margin-top: 2.25rem;
+}
+
+.story-static-frames figure {
+  margin: 0;
+  background: #fff;
+  border-radius: var(--tb-radius-bento);
+  overflow: hidden;
+  box-shadow: var(--tb-shadow-card);
+}
+
+.story-static-frames img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 10;
+  object-fit: contain;
+  background: var(--tb-blueprint-paper);
+}
+
+.story-static-frames figcaption {
+  padding: 0.9rem 1.1rem 1.1rem;
+  font-size: 0.95rem;
+  color: var(--tb-text-secondary);
+}
+
+.home-what .section-intro {
+  max-width: 40rem;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: center;
+}
+
+.home-what .lead {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.home-calm .section-intro {
+  max-width: 38rem;
+}
+
+.home-calm .h2-section {
+  font-size: clamp(1.85rem, 1.35rem + 1.6vw, 2.7rem);
+}
+
+.home-price-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.home-price-card {
+  background: #fff;
+  border-radius: var(--tb-radius-bento);
+  padding: 1.5rem 1.4rem 1.6rem;
+  border: 1px solid rgba(11, 25, 44, 0.06);
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.home-price-card .price-figure {
+  font-family: var(--tb-font-display);
+  font-size: clamp(1.7rem, 1.3rem + 1vw, 2.15rem);
+  letter-spacing: -0.03em;
+  margin: 0.2rem 0;
+}
+
+.home-price-card p {
+  margin: 0;
+  color: var(--tb-text-secondary);
+  font-size: 0.95rem;
+}
+
+.home-contact-panel {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 1.5rem;
+  align-items: start;
+}
+
+@media (max-width: 900px) {
+  .has-story-live .product-story:not(.is-static) {
+    height: 420vh;
+  }
+  .has-story-live .product-story:not(.is-static) .product-story-stage {
+    height: calc(100% - 5.4rem);
+  }
+  .story-copy,
+  .story-copy h1,
+  .story-copy h2 {
+    max-width: none;
+  }
+  .story-copy .btn-group {
+    gap: 0.55rem;
+  }
+  .story-copy .btn-lg {
+    min-height: 2.7rem;
+    padding-top: 0.55rem;
+    padding-bottom: 0.55rem;
+  }
+  .home-price-grid,
+  .home-contact-panel {
+    grid-template-columns: 1fr;
+  }
+  .story-static-frames img {
+    aspect-ratio: auto;
+    object-fit: contain;
+  }
+}
+
+@media (min-width: 900px) {
+  .story-static-hero {
+    grid-template-columns: 1.05fr 0.95fr;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .has-story-live .product-story {
+    height: auto;
+  }
+  .product-story-live {
+    display: none !important;
+  }
+  .product-story-static {
+    display: block !important;
+  }
+}
