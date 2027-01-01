@@ -33,7 +33,7 @@ function initStory(root) {
   renderer.setClearColor(0xf2f6fa, 1);
   renderer.outputColorSpace = THREE.SRGBColorSpace;
   renderer.toneMapping = THREE.ACESFilmicToneMapping;
-  renderer.toneMappingExposure = 1.05;
+  renderer.toneMappingExposure = 1.0;
   renderer.shadowMap.enabled = true;
   renderer.shadowMap.type = THREE.PCFSoftShadowMap;
 
@@ -44,28 +44,36 @@ function initStory(root) {
   const camera = new THREE.PerspectiveCamera(32, 1, 0.02, 20);
   const pmrem = new THREE.PMREMGenerator(renderer);
   scene.environment = pmrem.fromScene(new RoomEnvironment(), 0.04).texture;
+  if ('environmentIntensity' in scene) scene.environmentIntensity = 0.72;
 
-  scene.add(new THREE.HemisphereLight(0xffffff, 0xc5d0dc, 0.85));
-  const key = new THREE.DirectionalLight(0xffffff, 1.55);
-  key.position.set(1.1, 2.4, 1.8);
+  scene.add(new THREE.HemisphereLight(0xffffff, 0xd5dee8, 0.72));
+  const key = new THREE.DirectionalLight(0xffffff, 1.35);
+  key.position.set(0.9, 2.6, 1.6);
   key.castShadow = true;
-  key.shadow.mapSize.set(1024, 1024);
+  key.shadow.mapSize.set(2048, 2048);
   key.shadow.camera.near = 0.2;
   key.shadow.camera.far = 8;
-  key.shadow.camera.left = -1.4;
-  key.shadow.camera.right = 1.4;
-  key.shadow.camera.top = 1.4;
-  key.shadow.camera.bottom = -1.4;
+  key.shadow.camera.left = -1.6;
+  key.shadow.camera.right = 1.6;
+  key.shadow.camera.top = 1.6;
+  key.shadow.camera.bottom = -1.6;
+  key.shadow.bias = -0.0004;
+  key.shadow.radius = 3;
   scene.add(key);
-  const fill = new THREE.DirectionalLight(0xdbe7f5, 0.45);
-  fill.position.set(-1.6, 1.1, 0.8);
+  const fill = new THREE.DirectionalLight(0xe7eef6, 0.38);
+  fill.position.set(-1.8, 1.2, 1.1);
   scene.add(fill);
+  const rim = new THREE.DirectionalLight(0xffffff, 0.28);
+  rim.position.set(0.2, 1.4, -1.6);
+  scene.add(rim);
 
+  // Shadow-only floor: the page background stays continuous, with a soft contact shadow.
   const floor = new THREE.Mesh(
-    new THREE.CircleGeometry(1.8, 64),
-    new THREE.MeshStandardMaterial({ color: 0xe7eef6, roughness: 0.92, metalness: 0 })
+    new THREE.PlaneGeometry(8, 8),
+    new THREE.ShadowMaterial({ opacity: 0.22 })
   );
   floor.rotation.x = -Math.PI / 2;
+  floor.position.y = 0;
   floor.receiveShadow = true;
   scene.add(floor);
 
@@ -98,6 +106,14 @@ function initStory(root) {
       });
       tablet = model.getObjectByName('TabletRoot');
       headset = model.getObjectByName('HeadsetRoot');
+      if (tablet) {
+        tablet.userData.baseQuat = tablet.quaternion.clone();
+        tablet.userData.baseY = tablet.position.y;
+      }
+      if (headset) {
+        headset.userData.baseQuat = headset.quaternion.clone();
+        headset.userData.baseY = headset.position.y;
+      }
       const screen = model.getObjectByName('TabletScreen');
       if (screen && screen.material) {
         const map = screen.material.map || screen.material.emissiveMap || null;
@@ -121,18 +137,27 @@ function initStory(root) {
     }
   );
 
+  const worldUp = new THREE.Vector3(0, 1, 0);
+
+  function yawOnFloor(object, yaw) {
+    // Yaw around world up. Local rotateY rolls a leaned tablet onto its corner.
+    const turn = new THREE.Quaternion().setFromAxisAngle(worldUp, yaw);
+    object.quaternion.copy(turn).multiply(object.userData.baseQuat || object.quaternion);
+  }
+
   function poseBase() {
     const narrow = window.innerWidth < 760;
     if (tablet) {
-      // glTF: Blender Z-up → Y-up, so the screen starts facing +Y. Tip it toward the camera.
-      tablet.position.set(narrow ? -0.15 : -0.22, narrow ? 0.01 : 0.03, 0.02);
-      tablet.rotation.set(1.18, narrow ? -0.10 : -0.28, 0.02);
-      tablet.scale.setScalar(narrow ? 1.08 : 1.38);
+      const tabletScale = narrow ? 1.12 : 1.54;
+      yawOnFloor(tablet, narrow ? 0.32 : 0.44);
+      tablet.scale.setScalar(tabletScale);
+      tablet.position.set(narrow ? -0.13 : -0.28, (tablet.userData.baseY || 0) * tabletScale, 0.0);
     }
     if (headset) {
-      headset.position.set(narrow ? 0.16 : 0.22, narrow ? -0.02 : 0.0, 0.04);
-      headset.rotation.set(0.06, narrow ? -0.14 : -0.42, 0.02);
-      headset.scale.setScalar(narrow ? 1.08 : 1.38);
+      const headsetScale = narrow ? 1.16 : 1.64;
+      yawOnFloor(headset, narrow ? -0.36 : -0.50);
+      headset.scale.setScalar(headsetScale);
+      headset.position.set(narrow ? 0.14 : 0.30, (headset.userData.baseY || 0) * headsetScale, 0.02);
     }
   }
 
@@ -189,27 +214,31 @@ function initStory(root) {
     }
 
     if (headset) {
-      const startYaw = narrow ? -0.18 : -0.46;
-      headset.rotation.y = lerp(startYaw, Math.PI, turn);
-      headset.rotation.x = lerp(0.08, 0.0, turn);
-      headset.position.y = lerp(narrow ? -0.02 : 0.0, narrow ? 0.06 : 0.03, Math.max(turn, zoom * 0.85));
+      const startYaw = narrow ? -0.36 : -0.50;
+      yawOnFloor(headset, lerp(startYaw, Math.PI, turn));
+      const headsetScale = headset.scale.x || 1;
+      const baseY = (headset.userData.baseY || 0) * headsetScale;
+      headset.position.y = lerp(baseY, baseY + (narrow ? 0.02 : 0.015), Math.max(turn, zoom * 0.7));
     }
 
     const headY = headset ? headset.position.y : 0;
-    const camZ = lerp(narrow ? 2.28 : 1.72, narrow ? 1.08 : 0.76, zoom) - enter * (narrow ? 0.28 : 0.44);
-    const camY = lerp(narrow ? 0.22 : 0.16, headY + 0.06, zoom) - enter * 0.01;
-    const camX = lerp(0.0, headset ? headset.position.x : 0.18, zoom);
-    camera.position.set(camX + enter * 0.01, camY, camZ);
-    const lookX = lerp(0.0, headset ? headset.position.x : 0.18, zoom);
-    // Look a little above the products in the hero so they sit below the headline and buttons.
-    camera.lookAt(lookX, lerp(narrow ? 0.18 : 0.16, headY - (narrow ? 0.05 : -0.02), zoom), 0.02);
+    const headX = headset ? headset.position.x : 0.2;
+    // Hero: both products fully in frame, sitting on the floor below the headline.
+    // Look above the products so they sit in the lower half, fully under the headline.
+    const camZ = lerp(narrow ? 1.82 : 1.66, narrow ? 1.06 : 0.90, zoom) - enter * (narrow ? 0.48 : 0.58);
+    const camY = lerp(narrow ? 0.32 : 0.30, headY + 0.04, zoom);
+    const camX = lerp(0.0, headX, zoom);
+    camera.position.set(camX, camY, camZ);
+    const lookX = lerp(0.0, headX, zoom);
+    const lookY = lerp(narrow ? 0.24 : 0.24, headY + 0.01, zoom);
+    camera.lookAt(lookX, lookY, 0.02);
 
     if (headset) {
       const hide = 1 - range(p, 0.74, 0.88);
       const strapHide = 1 - range(p, 0.36, 0.50);
       headset.traverse((obj) => {
         if (obj.isMesh && obj.material) {
-          const strapPart = obj.name === 'HeadsetStrap' || obj.name === 'HeadsetPad';
+          const strapPart = obj.name === 'HeadsetStrap' || obj.name === 'HeadsetPad' || obj.name === 'HeadsetTopStrap';
           const opacity = strapPart ? Math.min(hide, strapHide) : hide;
           obj.material.transparent = opacity < 0.99;
           obj.material.opacity = opacity;
@@ -217,9 +246,8 @@ function initStory(root) {
       });
     }
 
-    const floorFade = Math.max(inside, range(p, 0.18, 0.40));
-    floor.material.opacity = 1 - floorFade;
-    floor.material.transparent = floorFade > 0.01;
+    const floorFade = Math.max(inside, range(p, 0.22, 0.48));
+    floor.material.opacity = 0.22 * (1 - floorFade);
     floor.visible = floorFade < 0.98;
     scene.background.set(inside > 0.5 ? 0x1a1d22 : 0xf2f6fa);
     renderer.setClearColor(inside > 0.5 ? 0x1a1d22 : 0xf2f6fa, 1);
